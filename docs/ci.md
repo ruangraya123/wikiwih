@@ -16,7 +16,7 @@ sedang jalan tidak dibatalkan oleh push berikutnya).
 | Job | Isi |
 | --- | --- |
 | `validate` | Checkout, Python 3.12, `pip install pyyaml`, lalu `python3 scripts/validate-wih.py`. Gagal di sini = job `deploy` tidak jalan. Tidak butuh Secrets — jadi job ini hijau walau Secrets belum diisi. |
-| `deploy` (butuh `validate`) | Setup SSH key dari Secrets, SSH ke server, rebuild Quartz dari GitHub `main` (`scripts/rebuild-quartz.sh` sebagai `muse`), `sudo rsync` ke `/var/www/ruangraya.com/html/`, lalu cek live `https://ruangraya.com/` + 2 URL artikel (harus 200). |
+| `deploy` (butuh `validate`) | Setup SSH key dari Secrets, SSH ke server, rebuild Quartz dari GitHub `main` (`scripts/rebuild-quartz.sh` sebagai `muse`), `sudo rsync` ke `/var/www/wiki.ruangraya.com/html/`, lalu cek live `https://wiki.ruangraya.com/` + 2 URL artikel (harus 200). |
 
 ## Yang TIDAK dilakukan workflow
 
@@ -41,7 +41,7 @@ Diisi oleh **Ibrahim Aji / akun `ruangraya123`** di GitHub repo
 
 Kenapa `SSH_USER` harus `ubuntu`, bukan `muse`?
 Build Quartz jalan sebagai `muse` (`/home/muse/quartz`, Node di
-`/home/muse/.local/...`), tapi deploy ke `/var/www/ruangraya.com/html/`
+`/home/muse/.local/...`), tapi deploy ke `/var/www/wiki.ruangraya.com/html/`
 milik `www-data` dan `muse` tidak punya sudo — jadi deploy harus
 `sudo rsync` sebagai `ubuntu`. Workflow mengecek ini di awal: kalau
 `SSH_USER` diisi `muse`, job `deploy` gagal cepat dengan pesan jelas.
@@ -83,10 +83,13 @@ merge PR #1) — dengan peringatan, tanpa kegagalan.
 
 - Generator: Quartz 5.5.0, Node v22.22.0 / npm 10.9.4,
   `/home/muse/quartz`, config `pageTitle: Wiki Industri Halal`,
-  `baseUrl: ruangraya.com`, `locale: id-ID`.
-- Server: `raya`, `103.150.227.99`, Ubuntu 24.04. Domain
-  `ruangraya.com` / `www.ruangraya.com`, nginx root
-  `/var/www/ruangraya.com/html/`, `try_files $uri $uri.html $uri/ =404`.
+  `baseUrl: wiki.ruangraya.com`, `locale: id-ID`.
+- Server: `raya`, `103.150.227.99`, Ubuntu 24.04. Domain wiki
+  `wiki.ruangraya.com` (nginx vhost + SSL Certbot), nginx root
+  `/var/www/wiki.ruangraya.com/html/`, `try_files $uri $uri.html $uri/ =404`.
+  Catatan: `ruangraya.com` masih menyajikan salinan wiki lama (build
+  commit `c02dbca`) — nasibnya (redirect / landing terpisah) belum
+  diputuskan, lihat PR migrasi domain.
 - Konten Quartz di `/home/muse/quartz/content/antrian-entri/`
   (URL lama `/antrian-entri/...` dipertahankan). LiteLLM di port 4000
   tidak boleh diganggu; preview Quartz di port 8080.
