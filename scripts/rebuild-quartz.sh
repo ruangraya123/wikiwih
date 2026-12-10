@@ -83,6 +83,7 @@ echo "Status di atas dibiarkan apa adanya. Kalau ada yang verified/published, it
 
 echo "=== 5. Update index.md: sumber sekarang GitHub main ==="
 python3 - <<PY
+import re
 p = "$QUARTZ_DIR/content/index.md"
 t = open(p).read()
 old = "Konten di situs ini disalin dari Drive dan GitHub untuk keperluan pratinjau, dan tidak ada satu pun yang didorong kembali ke GitHub dari sini tanpa persetujuan kurator."
@@ -94,6 +95,11 @@ new = (
 if old in t:
     t = t.replace(old, new)
     print("index.md: kalimat sumber diperbarui")
+elif re.search(r"GitHub main \(commit [0-9a-f]+\)", t):
+    # Kalimat GitHub sudah ada dari run sebelumnya — perbarui nomor commit-nya
+    # ke main terbaru, jangan biarkan label lama (mis. c02dbca) tertinggal.
+    t = re.sub(r"GitHub main \(commit [0-9a-f]+\)", f"GitHub main (commit $MAIN_COMMIT)", t)
+    print(f"index.md: nomor commit diperbarui ke $MAIN_COMMIT")
 else:
     print("index.md: kalimat lama tidak ditemukan, TIDAK diubah — cek manual")
 open(p, "w").write(t)
