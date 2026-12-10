@@ -110,9 +110,23 @@ grep -o '<url>' public/sitemap.xml | wc -l
 ls -d public/antrian-entri 2>/dev/null || true
 
 echo "=== 7. Preview port 8080 (jangan ganggu LiteLLM port 4000) ==="
+# Port bisa saja masih dipegang sisa serve Quartz dari run sebelumnya
+# (run #4: skrip lama exit 1 tanpa mematikan proses anak serve-nya, jadi
+# run #5 gagal di cek ini). Jangan gagalkan run karena itu: coba bersihkan
+# sisa serve Quartz lama, dan kalau port tetap sibuk, lewati preview saja —
+# build public/ sudah selesai dan deploy tidak butuh preview.
 if ss -ltn 2>/dev/null | grep -q ':8080'; then
-  echo "PORT 8080 SUDAH DIPAKAI — STOP, jangan lanjut"
-  exit 1
+  echo "PERINGATAN: port 8080 sudah dipakai — coba bersihkan sisa serve Quartz lama"
+  pkill -f "quartz build --serve --port 8080" || true
+  for i in 1 2 3 4 5 6 7 8 9 10; do
+    ss -ltn 2>/dev/null | grep -q ':8080' || break
+    sleep 1
+  done
+  if ss -ltn 2>/dev/null | grep -q ':8080'; then
+    echo "PERINGATAN: port 8080 masih dipakai (bukan serve Quartz kita) — lewati preview, lanjut deploy"
+    echo "=== SELESAI — public/ siap. Deploy (di workflow, sebagai ubuntu): sudo rsync -av --delete $QUARTZ_DIR/public/ /var/www/ruangraya.com/html/ ==="
+    exit 0
+  fi
 fi
 echo "port 8080 bebas"
 npx quartz build --serve --port 8080 > /tmp/quartz-serve.log 2>&1 &
