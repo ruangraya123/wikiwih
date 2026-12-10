@@ -128,6 +128,20 @@ curl -s http://127.0.0.1:8080/ | grep -o '<title>[^<]*</title>' | head -1
 check "http://127.0.0.1:8080/antrian-entri/01-halal-dan-regulasi/konsep/green-halal-youth" "green-halal-youth"
 check "http://127.0.0.1:8080/antrian-entri/05-relasi-dan-bukti/evidences/EV-ID-000028-uu-33-2014-jaminan-produk-halal" "EV-ID-000028"
 kill $SERVE_PID || true
-sleep 2
-ss -ltn 2>/dev/null | grep -q ':8080' && { echo "port 8080 masih dipakai — cek manual"; exit 1; } || echo "port 8080 bebas lagi"
+# Quartz serve memunculkan proses anak (esbuild, dsb.) yang bisa menahan
+# port 8080 beberapa detik setelah induknya mati — tunggu port benar-benar
+# bebas, bersihkan sisa proses serve kita sendiri, dan jangan gagalkan run
+# hanya karena port belum lepas tepat waktu. Ini memperbaiki run #4
+# (14:42 WIB): semua curl check 200, tapi skrip lama exit 1 setelah
+# sleep 2 detik karena port masih terpegang proses anaknya sendiri.
+for i in 1 2 3 4 5 6 7 8 9 10; do
+  ss -ltn 2>/dev/null | grep -q ':8080' || { echo "port 8080 bebas lagi"; break; }
+  if [ "$i" = 5 ]; then
+    pkill -f "quartz build --serve --port 8080" || true
+  fi
+  sleep 1
+done
+if ss -ltn 2>/dev/null | grep -q ':8080'; then
+  echo "PERINGATAN: port 8080 masih dipakai setelah preview dimatikan — lanjut deploy, cek manual nanti"
+fi
 echo "=== SELESAI — public/ siap. Deploy (di workflow, sebagai ubuntu): sudo rsync -av --delete $QUARTZ_DIR/public/ /var/www/ruangraya.com/html/ ==="
