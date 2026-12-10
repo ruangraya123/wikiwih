@@ -1,0 +1,113 @@
+# Deploy WIH (Wiki Industri Halal) — Quartz ke ruangraya.com
+#
+# Diadaptasi dari ibraji-cpu/irawiki (.github/workflows/deploy.yml,
+# "Deploy Wiki & Blog"), BUKAN salinan mentah:
+#   - irawiki: 2 job (deploy-wiki, deploy-blog), tanpa validasi.
+#   - WIH: job `validate` dulu (YAML / ID unik / source_url), baru `deploy`.
+#     Validasi gagal = deploy tidak jalan.
+#   - irawiki: build+deploy sebagai ubuntu di /home/ubuntu/irawiki.
+#   - WIH: build Quartz sebagai muse (/home/muse/quartz), deploy ke nginx
+#     sebagai ubuntu (sudo rsync) — karena /var/www/ruangraya.com/html
+#     milik www-data dan muse tidak punya sudo.
+#
+# Keputusan (lihat docs/ci.md dan PR CI):
+#   - TIDAK ada penanganan `[skip ci]`: setiap push ke main memicu workflow,
+#     sama seperti irawiki. Kurator boleh mengubah ini nanti.
+#   - Secrets (5, nama sama seperti irawiki) diisi pemilik repo
+#     (Ibrahim Aji / ruangraya123) di Settings > Secrets and variables >
+#     Actions. JANGAN PERNAH menulis private key di file ini atau file lain.
+#   - SSH_USER harus `ubuntu`. Kalau diisi `muse`, job deploy gagal cepat
+#     dengan pesan jelas (lihat langkah "Pastikan SSH_USER ubuntu"),
+#     karena muse tidak bisa sudo dan tidak bisa menulis ke /var/www/.
+#   - Tidak ada auto-merge, tidak ada perubahan status verified/published
+#     di workflow ini. Deploy hanya terjadi lewat branch + PR dan merge
+#     oleh kurator.
+
+name: Deploy WIH
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    name: Validasi konten WIH
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PyYAML
+        run: pip install pyyaml
+
+      - name: Validasi YAML / ID / source_url
+        # Gagal di sini = job deploy tidak jalan (needs: validate).
+        # ID placeholder (TBD / XXXXXX) dan referensi bukti yang belum
+        # ada di repo hanya peringatan, bukan kegagalan — lihat
+        # scripts/validate-wih.py.
+        run: python3 scripts/validate-wih.py
+
+  deploy:
+    name: Build Quartz & deploy ke ruangraya.com
+    runs-on: ubuntu-latest
+    needs: validate
+    steps:
+      - name: Pastikan SSH_USER ubuntu
+        # SSH_USER harus ubuntu: build jalan sebagai muse (sudo -u muse),
+        # deploy jalan sebagai ubuntu (sudo rsync ke /var/www/...).
+        # Kalau Secrets diisi SSH_USER=muse, gagal di sini dengan pesan
+        # jelas — jangan lanjut ke SSH yang pasti gagal di deploy.
+        run: |
+          if [ "${{ secrets.SSH_USER }}" = "muse" ]; then
+            echo "ERROR: SSH_USER diisi 'muse'. Deploy butuh user 'ubuntu' (sudo rsync ke /var/www/ruangraya.com/html). Ubah Secret SSH_USER menjadi 'ubuntu' di repo Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+          echo "SSH_USER ok (bukan muse)"
+
+      - name: Setup SSH key
+        run: |
+          mkdir -p ~/.ssh
+          echo "${{ secrets.SSH_PRIVATE_KEY }}" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          echo "${{ secrets.SSH_PUBLIC_KEY }}" >> ~/.ssh/known_hosts
+
+      - name: Rebuild Quartz dari GitHub main
+        # 1) tarik main terbaru ke /home/muse/wikiwih-source
+        # 2) jalankan scripts/rebuild-quartz.sh sebagai muse
+        #    (sinkron konten, build, preview port 8080 + curl check)
+        run: |
+          ssh -i ~/.ssh/deploy_key \
+              -o StrictHostKeyChecking=no \
+              -p "${{ secrets.SSH_PORT }}" \
+              "${{ secrets.SSH_USER }}"@"${{ secrets.SSH_HOST }}" \
+              "sudo -u muse bash -c 'cd /home/muse/wikiwih-source 2>/dev/null || git clone https://github.com/ruangraya123/wikiwih.git /home/muse/wikiwih-source; cd /home/muse/wikiwih-source && git fetch origin main && git checkout main && git pull --ff-only origin main && bash scripts/rebuild-quartz.sh'"
+
+      - name: Deploy ke nginx
+        run: |
+          ssh -i ~/.ssh/deploy_key \
+              -o StrictHostKeyChecking=no \
+              -p "${{ secrets.SSH_PORT }}" \
+              "${{ secrets.SSH_USER }}"@"${{ secrets.SSH_HOST }}" \
+              "sudo rsync -av --delete /home/muse/quartz/public/ /var/www/ruangraya.com/html/"
+
+      - name: Cek situs live
+        run: |
+          for url in \
+            "https://ruangraya.com/" \
+            "https://ruangraya.com/antrian-entri/01-halal-dan-regulasi/konsep/green-halal-youth" \
+            "https://ruangraya.com/antrian-entri/05-relasi-dan-bukti/evidences/EV-ID-000028-uu-33-2014-jaminan-produk-halal" \
+          ; do
+            code="$(curl -sL -o /dev/null -w '%{http_code}' "$url")"
+            echo "$url -> HTTP $code"
+            [ "$code" = "200" ] || { echo "GAGAL: $url bukan 200"; exit 1; }
+          done

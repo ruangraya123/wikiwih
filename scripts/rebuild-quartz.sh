@@ -1,0 +1,133 @@
+#!/bin/bash
+# Rebuild Quartz Wiki Industri Halal (WIH) di server raya DARI GitHub main.
+#
+# Dipanggil oleh GitHub Actions (.github/workflows/deploy.yml) lewat SSH
+# sebagai user ubuntu, yang menjalankannya sebagai user muse:
+#   sudo -u muse bash scripts/rebuild-quartz.sh
+# Bisa juga dijalankan langsung sebagai user muse di server.
+#
+# Yang dilakukan skrip ini:
+#   1. update checkout wikiwih-source ke origin/main terbaru
+#   2. backup konten Quartz lama, lalu sinkron konten DARI GitHub main
+#      ke /home/muse/quartz/content/antrian-entri/ (URL lama /antrian-entri/...
+#      dipertahankan — TIDAK memakai path bare /01-.../)
+#   3. build Quartz bersih + preview di port 8080 (curl check)
+# Yang TIDAK dilakukan skrip ini:
+#   - TIDAK mengubah status apa pun (draft/unverified/verified_by dibiarkan
+#     apa adanya — hanya kurator Ibrahim Aji yang mengubahnya)
+#   - TIDAK deploy ke nginx (deploy = sudo rsync oleh ubuntu, di workflow)
+#   - TIDAK menyentuh LiteLLM di port 4000
+#
+# Prasyarat di server: Node di /home/muse/.local/node-v22.22.0-linux-x64,
+# Quartz di /home/muse/quartz, checkout repo di /home/muse/wikiwih-source.
+set -euo pipefail
+
+MUSE_HOME=/home/muse
+QUARTZ_DIR="$MUSE_HOME/quartz"
+WIKI_SOURCE="$MUSE_HOME/wikiwih-source"
+NODE_BIN="$MUSE_HOME/.local/node-v22.22.0-linux-x64/bin"
+export PATH="$NODE_BIN:$PATH"
+
+echo "=== 0. Versi ==="
+node --version
+npm --version
+whoami
+
+echo "=== 1. Update wikiwih-source ke origin/main terbaru ==="
+if [ -d "$WIKI_SOURCE/.git" ]; then
+  cd "$WIKI_SOURCE"
+  git fetch origin
+  git checkout main
+  git pull --ff-only origin main
+else
+  echo "wikiwih-source belum ada — clone baru"
+  sudo -u muse git clone https://github.com/ruangraya123/wikiwih.git "$WIKI_SOURCE" 2>/dev/null \
+    || git clone https://github.com/ruangraya123/wikiwih.git "$WIKI_SOURCE"
+  cd "$WIKI_SOURCE"
+fi
+git log --oneline -3
+git status --short | head -20 || true
+MAIN_COMMIT="$(git rev-parse --short HEAD)"
+echo "Main commit: $MAIN_COMMIT"
+
+echo "=== 2. Hitung file Markdown di main ==="
+CONTENT_COUNT="$(find 01-halal-dan-regulasi 02-proses-halal-dan-keterlacakan 04-wakaf-produktif-dan-masjid 05-relasi-dan-bukti -name '*.md' 2>/dev/null | wc -l)"
+echo "File di 01/02/04/05: $CONTENT_COUNT (diharapkan 29 pada main pasca-PR #1)"
+LAPORAN_COUNT="$(ls docs/review/laporan-serah-terima/*.md 2>/dev/null | wc -l)"
+echo "File di docs/review/laporan-serah-terima/: $LAPORAN_COUNT (diharapkan 9: 8 laporan + README.md)"
+
+echo "=== 3. Backup konten Quartz lama ==="
+BACKUP_DIR="$QUARTZ_DIR/content.bak.$(date +%Y%m%d)"
+cp -a "$QUARTZ_DIR/content" "$BACKUP_DIR"
+echo "Backup: $BACKUP_DIR"
+
+echo "=== 4. Sinkron konten DARI GitHub main, URL tetap /antrian-entri/... ==="
+cd "$QUARTZ_DIR/content/antrian-entri"
+rm -rf 01-halal-dan-regulasi 02-proses-halal-dan-keterlacakan 04-wakaf-produktif-dan-masjid 05-relasi-dan-bukti laporan
+cp -a "$WIKI_SOURCE/01-halal-dan-regulasi" .
+cp -a "$WIKI_SOURCE/02-proses-halal-dan-keterlacakan" .
+cp -a "$WIKI_SOURCE/04-wakaf-produktif-dan-masjid" .
+cp -a "$WIKI_SOURCE/05-relasi-dan-bukti" .
+mkdir -p laporan
+cp -a "$WIKI_SOURCE/docs/review/laporan-serah-terima/"*.md laporan/
+rm -f laporan/README.md   # README penjelasan, bukan halaman konten
+find . -name '.gitkeep' -delete
+SYNCED="$(find . -name '*.md' | wc -l)"
+echo "File Markdown di antrian-entri setelah sinkron: $SYNCED (diharapkan 37: 3+2+2+22+8)"
+
+echo "=== 4b. Cek status (HANYA LAPOR, JANGAN UBAH) ==="
+grep -h -m1 'publication_status:' 01-halal-dan-regulasi/konsep/green-halal-youth.md || true
+grep -h -m1 'verification_status:' 01-halal-dan-regulasi/konsep/green-halal-youth.md || true
+grep -h -m1 'verified_by:' 01-halal-dan-regulasi/konsep/green-halal-youth.md || true
+echo "Status di atas dibiarkan apa adanya. Kalau ada yang verified/published, itu keputusan kurator."
+
+echo "=== 5. Update index.md: sumber sekarang GitHub main ==="
+python3 - <<PY
+p = "$QUARTZ_DIR/content/index.md"
+t = open(p).read()
+old = "Konten di situs ini disalin dari Drive dan GitHub untuk keperluan pratinjau, dan tidak ada satu pun yang didorong kembali ke GitHub dari sini tanpa persetujuan kurator."
+new = (
+    "Konten di situs ini disalin dari GitHub main (commit $MAIN_COMMIT); "
+    "Google Drive hanya jalur masuk draf. Tidak ada satu pun yang didorong "
+    "kembali ke GitHub dari sini tanpa persetujuan kurator."
+)
+if old in t:
+    t = t.replace(old, new)
+    print("index.md: kalimat sumber diperbarui")
+else:
+    print("index.md: kalimat lama tidak ditemukan, TIDAK diubah — cek manual")
+open(p, "w").write(t)
+PY
+
+echo "=== 6. Build Quartz (clean) ==="
+cd "$QUARTZ_DIR"
+rm -rf public
+npx quartz build
+echo "--- hasil build ---"
+du -sh public
+cat public/CNAME
+grep -o '<url>' public/sitemap.xml | wc -l
+ls -d public/antrian-entri 2>/dev/null || true
+
+echo "=== 7. Preview port 8080 (jangan ganggu LiteLLM port 4000) ==="
+if ss -ltn 2>/dev/null | grep -q ':8080'; then
+  echo "PORT 8080 SUDAH DIPAKAI — STOP, jangan lanjut"
+  exit 1
+fi
+echo "port 8080 bebas"
+npx quartz build --serve --port 8080 > /tmp/quartz-serve.log 2>&1 &
+SERVE_PID=$!
+sleep 25
+check() { # check <url> <label>
+  code="$(curl -sL -o /dev/null -w '%{http_code}' "$1")"
+  echo "$2: HTTP $code ($1)"
+  [ "$code" = "200" ] || { echo "GAGAL: $2 bukan 200"; kill $SERVE_PID || true; exit 1; }
+}
+check "http://127.0.0.1:8080/" "beranda"
+curl -s http://127.0.0.1:8080/ | grep -o '<title>[^<]*</title>' | head -1
+check "http://127.0.0.1:8080/antrian-entri/01-halal-dan-regulasi/konsep/green-halal-youth" "green-halal-youth"
+check "http://127.0.0.1:8080/antrian-entri/05-relasi-dan-bukti/evidences/EV-ID-000028-uu-33-2014-jaminan-produk-halal" "EV-ID-000028"
+kill $SERVE_PID || true
+sleep 2
+ss -ltn 2>/dev/null | grep -q ':8080' && { echo "port 8080 masih dipakai — cek manual"; exit 1; } || echo "port 8080 bebas lagi"
+echo "=== SELESAI — public/ siap. Deploy (di workflow, sebagai ubuntu): sudo rsync -av --delete $QUARTZ_DIR/public/ /var/www/ruangraya.com/html/ ==="
