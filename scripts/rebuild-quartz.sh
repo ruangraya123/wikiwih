@@ -130,7 +130,7 @@ if ss -ltn 2>/dev/null | grep -q ':8080'; then
   done
   if ss -ltn 2>/dev/null | grep -q ':8080'; then
     echo "PERINGATAN: port 8080 masih dipakai (bukan serve Quartz kita) — lewati preview, lanjut deploy"
-    echo "=== SELESAI — public/ siap. Deploy (di workflow, sebagai ubuntu): sudo rsync -av --delete $QUARTZ_DIR/public/ /var/www/ruangraya.com/html/ ==="
+    echo "=== SELESAI — public/ siap. Deploy (di workflow, sebagai ubuntu): sudo rsync -av --delete $QUARTZ_DIR/public/ /var/www/wiki.ruangraya.com/html/ ==="
     exit 0
   fi
 fi
@@ -164,4 +164,4 @@ done
 if ss -ltn 2>/dev/null | grep -q ':8080'; then
   echo "PERINGATAN: port 8080 masih dipakai setelah preview dimatikan — lanjut deploy, cek manual nanti"
 fi
-echo "=== SELESAI — public/ siap. Deploy (di workflow, sebagai ubuntu): sudo rsync -av --delete $QUARTZ_DIR/public/ /var/www/ruangraya.com/html/ ==="
+echo "=== SELESAI — public/ siap. Deploy (di workflow, sebagai ubuntu): sudo rsync -av --delete $QUARTZ_DIR/public/ /var/www/wiki.ruangraya.com/html/ ==="
