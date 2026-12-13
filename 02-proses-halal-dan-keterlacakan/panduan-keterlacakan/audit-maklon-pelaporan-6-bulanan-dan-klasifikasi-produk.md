@@ -1,17 +1,12 @@
 ---
-# === BAGIAN A: IDENTITAS ARTIKEL PANDUAN ===
-# Catatan template: tidak ada template khusus artikel panduan proses di
-# _templates/ repo ruangraya123/wikiwih. Artikel ini memakai struktur
-# terdekat yang tersedia, tpl-02-proses-halal-ingredient.md (dibaca ulang
-# dari repo 2026-12-11, SHA 30609a50dde2764fedd3da009c0aea383eb731bc),
-# dan menyesuaikannya hanya sejauh panduan mengizinkan. Template baru
-# TIDAK dibuat. Artikel panduan ini BUKAN entri entitas, sehingga TIDAK
-# diberi ID permanen entitas (bukan RG, IN, CE, CO, BR, PR, FC, OR, RL,
-# atau EV). Lihat laporan serah terima untuk penjelasan.
-id: ""
+# === BAGIAN A: IDENTITAS ARTIKEL PANDUAN PROSES (Knowledge Base) ===
+# Template: _templates/tpl-12-panduan-proses.md (dirapikan 2026-12-14). Artikel knowledge base,
+# bukan entitas ERE. Nomor KB di bawah adalah USULAN agen; kurator menetapkan final.
+id: "KB-ID-000006"
 title: "Audit Maklon, Pelaporan 6 Bulanan, dan Klasifikasi Produk Wajib Halal"
-entity_type: "process_guide"
-domain: "proses_halal_dan_keterlacakan"
+entity_type: process_guide
+domain: proses_halal_dan_keterlacakan
+related_domains: []
 
 # === BAGIAN B: KETERLACAKAN & RISIKO KEHALALAN ===
 traceability_checkpoints:
@@ -19,14 +14,12 @@ traceability_checkpoints:
   - ingredient_breakdown
   - toll_manufacturing_assurance
   - halal_cold_chain_integrity
+related_regulation_ids: []          # ID RG yang menjadi dasar panduan
 related_certificate_ids: []
 related_company_ids: []
+related_ingredient_ids: []          # ID IN bahan kritis yang dibahas panduan
 
 # === BAGIAN C: BUKTI & VERIFIKASI ===
-# Penomoran EV melanjutkan draf Domain 2 sebelumnya (terakhir EV-ID-000023).
-# EV-ID-000002 dan EV-ID-000003 dipakai ulang. Campuran tingkat bukti
-# artikel ini adalah A, B, C, dan D; satu nilai evidence_quality di bawah
-# tidak bisa mewakili campuran itu — lihat laporan serah terima.
 evidence_ids:
   - "EV-ID-000002"
   - "EV-ID-000003"
@@ -54,7 +47,7 @@ access_level: public
 publication_status: draft
 created_by: "muse.ai"
 created_at: "2026-12-11T00:00:00Z"
-updated_at: "2026-12-11T00:00:00Z"
+updated_at: "2026-12-14T00:00:00Z"
 ---
 
 # Audit Maklon, Pelaporan 6 Bulanan, dan Klasifikasi Produk Wajib Halal
@@ -561,3 +554,4 @@ ditandai belum terverifikasi di isi artikel.
   status `draft`, `verification_status: unverified`, menunggu tinjauan
   kurator manusia (Ibrahim Aji). Belum dikirim ke repo
   `ruangraya123/wikiwih`.
+* `2026-12-14`: Frontmatter dirapikan ke template knowledge base (tpl-11/tpl-12) oleh `muse.ai`; nomor KB usulan menunggu penetapan kurator.

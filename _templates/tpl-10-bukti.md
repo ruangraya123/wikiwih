@@ -22,6 +22,9 @@ reuse_permission: public_open        # public_open | restricted | unknown
 notes: "Tervalidasi melalui pencocokan nomor pendaftaran resmi."
 
 # === BAGIAN D: TATA KELOLA & AKSES ===
+# Bukti tidak memakai verification_status (dinilai lewat evidence_quality);
+# verified_by diisi kurator bila bukti diterbitkan (publication_status: published).
+verified_by: ""
 access_level: public                 # public | submitted | restricted | confidential
 publication_status: draft            # draft | review | published
 created_by: "muse.ai"

@@ -1,6 +1,7 @@
 ---
 # === BAGIAN A: RELASI BERARAH ===
 id: "RL-ID-000001"
+title: "CO-ID-000001 manufactures_product PR-ID-000001"
 entity_type: relationship
 domain: relasi_dan_bukti
 
