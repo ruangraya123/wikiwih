@@ -1,4 +1,4 @@
-# Deploy WIH (Wiki Industri Halal) — Quartz ke ruangraya.com
+# Deploy WIH (Wiki Industri Halal) — Quartz ke wiki.ruangraya.com
 #
 # Diadaptasi dari ibraji-cpu/irawiki (.github/workflows/deploy.yml,
 # "Deploy Wiki & Blog"), BUKAN salinan mentah:
@@ -7,7 +7,7 @@
 #     Validasi gagal = deploy tidak jalan.
 #   - irawiki: build+deploy sebagai ubuntu di /home/ubuntu/irawiki.
 #   - WIH: build Quartz sebagai muse (/home/muse/quartz), deploy ke nginx
-#     sebagai ubuntu (sudo rsync) — karena /var/www/ruangraya.com/html
+#     sebagai ubuntu (sudo rsync) — karena /var/www/wiki.ruangraya.com/html
 #     milik www-data dan muse tidak punya sudo.
 #
 # Keputusan (lihat docs/ci.md dan PR CI):
@@ -58,7 +58,7 @@ jobs:
         run: python3 scripts/validate-wih.py
 
   deploy:
-    name: Build Quartz & deploy ke ruangraya.com
+    name: Build Quartz & deploy ke wiki.ruangraya.com
     runs-on: ubuntu-latest
     needs: validate
     steps:
@@ -69,7 +69,7 @@ jobs:
         # jelas — jangan lanjut ke SSH yang pasti gagal di deploy.
         run: |
           if [ "${{ secrets.SSH_USER }}" = "muse" ]; then
-            echo "ERROR: SSH_USER diisi 'muse'. Deploy butuh user 'ubuntu' (sudo rsync ke /var/www/ruangraya.com/html). Ubah Secret SSH_USER menjadi 'ubuntu' di repo Settings > Secrets and variables > Actions."
+            echo "ERROR: SSH_USER diisi 'muse'. Deploy butuh user 'ubuntu' (sudo rsync ke /var/www/wiki.ruangraya.com/html). Ubah Secret SSH_USER menjadi 'ubuntu' di repo Settings > Secrets and variables > Actions."
             exit 1
           fi
           echo "SSH_USER ok (bukan muse)"
@@ -98,14 +98,14 @@ jobs:
               -o StrictHostKeyChecking=no \
               -p "${{ secrets.SSH_PORT }}" \
               "${{ secrets.SSH_USER }}"@"${{ secrets.SSH_HOST }}" \
-              "sudo rsync -av --delete /home/muse/quartz/public/ /var/www/ruangraya.com/html/"
+              "sudo rsync -av --delete /home/muse/quartz/public/ /var/www/wiki.ruangraya.com/html/"
 
       - name: Cek situs live
         run: |
           for url in \
-            "https://ruangraya.com/" \
-            "https://ruangraya.com/antrian-entri/01-halal-dan-regulasi/konsep/green-halal-youth" \
-            "https://ruangraya.com/antrian-entri/05-relasi-dan-bukti/evidences/EV-ID-000028-uu-33-2014-jaminan-produk-halal" \
+            "https://wiki.ruangraya.com/" \
+            "https://wiki.ruangraya.com/antrian-entri/01-halal-dan-regulasi/konsep/green-halal-youth" \
+            "https://wiki.ruangraya.com/antrian-entri/05-relasi-dan-bukti/evidences/EV-ID-000028-uu-33-2014-jaminan-produk-halal" \
           ; do
             code="$(curl -sL -o /dev/null -w '%{http_code}' "$url")"
             echo "$url -> HTTP $code"
