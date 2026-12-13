@@ -8,7 +8,7 @@ domain: halal_dan_regulasi
 regulation_number: "PP No. 40 Tahun 2026"
 jurisdiction: ID
 issuing_authority: "Pemerintah Republik Indonesia / BPJPH"
-effective_date: "2026-01-01" # Sesuaikan dengan tanggal pengundangan resmi pada naskah EV
+effective_date: "2026-10-14" # Tanggal penetapan & pengundangan resmi menurut teks JDIH BPJPH (EV-ID-000010); dipatch dari placeholder 2026-01-01 atas persetujuan kurator 2026-12-14
 version_status: active        # active | amended | superseded | draft
 
 # === BAGIAN B: PEMETAAN DAMPAK SPESIFIK (Wajib Spesifik per Skala & Sektor) ===
@@ -35,7 +35,7 @@ access_level: public                # public | submitted | restricted | confiden
 publication_status: draft           # draft | review | published
 created_by: "muse.ai"
 created_at: "2026-12-07T00:00:00Z"
-updated_at: "2026-12-07T00:00:00Z"
+updated_at: "2026-12-14T00:00:00Z"
 ---
 
 # {{title}}
@@ -58,3 +58,4 @@ updated_at: "2026-12-07T00:00:00Z"
 
 ## Riwayat Perubahan
 * `2026-12-07`: Draf awal diekstrak oleh `muse.ai`, menunggu tinjauan kurator manusia.
+* `2026-12-14`: Patch `effective_date` 2026-01-01 → 2026-10-14 diterapkan `muse.ai` berdasarkan teks resmi JDIH BPJPH (EV-ID-000010), disetujui kurator.
