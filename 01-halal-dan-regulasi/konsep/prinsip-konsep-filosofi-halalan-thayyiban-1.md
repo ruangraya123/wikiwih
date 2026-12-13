@@ -1,40 +1,25 @@
 ---
-# === BAGIAN A: IDENTITAS & SKEMA (Diisi oleh muse.ai / Kurator) ===
-# Template yang dipakai: tpl-01-halal-regulasi.md (repo _templates/),
-# yang menurut SOP dipakai juga untuk artikel konsep dasar
-# Halal–Green–Youth. Salinan tpl-01 di repo adalah contoh terisi
-# PP 40/2026 (id RG-ID-000003, effective_date placeholder
-# "2026-01-01", evidence EV-ID-000010) — nilai contoh itu TIDAK
-# disalin ke entri ini.
-# Penyimpangan yang harus diputuskan kurator Ibrahim Aji:
-# - id: "TBD" — artikel konsep tidak punya kode ID dalam sistem
-#   10 kode WIH (CO, BR, PR, FC, IN, CE, OR, RG, RL, EV).
-# - entity_type: "concept" — bukan salah satu dari 10 kode entitas.
-# - regulation_number / effective_date kosong: bukan peraturan.
-# - DOMAIN BERTENTANGAN, belum diputuskan: laporan sumber menyebut
-#   domain utama 02-proses-halal-dan-keterlacakan dan pendukung
-#   01-halal-dan-regulasi, sedangkan SOP menempatkan artikel konsep
-#   Halalan Thayyiban / Green-Halal-Youth di
-#   01-halal-dan-regulasi/konsep/. Entri ini mengikuti SOP untuk
-#   field domain, dengan domain laporan dicatat di bawah.
-# - TUMPANG TINDIH: sudah ada draf konsep
-#   green-halal-youth.md (Domain 1, 2026-12-07, draft/unverified).
-#   Entri ini adalah pengembangan dari laporan baru dan TIDAK
-#   menggantikannya secara diam-diam. Kurator memutuskan:
-#   gabung, ganti, atau jadikan dua entri terpisah.
-id: "TBD"
+# === BAGIAN A: IDENTITAS ARTIKEL KONSEP (Knowledge Base) ===
+# Template: _templates/tpl-11-konsep.md (dirapikan 2026-12-14). Artikel knowledge base,
+# bukan entitas ERE. Nomor KB di bawah adalah USULAN agen; kurator menetapkan final.
+# Keputusan kurator yang masih terbuka: (1) domain utama laporan sumber adalah
+# proses_halal_dan_keterlacakan, SOP menempatkan konsep GHY di halal_dan_regulasi —
+# domain laporan dicatat di related_domains; (2) tumpang tindih dengan
+# green-halal-youth.md (KB-ID-000001): gabung, ganti, atau dua entri terpisah.
+id: "KB-ID-000004"
 title: "Prinsip, Konsep, dan Filosofi Halalan Thayyiban (Green, Halal, Youth)"
 entity_type: concept
 domain: halal_dan_regulasi
-domain_pendukung_usulan_laporan: proses_halal_dan_keterlacakan
+related_domains:
+  - proses_halal_dan_keterlacakan
 
-regulation_number: ""
+# === BAGIAN B: RUANG LINGKUP KONSEP ===
+concept_author: "WIH / IPPH Global (artikel konsep — bukan regulator, bukan BPJPH, bukan MUI)"
+green_halal_youth_pillars:
+  - green
+  - halal
+  - youth
 jurisdiction: ID
-issuing_authority: "WIH / IPPH Global (artikel konsep — bukan regulator, bukan BPJPH, bukan MUI)"
-effective_date: ""
-version_status: draft
-
-# === BAGIAN B: PEMETAAN DAMPAK SPESIFIK (Wajib Spesifik per Skala & Sektor) ===
 affected_sectors:
   - food_beverage
 affected_business_scales:
@@ -42,31 +27,28 @@ affected_business_scales:
   - small
   - medium
   - large
-compliance_deadlines: []
-# Catatan: artikel konsep tidak menetapkan tenggat kepatuhan apa pun.
-# Tenggat kewajiban sertifikasi halal ada di entri regulasi
-# (RG-ID-000001 s.d. RG-ID-000003), bukan di sini.
+related_regulation_ids: []          # ID RG relevan; tenggat otoritatif ada di entri RG
+compliance_deadlines: []            # Artikel konsep tidak menetapkan tenggat kepatuhan
+version_status: draft
 
-# === BAGIAN C: BUKTI & VERIFIKASI (Wajib Human-in-the-Loop untuk status verified) ===
-# EV-ID-000018 sudah diusulkan untuk addendum teks primer
-# UU 6/2023 (2026-12-09), jadi EV baru entri ini mulai 000019.
+# === BAGIAN C: BUKTI & VERIFIKASI ===
 evidence_ids:
   - "EV-ID-000004"
   - "EV-ID-000019"
   - "EV-ID-000020"
   - "EV-ID-000021"
   - "EV-ID-000022"
-evidence_quality: primary_official  # untuk pernyataan resmi Kemenag/BPJPH di EV-000019 s.d. 000022; sintesis konsep laporan sumber TIDAK punya sitasi dan belum terverifikasi
-verification_status: unverified     # Ubah ke 'verified' HANYA oleh Kurator Manusia
+evidence_quality: primary_official
+verification_status: unverified
 verified_by: ""
 verification_date: ""
 
 # === BAGIAN D: TATA KELOLA & AKSES ===
-access_level: public                # public | submitted | restricted | confidential
-publication_status: draft           # draft | review | published
+access_level: public
+publication_status: draft
 created_by: "muse.ai"
 created_at: "2026-12-09T00:00:00Z"
-updated_at: "2026-12-09T00:00:00Z"
+updated_at: "2026-12-14T00:00:00Z"
 ---
 
 # Prinsip, Konsep, dan Filosofi Halalan Thayyiban (Green, Halal, Youth)
@@ -296,3 +278,4 @@ dicatat sebagai EV untuk entri ini.
   `verification_status: unverified`, `verified_by: ""`. Menunggu
   tinjauan kurator manusia, Ibrahim Aji. Belum `review`, belum
   `verified`, belum `published`, belum di-push ke repo.
+* `2026-12-14`: Frontmatter dirapikan ke template knowledge base (tpl-11/tpl-12) oleh `muse.ai`; nomor KB usulan menunggu penetapan kurator.

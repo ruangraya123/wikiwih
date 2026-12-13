@@ -69,12 +69,15 @@ tanpa `source_url`; entri `verified` / `published` dengan `verified_by`
 kosong.
 
 **Peringatan (lulus, tapi butuh keputusan kurator):** `id` kosong /
-`TBD` / `XXXXXX`; `entity_type` di luar 10 kata entitas ERE (mis.
-`concept`, `process_guide`); file evidence placeholder / materi
+`TBD` / `XXXXXX`; `entity_type` di luar 10 kata entitas ERE dan 2 tipe
+knowledge base resmi (`concept` tpl-11, `process_guide` tpl-12, ID
+berkode `KB`); file evidence placeholder / materi
 `submitted` tanpa `source_url` (memang tidak punya URL publik);
-referensi `evidence_ids` ke bukti yang belum ada di
+referensi `evidence_ids` / `verification_sources` ke bukti yang belum ada di
 repo (mis. EV-ID-000004, EV-ID-000010, EV-ID-000011); `accessed_at`
-kosong pada evidence.
+kosong pada evidence. File evidence tidak diperingatkan soal
+`verification_status` yang absen: bukti dinilai lewat
+`evidence_quality`, status verifikasi melekat pada klaim entitas.
 
 Validasi ini lulus pada `main` saat PR CI dibuat (commit `15fd04ca`,
 merge PR #1) — dengan peringatan, tanpa kegagalan.

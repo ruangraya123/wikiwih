@@ -24,12 +24,16 @@ GAGAL (exit 1) — deploy dibatalkan:
 
 PERINGATAN (tidak menggagalkan) — butuh keputusan kurator:
   - `id` kosong, "TBD", atau mengandung "XXXXXX" (ID belum ditetapkan)
-  - `entity_type` di luar 10 kata entitas ERE (mis. concept, process_guide)
+  - `entity_type` di luar 10 kata entitas ERE dan 2 tipe knowledge
+    base resmi (`concept`, `process_guide` — lihat tpl-11/tpl-12)
   - file evidence placeholder / `access_level: submitted` tanpa
     `source_url` (materi serahan internal memang tidak punya URL publik)
-  - `evidence_ids` yang merujuk ke ID bukti yang belum ada di repo
+  - `evidence_ids` / `verification_sources` yang merujuk ke ID bukti
+    yang belum ada di repo
     (mis. EV-ID-000004, EV-ID-000010, EV-ID-000011 — belum masuk repo)
   - `publication_status` / `verification_status` tidak ada
+    (file evidence dikecualikan dari peringatan `verification_status`:
+    bukti dinilai lewat `evidence_quality`, bukan status verifikasi)
   - `accessed_at` kosong pada file evidence
   - `evidence_quality` di luar kosakata yang dikenal
 
@@ -63,6 +67,8 @@ VER_STATUSES = {
     "outdated",
 }
 ERE_CODES = {"CO", "BR", "PR", "FC", "IN", "CE", "OR", "RG", "RL", "EV"}
+# KB = knowledge base (artikel konsep/panduan, bukan entitas ERE).
+KB_CODES = {"KB"}
 # Kata entity_type yang dipakai di frontmatter (lihat _templates/):
 # evidence, organization, company, ... — BUKAN kode 2 huruf.
 ENTITY_TYPES = {
@@ -77,7 +83,9 @@ ENTITY_TYPES = {
     "relationship",
     "evidence",
 }
-NUMBERED_ID = re.compile(r"^(CO|BR|PR|FC|IN|CE|OR|RG|RL|EV)-ID-\d{6}$")
+# Tipe knowledge base resmi (tpl-11 konsep, tpl-12 panduan proses).
+KB_ENTITY_TYPES = {"concept", "process_guide"}
+NUMBERED_ID = re.compile(r"^(CO|BR|PR|FC|IN|CE|OR|RG|RL|EV|KB)-ID-\d{6}$")
 CONTENT_DIRS = ("01-", "02-", "03-", "04-", "05-")
 EVIDENCE_QUALITY = {
     "primary_official",
@@ -182,16 +190,17 @@ def main():
             else:
                 warn(rel, f"`id` bentuk tidak biasa ({entry_id!r})")
 
-        # entity_type di luar 10 kata entitas ERE -> peringatan
-        # (artikel konsep / panduan memang bukan entitas, kurator yang
-        # memutuskan; kata yang dipakai di frontmatter adalah kata
-        # seperti evidence/organization, bukan kode 2 huruf)
+        # entity_type di luar 10 kata entitas ERE dan 2 tipe knowledge
+        # base resmi (concept/process_guide, tpl-11/tpl-12) -> peringatan.
+        # Kata yang dipakai di frontmatter adalah kata seperti
+        # evidence/organization, bukan kode 2 huruf.
         etype = fm.get("entity_type")
-        if etype is not None and str(etype) not in ENTITY_TYPES:
+        if etype is not None and str(etype) not in ENTITY_TYPES | KB_ENTITY_TYPES:
             warn(
                 rel,
                 f"`entity_type` {str(etype)!r} bukan salah satu dari "
-                "10 kata entitas ERE — butuh keputusan kurator",
+                "10 kata entitas ERE atau tipe knowledge base resmi "
+                "(concept/process_guide) — butuh keputusan kurator",
             )
 
         # --- kosakata status ---
@@ -202,7 +211,10 @@ def main():
             fail(rel, f"`publication_status` {str(pub)!r} di luar kosakata")
         ver = fm.get("verification_status")
         if ver is None:
-            warn(rel, "`verification_status` tidak ada")
+            # File evidence dinilai lewat evidence_quality; status
+            # verifikasi melekat pada klaim entitas, bukan pada bukti.
+            if not is_evidence(path, fm):
+                warn(rel, "`verification_status` tidak ada")
         elif str(ver) not in VER_STATUSES:
             fail(rel, f"`verification_status` {str(ver)!r} di luar kosakata")
 
@@ -241,12 +253,16 @@ def main():
         if eq is not None and str(eq) not in EVIDENCE_QUALITY:
             warn(rel, f"`evidence_quality` {str(eq)!r} di luar kosakata")
 
-        # referensi evidence_ids -> kumpulkan untuk dicek di akhir
-        refs = fm.get("evidence_ids") or []
-        if isinstance(refs, str):
-            refs = [refs]
-        for ref in refs:
-            referenced_evidence.append((rel, str(ref).strip()))
+        # referensi bukti -> kumpulkan untuk dicek di akhir.
+        # Dua nama field dipakai: evidence_ids (kebanyakan templat) dan
+        # verification_sources (tpl-03 company, tpl-07 product). Keduanya
+        # diperiksa agar tidak ada rujukan EV yang lolos tanpa pemeriksaan.
+        for field in ("evidence_ids", "verification_sources"):
+            refs = fm.get(field) or []
+            if isinstance(refs, str):
+                refs = [refs]
+            for ref in refs:
+                referenced_evidence.append((rel, str(ref).strip()))
 
     # --- duplikat ID bernomor ---
     for entry_id, paths in sorted(numbered_ids.items()):

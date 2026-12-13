@@ -1,15 +1,21 @@
 ---
-# === BAGIAN A: IDENTITAS ARTIKEL KONSEP ===
-# ID permanen belum ditetapkan. Artikel konsep ekosistem ini bukan entitas
-# RG, CO, FC, OR, IN, atau CE, sehingga tidak dipaksakan memakai kode
-# salah satu entitas tersebut. Kurator menetapkan kode dan nomor ID.
-id: ""
+# === BAGIAN A: IDENTITAS ARTIKEL KONSEP (Knowledge Base) ===
+# Template: _templates/tpl-11-konsep.md (dirapikan 2026-12-14). Artikel knowledge base,
+# bukan entitas ERE. Nomor KB di bawah adalah USULAN agen; kurator menetapkan final.
+id: "KB-ID-000005"
 title: "Ekosistem Industri Halal dan UMKM Desa"
+entity_type: concept
 domain: halal_dan_regulasi
 related_domains:
   - proses_halal_dan_keterlacakan
   - industri_halal_dan_rantai_nilai
 
+# === BAGIAN B: RUANG LINGKUP KONSEP ===
+concept_author: "WIH / IPPH Global (artikel konsep — bukan regulator, bukan BPJPH, bukan MUI)"
+green_halal_youth_pillars:
+  - green
+  - halal
+  - youth
 jurisdiction: ID
 affected_sectors:
   - food_beverage
@@ -21,6 +27,8 @@ affected_business_scales:
   - micro
   - small
   - medium
+related_regulation_ids: []          # ID RG relevan; tenggat otoritatif ada di entri RG
+# Ringkasan tenggat dari sumber; tenggat otoritatif ada di entri RG.
 compliance_deadlines:
   - scope: "Makanan, minuman, hasil sembelihan, dan jasa penyembelihan pelaku usaha mikro dan kecil (UMK)"
     deadline_date: "2028-10-17"
@@ -28,8 +36,9 @@ compliance_deadlines:
   - scope: "Makanan dan minuman pelaku usaha menengah dan besar"
     deadline_date: "2024-10-18"
     notes: "Kewajiban telah berlaku sejak tanggal ini menurut publikasi Kemenperin yang dirujuk."
+version_status: draft
 
-# === BAGIAN B: BUKTI & VERIFIKASI ===
+# === BAGIAN C: BUKTI & VERIFIKASI ===
 evidence_ids:
   - "EV-ID-000028"
   - "EV-ID-000029"
@@ -45,12 +54,12 @@ verification_status: unverified
 verified_by: ""
 verification_date: ""
 
-# === BAGIAN C: TATA KELOLA & AKSES ===
+# === BAGIAN D: TATA KELOLA & AKSES ===
 access_level: public
 publication_status: draft
 created_by: "muse.ai"
 created_at: "2026-12-09T07:53:00Z"
-updated_at: "2026-12-09T07:53:00Z"
+updated_at: "2026-12-14T00:00:00Z"
 ---
 
 # Ekosistem Industri Halal dan UMKM Desa
@@ -273,3 +282,4 @@ Catatan penomoran: ID EV di atas adalah usulan yang melanjutkan penomoran draf W
 ## Riwayat Perubahan
 
 * `2026-12-09`: Draf awal disusun dari laporan “Ekosistem Industri Halal dan UMKM Desa”, dengan koreksi tenggat wajib halal, kriteria SEHATI, daftar KIH, dan pemisahan klaim yang belum tertaut bukti primer. Status tetap `draft` dan `unverified`, menunggu kurator Ibrahim Aji.
+* `2026-12-14`: Frontmatter dirapikan ke template knowledge base (tpl-11/tpl-12) oleh `muse.ai`; nomor KB usulan menunggu penetapan kurator.

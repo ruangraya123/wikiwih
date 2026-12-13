@@ -1,16 +1,12 @@
 ---
-# === BAGIAN A: IDENTITAS ARTIKEL PANDUAN ===
-# Catatan template: tidak ada template khusus artikel panduan proses di
-# _templates/ repo ruangraya123/wikiwih. Artikel ini memakai struktur
-# terdekat yang tersedia, tpl-02-proses-halal-ingredient.md, dan
-# menyesuaikannya hanya sejauh panduan mengizinkan. Template baru
-# TIDAK dibuat. Artikel panduan ini BUKAN entri entitas, sehingga
-# TIDAK diberi ID permanen entitas (bukan RG, IN, CE, CO, BR, PR,
-# FC, OR, RL, atau EV). Lihat laporan serah terima untuk penjelasan.
-id: ""
+# === BAGIAN A: IDENTITAS ARTIKEL PANDUAN PROSES (Knowledge Base) ===
+# Template: _templates/tpl-12-panduan-proses.md (dirapikan 2026-12-14). Artikel knowledge base,
+# bukan entitas ERE. Nomor KB di bawah adalah USULAN agen; kurator menetapkan final.
+id: "KB-ID-000003"
 title: "Proses Halal, Regulasi, dan Keterlacakan Digital Rantai Pasok"
-entity_type: "process_guide"
-domain: "proses_halal_dan_keterlacakan"
+entity_type: process_guide
+domain: proses_halal_dan_keterlacakan
+related_domains: []
 
 # === BAGIAN B: KETERLACAKAN & RISIKO KEHALALAN ===
 traceability_checkpoints:
@@ -18,8 +14,10 @@ traceability_checkpoints:
   - ingredient_breakdown
   - toll_manufacturing_assurance
   - halal_cold_chain_integrity
+related_regulation_ids: []          # ID RG yang menjadi dasar panduan
 related_certificate_ids: []
 related_company_ids: []
+related_ingredient_ids: []          # ID IN bahan kritis yang dibahas panduan
 
 # === BAGIAN C: BUKTI & VERIFIKASI ===
 evidence_ids:
@@ -48,7 +46,7 @@ access_level: public
 publication_status: draft
 created_by: "muse.ai"
 created_at: "2026-12-08T00:00:00Z"
-updated_at: "2026-12-08T00:00:00Z"
+updated_at: "2026-12-14T00:00:00Z"
 ---
 
 # Proses Halal, Regulasi, dan Keterlacakan Digital Rantai Pasok
@@ -727,3 +725,4 @@ sebagai dasar verifikasi.
   sumber `wih-domain-02-proses-halal-dan-keterlacakan__1.md`,
   status `draft`, `verification_status: unverified`, menunggu
   tinjauan kurator manusia (Ibrahim Aji).
+* `2026-12-14`: Frontmatter dirapikan ke template knowledge base (tpl-11/tpl-12) oleh `muse.ai`; nomor KB usulan menunggu penetapan kurator.

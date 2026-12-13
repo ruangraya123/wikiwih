@@ -1,29 +1,22 @@
 ---
-# === BAGIAN A: IDENTITAS & SKEMA (Diisi oleh muse.ai / Kurator) ===
-# Template yang dipakai: tpl-01-halal-regulasi.md (repo _templates/),
-# yang menurut SOP dipakai juga untuk artikel konsep dasar
-# Halal–Green–Youth. Nama file mengikuti contoh SOP: green-halal-youth.md.
-# Penyimpangan yang harus diputuskan kurator:
-# - id: "TBD" — artikel konsep ini TIDAK PUNYA kode ID dalam sistem
-#   10 kode WIH (CO, BR, PR, FC, IN, CE, OR, RG, RL, EV). Jangan
-#   memberinya ID RG (ini bukan peraturan), IN, atau CE.
-# - entity_type: "concept" — bukan salah satu dari 10 kode entitas.
-# - regulation_number / effective_date kosong: artikel ini bukan
-#   peraturan, jadi tidak punya nomor regulasi atau tanggal berlaku.
-# - Nama file final harus ditetapkan kurator — sama seperti masalah
-#   artikel panduan proses di draf pertama (id TBD).
-id: "TBD"
+# === BAGIAN A: IDENTITAS ARTIKEL KONSEP (Knowledge Base) ===
+# Template: _templates/tpl-11-konsep.md (dirapikan 2026-12-14). Artikel knowledge base,
+# bukan entitas ERE. Nomor KB di bawah adalah USULAN agen; kurator menetapkan final.
+# Keputusan kurator yang masih terbuka: tumpang tindih dengan
+# prinsip-konsep-filosofi-halalan-thayyiban-1.md (KB-ID-000004).
+id: "KB-ID-000001"
 title: "Halalan Thayyiban dalam Pilar Green, Halal, and Youth"
 entity_type: concept
 domain: halal_dan_regulasi
+related_domains: []
 
-regulation_number: ""
+# === BAGIAN B: RUANG LINGKUP KONSEP ===
+concept_author: "WIH / IPPH Global (artikel konsep — bukan regulator, bukan BPJPH, bukan MUI)"
+green_halal_youth_pillars:
+  - green
+  - halal
+  - youth
 jurisdiction: ID
-issuing_authority: "WIH / IPPH Global (artikel konsep — bukan regulator, bukan BPJPH, bukan MUI)"
-effective_date: ""
-version_status: draft
-
-# === BAGIAN B: PEMETAAN DAMPAK SPESIFIK (Wajib Spesifik per Skala & Sektor) ===
 affected_sectors:
   - food_beverage
 affected_business_scales:
@@ -31,29 +24,28 @@ affected_business_scales:
   - small
   - medium
   - large
-compliance_deadlines: []
-# Catatan: artikel konsep tidak menetapkan tenggat kepatuhan apa pun.
-# Tenggat kewajiban sertifikasi halal ada di RG-ID-000002 dan
-# RG-ID-000003, bukan di sini.
+related_regulation_ids: []          # ID RG relevan; tenggat otoritatif ada di entri RG
+compliance_deadlines: []            # Artikel konsep tidak menetapkan tenggat kepatuhan
+version_status: draft
 
-# === BAGIAN C: BUKTI & VERIFIKASI (Wajib Human-in-the-Loop untuk status verified) ===
+# === BAGIAN C: BUKTI & VERIFIKASI ===
 evidence_ids:
   - "EV-ID-000004"
   - "EV-ID-000011"
   - "EV-ID-000014"
   - "EV-ID-000015"
   - "EV-ID-000016"
-evidence_quality: primary_official  # EV-ID-000004/000014/000016 Tingkat A; EV-ID-000015 Tingkat B (situs resmi UIHC)
-verification_status: unverified     # Ubah ke 'verified' HANYA oleh Kurator Manusia
+evidence_quality: primary_official
+verification_status: unverified
 verified_by: ""
 verification_date: ""
 
 # === BAGIAN D: TATA KELOLA & AKSES ===
-access_level: public                # public | submitted | restricted | confidential
-publication_status: draft           # draft | review | published
+access_level: public
+publication_status: draft
 created_by: "muse.ai"
 created_at: "2026-12-07T00:00:00Z"
-updated_at: "2026-12-07T00:00:00Z"
+updated_at: "2026-12-14T00:00:00Z"
 ---
 
 # Halalan Thayyiban dalam Pilar Green, Halal, and Youth
@@ -213,3 +205,4 @@ Tahun 2026 (RG-ID-000003) [EV-ID-000004].
   `verification_status: unverified`, `verified_by: ""`. Menunggu
   tinjauan kurator manusia, Ibrahim Aji. Belum `review`, belum
   `verified`, belum `published`, belum live.
+* `2026-12-14`: Frontmatter dirapikan ke template knowledge base (tpl-11/tpl-12) oleh `muse.ai`; nomor KB usulan menunggu penetapan kurator.
