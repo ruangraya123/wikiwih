@@ -17,7 +17,8 @@ GAGAL (exit 1) — deploy dibatalkan:
   - ID bernomor duplikat (dua file dengan ID yang sama persis,
     mis. dua EV-ID-000028)
   - file evidence dengan ID bernomor (bukan placeholder) tanpa
-    `source_url` yang terisi
+    `source_url` yang terisi, kecuali materi `access_level: submitted`
+    (serahan internal memang tidak punya URL publik; cukup peringatan)
   - entri `verified` atau `published` dengan `verified_by` kosong
     (hanya kurator yang boleh menandai verified/published, dan
     saat itu verified_by wajib terisi)
@@ -237,7 +238,7 @@ def main():
             src = fm.get("source_url")
             src_missing = src is None or str(src).strip() == ""
             numbered = bool(entry_id) and bool(NUMBERED_ID.match(entry_id))
-            if src_missing and numbered:
+            if src_missing and numbered and str(fm.get("access_level")) != "submitted":
                 fail(rel, "file evidence bernomor tanpa `source_url` yang terisi")
             elif src_missing:
                 warn(
