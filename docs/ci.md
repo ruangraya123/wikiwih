@@ -87,9 +87,10 @@ merge PR #1) — dengan peringatan, tanpa kegagalan.
 - Server: `raya`, `103.150.227.99`, Ubuntu 24.04. Domain wiki
   `wiki.ruangraya.com` (nginx vhost + SSL Certbot), nginx root
   `/var/www/wiki.ruangraya.com/html/`, `try_files $uri $uri.html $uri/ =404`.
-  Catatan: `ruangraya.com` masih menyajikan salinan wiki lama (build
-  commit `c02dbca`) — nasibnya (redirect / landing terpisah) belum
-  diputuskan, lihat PR migrasi domain.
+  Catatan: `ruangraya.com` adalah landing page terpisah (tulisan besar
+  "Cek Wiki Industri Halal" yang mengarah ke `wiki.ruangraya.com`), bukan
+  wiki — deploy WIH hanya ke `/var/www/wiki.ruangraya.com/html/`, jangan
+  pernah diarahkan ke root `ruangraya.com`.
 - Konten Quartz di `/home/muse/quartz/content/antrian-entri/`
   (URL lama `/antrian-entri/...` dipertahankan). LiteLLM di port 4000
   tidak boleh diganggu; preview Quartz di port 8080.
