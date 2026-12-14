@@ -51,8 +51,8 @@ MAIN_COMMIT="$(git rev-parse --short HEAD)"
 echo "Main commit: $MAIN_COMMIT"
 
 echo "=== 2. Hitung file Markdown di main ==="
-CONTENT_COUNT="$(find 01-halal-dan-regulasi 02-proses-halal-dan-keterlacakan 04-wakaf-produktif-dan-masjid 05-relasi-dan-bukti -name '*.md' 2>/dev/null | wc -l)"
-echo "File di 01/02/04/05: $CONTENT_COUNT (diharapkan 29 pada main pasca-PR #1)"
+CONTENT_COUNT="$(find 01-halal-dan-regulasi 02-proses-halal-dan-keterlacakan 03-industri-halal-dan-rantai-nilai 04-wakaf-produktif-dan-masjid 05-relasi-dan-bukti -name '*.md' 2>/dev/null | wc -l)"
+echo "File di 01/02/03/04/05: $CONTENT_COUNT"
 LAPORAN_COUNT="$(ls docs/review/laporan-serah-terima/*.md 2>/dev/null | wc -l)"
 echo "File di docs/review/laporan-serah-terima/: $LAPORAN_COUNT (diharapkan 9: 8 laporan + README.md)"
 
@@ -63,9 +63,10 @@ echo "Backup: $BACKUP_DIR"
 
 echo "=== 4. Sinkron konten DARI GitHub main, URL tetap /antrian-entri/... ==="
 cd "$QUARTZ_DIR/content/antrian-entri"
-rm -rf 01-halal-dan-regulasi 02-proses-halal-dan-keterlacakan 04-wakaf-produktif-dan-masjid 05-relasi-dan-bukti laporan
+rm -rf 01-halal-dan-regulasi 02-proses-halal-dan-keterlacakan 03-industri-halal-dan-rantai-nilai 04-wakaf-produktif-dan-masjid 05-relasi-dan-bukti laporan
 cp -a "$WIKI_SOURCE/01-halal-dan-regulasi" .
 cp -a "$WIKI_SOURCE/02-proses-halal-dan-keterlacakan" .
+cp -a "$WIKI_SOURCE/03-industri-halal-dan-rantai-nilai" .
 cp -a "$WIKI_SOURCE/04-wakaf-produktif-dan-masjid" .
 cp -a "$WIKI_SOURCE/05-relasi-dan-bukti" .
 mkdir -p laporan
@@ -73,7 +74,7 @@ cp -a "$WIKI_SOURCE/docs/review/laporan-serah-terima/"*.md laporan/
 rm -f laporan/README.md   # README penjelasan, bukan halaman konten
 find . -name '.gitkeep' -delete
 SYNCED="$(find . -name '*.md' | wc -l)"
-echo "File Markdown di antrian-entri setelah sinkron: $SYNCED (diharapkan 37: 3+2+2+22+8)"
+echo "File Markdown di antrian-entri setelah sinkron: $SYNCED"
 
 echo "=== 4b. Cek status (HANYA LAPOR, JANGAN UBAH) ==="
 grep -h -m1 'publication_status:' 01-halal-dan-regulasi/konsep/green-halal-youth.md || true
@@ -81,7 +82,12 @@ grep -h -m1 'verification_status:' 01-halal-dan-regulasi/konsep/green-halal-yout
 grep -h -m1 'verified_by:' 01-halal-dan-regulasi/konsep/green-halal-youth.md || true
 echo "Status di atas dibiarkan apa adanya. Kalau ada yang verified/published, itu keputusan kurator."
 
-echo "=== 5. Update index.md: sumber sekarang GitHub main ==="
+echo "=== 5. Beranda dari repo: salin index.md GitHub main, lalu stempel commit ==="
+# Beranda (index.md) kini hidup di repo GitHub dan melewati review kurator
+# seperti entri lain. Salin versi repo menimpa salinan server (backup konten
+# lama sudah dibuat di langkah 3), lalu perbarui stempel commit-nya.
+cp -a "$WIKI_SOURCE/index.md" "$QUARTZ_DIR/content/index.md"
+echo "index.md: disalin dari GitHub main"
 python3 - <<PY
 import re
 p = "$QUARTZ_DIR/content/index.md"
