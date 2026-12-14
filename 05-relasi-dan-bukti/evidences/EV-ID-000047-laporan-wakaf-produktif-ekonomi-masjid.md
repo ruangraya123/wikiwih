@@ -1,5 +1,5 @@
 ---
-id: "EV-ID-XXXXXX-laporan-wakaf-produktif-ekonomi-masjid"
+id: "EV-ID-000047"
 entity_type: evidence
 domain: relasi_dan_bukti
 title: "Laporan Riset Terstruktur: Wakaf Produktif dan Ekonomi Masjid (materi serahan James)"
@@ -19,7 +19,7 @@ access_level: submitted
 publication_status: draft
 created_by: "muse.ai"
 created_at: "2026-12-09T07:47:00Z"
-updated_at: "2026-12-09T07:47:00Z"
+updated_at: "2026-12-14T00:00:00Z"
 ---
 
 # Bukti: Laporan Riset Terstruktur Wakaf Produktif dan Ekonomi Masjid
@@ -41,3 +41,4 @@ Tingkat D (`secondary_source`) — materi serahan internal. Tidak dipakai sendir
 
 ## Riwayat Perubahan
 * `2026-12-09`: Draf awal disusun oleh `muse.ai`.
+* `2026-12-14`: ID ditetapkan dari placeholder menjadi EV-ID-000047 (usulan penomoran agen, penetapan final kurator).

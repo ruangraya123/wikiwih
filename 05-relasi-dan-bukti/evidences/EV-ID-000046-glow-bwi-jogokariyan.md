@@ -1,5 +1,5 @@
 ---
-id: "EV-ID-XXXXXX-glow-bwi-jogokariyan"
+id: "EV-ID-000046"
 entity_type: evidence
 domain: relasi_dan_bukti
 title: "Model Baru Wakaf Produktif di Masjid Jogokariyan — GLOW, Badan Wakaf Indonesia"
@@ -19,7 +19,7 @@ access_level: public
 publication_status: draft
 created_by: "muse.ai"
 created_at: "2026-12-09T07:47:00Z"
-updated_at: "2026-12-09T07:47:00Z"
+updated_at: "2026-12-14T00:00:00Z"
 ---
 
 # Bukti: Model Wakaf Produktif Masjid Jogokariyan — GLOW BWI
@@ -41,3 +41,4 @@ Tingkat C (`institutional`) — publikasi institusi/konferensi. Tidak cukup send
 
 ## Riwayat Perubahan
 * `2026-12-09`: Draf awal disusun oleh `muse.ai`.
+* `2026-12-14`: ID ditetapkan dari placeholder menjadi EV-ID-000046 (usulan penomoran agen, penetapan final kurator).

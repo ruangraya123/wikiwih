@@ -65,7 +65,8 @@ Lihat `scripts/validate-wih.py` (docstring di atas file). Ringkasnya:
 **Gagal (deploy dibatalkan):** frontmatter hilang / YAML tidak valid;
 `title` atau `id` hilang; `publication_status` / `verification_status`
 di luar kosakata; ID bernomor duplikat; file evidence **bernomor**
-tanpa `source_url`; entri `verified` / `published` dengan `verified_by`
+tanpa `source_url` (kecuali materi `submitted`, yang cukup
+diperingatkan); entri `verified` / `published` dengan `verified_by`
 kosong.
 
 **Peringatan (lulus, tapi butuh keputusan kurator):** `id` kosong /

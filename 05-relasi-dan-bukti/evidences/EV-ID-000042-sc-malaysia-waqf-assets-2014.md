@@ -1,5 +1,5 @@
 ---
-id: "EV-ID-XXXXXX-sc-malaysia-waqf-assets-2014"
+id: "EV-ID-000042"
 entity_type: evidence
 domain: relasi_dan_bukti
 title: "Waqf Assets: Development, Governance and the Role of Islamic Capital Market — Bab Kasus Singapura (Sukuk Musyarakah Bencoolen)"
@@ -18,7 +18,7 @@ access_level: public
 publication_status: draft
 created_by: "muse.ai"
 created_at: "2026-12-07T09:08:00Z"
-updated_at: "2026-12-07T09:08:00Z"
+updated_at: "2026-12-14T00:00:00Z"
 ---
 
 # Bukti: Waqf Assets (Securities Commission Malaysia, 2014)
@@ -40,3 +40,4 @@ Tingkat C (`institutional`). Dipakai untuk merinci nominal sukuk Bencoolen yang 
 
 ## Riwayat Perubahan
 * `2026-12-07`: Draf awal disusun oleh `muse.ai`.
+* `2026-12-14`: ID ditetapkan dari placeholder menjadi EV-ID-000042 (usulan penomoran agen, penetapan final kurator).

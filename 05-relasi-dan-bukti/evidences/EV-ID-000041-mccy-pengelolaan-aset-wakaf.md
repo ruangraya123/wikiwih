@@ -1,5 +1,5 @@
 ---
-id: "EV-ID-XXXXXX-mccy-pengelolaan-aset-wakaf"
+id: "EV-ID-000041"
 entity_type: evidence
 domain: relasi_dan_bukti
 title: "Management of Wakaf Assets — Jawaban Resmi MCCY Singapura tentang Pengelolaan Aset Wakaf"
@@ -19,7 +19,7 @@ access_level: public
 publication_status: draft
 created_by: "muse.ai"
 created_at: "2026-12-07T09:08:00Z"
-updated_at: "2026-12-07T09:08:00Z"
+updated_at: "2026-12-14T00:00:00Z"
 ---
 
 # Bukti: Management of Wakaf Assets (MCCY)
@@ -41,3 +41,4 @@ Tingkat A (`primary_official`) — dokumen resmi pemerintah. Boleh menopang veri
 
 ## Riwayat Perubahan
 * `2026-12-07`: Draf awal disusun oleh `muse.ai`.
+* `2026-12-14`: ID ditetapkan dari placeholder menjadi EV-ID-000041 (usulan penomoran agen, penetapan final kurator).

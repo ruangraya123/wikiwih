@@ -1,5 +1,5 @@
 ---
-id: "EV-ID-XXXXXX-warees-about-us"
+id: "EV-ID-000043"
 entity_type: evidence
 domain: relasi_dan_bukti
 title: "About Warees Investments — Profil Resmi WAREES Investments Pte Ltd"
@@ -20,7 +20,7 @@ access_level: public
 publication_status: draft
 created_by: "muse.ai"
 created_at: "2026-12-07T09:08:00Z"
-updated_at: "2026-12-07T09:08:00Z"
+updated_at: "2026-12-14T00:00:00Z"
 ---
 
 # Bukti: About Warees Investments
@@ -42,3 +42,4 @@ Tingkat B (`primary_entity`) — situs resmi entitas. Boleh menopang verifikasi 
 
 ## Riwayat Perubahan
 * `2026-12-07`: Draf awal disusun oleh `muse.ai`.
+* `2026-12-14`: ID ditetapkan dari placeholder menjadi EV-ID-000043 (usulan penomoran agen, penetapan final kurator).

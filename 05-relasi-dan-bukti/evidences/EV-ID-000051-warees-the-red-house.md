@@ -1,5 +1,5 @@
 ---
-id: "EV-ID-XXXXXX-warees-the-red-house"
+id: "EV-ID-000051"
 entity_type: evidence
 domain: relasi_dan_bukti
 title: "The Red House — Halaman Proyek Resmi WAREES Investments dan Skema 3I"
@@ -19,7 +19,7 @@ access_level: public
 publication_status: draft
 created_by: "muse.ai"
 created_at: "2026-12-09T07:47:00Z"
-updated_at: "2026-12-09T07:47:00Z"
+updated_at: "2026-12-14T00:00:00Z"
 ---
 
 # Bukti: The Red House — WAREES
@@ -41,3 +41,4 @@ Tingkat B (`primary_entity`) — situs resmi entitas. Status entri tetap `unveri
 
 ## Riwayat Perubahan
 * `2026-12-09`: Draf awal disusun oleh `muse.ai`.
+* `2026-12-14`: ID ditetapkan dari placeholder menjadi EV-ID-000051 (usulan penomoran agen, penetapan final kurator).

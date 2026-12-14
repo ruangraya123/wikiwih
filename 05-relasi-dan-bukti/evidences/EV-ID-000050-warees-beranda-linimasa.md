@@ -1,5 +1,5 @@
 ---
-id: "EV-ID-XXXXXX-warees-beranda-linimasa"
+id: "EV-ID-000050"
 entity_type: evidence
 domain: relasi_dan_bukti
 title: "Beranda dan Linimasa Resmi WAREES Investments"
@@ -19,7 +19,7 @@ access_level: public
 publication_status: draft
 created_by: "muse.ai"
 created_at: "2026-12-09T07:47:00Z"
-updated_at: "2026-12-09T07:47:00Z"
+updated_at: "2026-12-14T00:00:00Z"
 ---
 
 # Bukti: Beranda dan Linimasa WAREES Investments
@@ -41,3 +41,4 @@ Tingkat B (`primary_entity`) — situs resmi entitas. Status entri tetap `unveri
 
 ## Riwayat Perubahan
 * `2026-12-09`: Draf awal disusun oleh `muse.ai`.
+* `2026-12-14`: ID ditetapkan dari placeholder menjadi EV-ID-000050 (usulan penomoran agen, penetapan final kurator).

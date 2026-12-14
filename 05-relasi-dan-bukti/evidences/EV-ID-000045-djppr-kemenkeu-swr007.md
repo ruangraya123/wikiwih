@@ -1,5 +1,5 @@
 ---
-id: "EV-ID-XXXXXX-djppr-kemenkeu-swr007"
+id: "EV-ID-000045"
 entity_type: evidence
 domain: relasi_dan_bukti
 title: "Rilis DJPPR Kemenkeu: Sukuk Wakaf Ritel Seri SWR007 Imbalan 6,7% (via BWI) dan Materi CWLS Ritel Kemenkeu"
@@ -20,7 +20,7 @@ access_level: public
 publication_status: draft
 created_by: "muse.ai"
 created_at: "2026-12-09T07:47:00Z"
-updated_at: "2026-12-09T07:47:00Z"
+updated_at: "2026-12-14T00:00:00Z"
 ---
 
 # Bukti: Rilis DJPPR Kemenkeu — SWR007
@@ -43,3 +43,4 @@ Tingkat A (`primary_official`) — dokumen/rilis resmi pemerintah. Tetap tidak m
 
 ## Riwayat Perubahan
 * `2026-12-09`: Draf awal disusun oleh `muse.ai`.
+* `2026-12-14`: ID ditetapkan dari placeholder menjadi EV-ID-000045 (usulan penomoran agen, penetapan final kurator).
