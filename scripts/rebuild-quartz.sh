@@ -11,8 +11,9 @@
 #   2. backup konten Quartz lama, lalu sinkron konten DARI GitHub main
 #      ke /home/muse/quartz/content/antrian-entri/ (URL lama /antrian-entri/...
 #      dipertahankan — TIDAK memakai path bare /01-.../)
-#   3. build Quartz bersih + inject strip logo footer (scripts/wih-footer-inject.py)
-#      + preview di port 8080 (curl check)
+#   3. build Quartz bersih + preview di port 8080 (curl check),
+#      lalu inject strip logo footer (scripts/wih-footer-inject.py)
+#      SESUDAH preview — build --serve membangun ulang public/.
 # Yang TIDAK dilakukan skrip ini:
 #   - TIDAK mengubah status apa pun (draft/unverified/verified_by dibiarkan
 #     apa adanya — hanya kurator Ibrahim Aji yang mengubahnya)
@@ -116,8 +117,6 @@ echo "=== 6. Build Quartz (clean) ==="
 cd "$QUARTZ_DIR"
 rm -rf public
 npx quartz build
-echo "--- inject strip logo footer + email ---"
-python3 "$WIKI_SOURCE/scripts/wih-footer-inject.py" public || echo "PERINGATAN: inject footer gagal — footer tanpa strip logo, cek manual"
 echo "--- hasil build ---"
 du -sh public
 cat public/CNAME
@@ -139,7 +138,14 @@ if ss -ltn 2>/dev/null | grep -q ':8080'; then
   done
   if ss -ltn 2>/dev/null | grep -q ':8080'; then
     echo "PERINGATAN: port 8080 masih dipakai (bukan serve Quartz kita) — lewati preview, lanjut deploy"
-    echo "=== SELESAI — public/ siap. Deploy (di workflow, sebagai ubuntu): sudo rsync -av --delete $QUARTZ_DIR/public/ /var/www/wiki.ruangraya.com/html/ ==="
+    echo "--- inject strip logo footer + email (sesudah preview) ---"
+# Inject WAJIB sesudah preview: build --serve di langkah 7 membangun
+# ulang public/ dari nol dan menghapus hasil inject langkah 6
+# (terbukti pada run sukses pertama 50128382819: footer produksi
+# kehilangan strip logo). Di titik ini public/ final, siap deploy.
+python3 "$WIKI_SOURCE/scripts/wih-footer-inject.py" public || echo "PERINGATAN: inject footer gagal — footer tanpa strip logo, cek manual"
+
+echo "=== SELESAI — public/ siap. Deploy (di workflow, sebagai ubuntu): sudo rsync -av --delete $QUARTZ_DIR/public/ /var/www/wiki.ruangraya.com/html/ ==="
     exit 0
   fi
 fi
@@ -182,4 +188,11 @@ done
 if ss -ltn 2>/dev/null | grep -q ':8080'; then
   echo "PERINGATAN: port 8080 masih dipakai setelah preview dimatikan — lanjut deploy, cek manual nanti"
 fi
+echo "--- inject strip logo footer + email (sesudah preview) ---"
+# Inject WAJIB sesudah preview: build --serve di langkah 7 membangun
+# ulang public/ dari nol dan menghapus hasil inject langkah 6
+# (terbukti pada run sukses pertama 50128382819: footer produksi
+# kehilangan strip logo). Di titik ini public/ final, siap deploy.
+python3 "$WIKI_SOURCE/scripts/wih-footer-inject.py" public || echo "PERINGATAN: inject footer gagal — footer tanpa strip logo, cek manual"
+
 echo "=== SELESAI — public/ siap. Deploy (di workflow, sebagai ubuntu): sudo rsync -av --delete $QUARTZ_DIR/public/ /var/www/wiki.ruangraya.com/html/ ==="
