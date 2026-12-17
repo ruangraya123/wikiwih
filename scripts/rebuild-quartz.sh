@@ -146,7 +146,16 @@ fi
 echo "port 8080 bebas"
 npx quartz build --serve --port 8080 > /tmp/quartz-serve.log 2>&1 &
 SERVE_PID=$!
-sleep 25
+# Tunggu port 8080 benar-benar melayani, maksimal ~90 detik.
+# build --serve membangun ulang dari nol; build dingin bisa
+# memakan >25 detik (teramati 46 detik pada run 50120105485
+# attempt 5), sehingga sleep tetap 25 membuat curl check di
+# bawah gagal padahal build-nya sehat.
+for i in $(seq 1 45); do
+  curl -s -o /dev/null http://127.0.0.1:8080/ && break
+  kill -0 "$SERVE_PID" 2>/dev/null || break
+  sleep 2
+done
 check() { # check <url> <label>
   code="$(curl -sL -o /dev/null -w '%{http_code}' "$1")"
   echo "$2: HTTP $code ($1)"
