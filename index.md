@@ -15,55 +15,20 @@ WIH dibangun di atas tiga pilar: **Green** (keberlanjutan), **Halal**
 pengantarnya di
 [[antrian-entri/01-halal-dan-regulasi/konsep/green-halal-youth|Halalan Thayyiban dalam Pilar Green, Halal, and Youth]].
 
-## Mulai dari kebutuhan Anda
+<div class="wih-meta">Basis pengetahuan IPPH Global • Green • Halal • Youth • <a href="https://github.com/ruangraya123/wikiwih">Repositori GitHub</a></div>
 
-- **Saya UMK dan ingin produk saya bersertifikat halal.**
-  Mulai dari penahapan kewajiban sertifikasi di
-  [[antrian-entri/01-halal-dan-regulasi/regulasi/RG-ID-000003-pp-40-2026-penahapan-sertifikasi-halal|PP 40/2026: Penahapan Sertifikasi Halal]],
-  lalu pahami kewajiban audit dan pelaporan berkala di
-  [[antrian-entri/02-proses-halal-dan-keterlacakan/panduan-keterlacakan/audit-maklon-pelaporan-6-bulanan-dan-klasifikasi-produk|Audit Maklon dan Pelaporan 6 Bulanan]].
-- **Saya pendamping, peneliti, atau pelaku industri.**
-  Telusuri fondasi konsep dan buktinya: [[antrian-entri/01-halal-dan-regulasi/konsep/prinsip-konsep-filosofi-halalan-thayyiban-1|Prinsip dan Filosofi Halalan Thayyiban]],
-  [[antrian-entri/01-halal-dan-regulasi/konsep/ekosistem-industri-halal-dan-umkm-desa|Ekosistem Industri Halal dan UMKM Desa]],
-  dan [[antrian-entri/02-proses-halal-dan-keterlacakan/panduan-keterlacakan/keterlacakan-rantai-pasok-halal-empat-simpul|Keterlacakan Rantai Pasok Halal: Empat Simpul]].
-- **Saya konsumen yang ingin memahami halal lebih dalam.**
-  Mulai dari [[antrian-entri/01-halal-dan-regulasi/konsep/green-halal-youth|Halalan Thayyiban dalam Pilar Green, Halal, and Youth]]
-  dan [[antrian-entri/02-proses-halal-dan-keterlacakan/panduan-keterlacakan/proses-halal-dan-keterlacakan-digital-rantai-pasok-1|Proses Halal dan Keterlacakan Digital Rantai Pasok]].
-
-## Jelajahi per domain
-
-### Halal dan Regulasi
-- [[antrian-entri/01-halal-dan-regulasi/regulasi/RG-ID-000003-pp-40-2026-penahapan-sertifikasi-halal|RG-ID-000003 — PP 40/2026: Penahapan Sertifikasi Halal]]
-- [[antrian-entri/01-halal-dan-regulasi/konsep/green-halal-youth|KB-ID-000001 — Halalan Thayyiban dalam Pilar Green, Halal, and Youth]]
-- [[antrian-entri/01-halal-dan-regulasi/konsep/prinsip-konsep-filosofi-halalan-thayyiban-1|KB-ID-000004 — Prinsip, Konsep, dan Filosofi Halalan Thayyiban]]
-- [[antrian-entri/01-halal-dan-regulasi/konsep/ekosistem-industri-halal-dan-umkm-desa|KB-ID-000005 — Ekosistem Industri Halal dan UMKM Desa]]
-
-### Proses Halal dan Keterlacakan
-- [[antrian-entri/02-proses-halal-dan-keterlacakan/panduan-keterlacakan/keterlacakan-rantai-pasok-halal-empat-simpul|KB-ID-000002 — Keterlacakan Rantai Pasok Halal: Empat Simpul]]
-- [[antrian-entri/02-proses-halal-dan-keterlacakan/panduan-keterlacakan/proses-halal-dan-keterlacakan-digital-rantai-pasok-1|KB-ID-000003 — Proses Halal dan Keterlacakan Digital Rantai Pasok]]
-- [[antrian-entri/02-proses-halal-dan-keterlacakan/panduan-keterlacakan/audit-maklon-pelaporan-6-bulanan-dan-klasifikasi-produk|KB-ID-000006 — Audit Maklon, Pelaporan 6 Bulanan, dan Klasifikasi Produk]]
-
-### Industri Halal dan Rantai Nilai
-Sedang dikembangkan: entri rantai nilai F&B per tahap, dari hulu sampai
-konsumen, menyusul dalam pembaruan berikutnya.
-
-### Wakaf Produktif dan Masjid
-- [[antrian-entri/04-wakaf-produktif-dan-masjid/studi-kasus-wakaf/OR-ID-000001-benchmark-wakaf-produktif-warees-singapura|OR-ID-000001 — Benchmark Wakaf Produktif: WAREES Singapura]]
-- [[antrian-entri/04-wakaf-produktif-dan-masjid/studi-kasus-wakaf/OR-ID-000002-model-wakaf-produktif-dan-ekonomi-masjid|OR-ID-000002 — Model Wakaf Produktif dan Ekonomi Masjid]]
-
-### Bukti dan Sumber
-Setiap klaim penting di WIH ditopang berkas bukti (EV) yang dapat ditelusuri
-sumbernya, dari teks resmi peraturan di JDIH BPJPH sampai laporan lembaga.
-Lihat folder Bukti pada menu samping, atau mulai dari
-[[antrian-entri/05-relasi-dan-bukti/evidences/EV-ID-000010-jdih-bpjph-pp-40-2026|EV-ID-000010 — Teks Resmi PP 40/2026 di JDIH BPJPH]].
-
-## Entri unggulan
-
-- **Regulasi terbaru:** [[antrian-entri/01-halal-dan-regulasi/regulasi/RG-ID-000003-pp-40-2026-penahapan-sertifikasi-halal|PP 40/2026 dan penahapan kewajiban sertifikasi halal]] — UMK memiliki waktu sampai 17 Oktober 2028.
-- **Panduan praktis:** [[antrian-entri/02-proses-halal-dan-keterlacakan/panduan-keterlacakan/audit-maklon-pelaporan-6-bulanan-dan-klasifikasi-produk|Audit maklon dan pelaporan 6 bulanan]] untuk pelaku usaha yang memproduksi lewat pihak ketiga.
-- **Studi kasus:** [[antrian-entri/04-wakaf-produktif-dan-masjid/studi-kasus-wakaf/OR-ID-000001-benchmark-wakaf-produktif-warees-singapura|Benchmark wakaf produktif WAREES Singapura]] sebagai rujukan pengembangan wakaf di Indonesia.
-
-## Status, kurator, dan batasan
+<div class="wih-cards">
+<a class="wih-card wih-c-terracotta" href="antrian-entri/01-halal-dan-regulasi/jalur-umk-sertifikasi-halal"><span class="wih-card-title">UMK Sertifikasi Halal</span><span class="wih-card-label">Jalur 01 · Untuk pelaku usaha</span><span class="wih-card-desc">Penahapan kewajiban, biaya, dan audit maklon — mulai dari PP 40/2026.</span><svg viewBox="0 0 100 80"><path d="M10 80 V45 A40 40 0 0 1 90 45 V80 Z" fill="rgba(255,255,255,0.35)"/><circle cx="50" cy="52" r="4" fill="#2b2118"/><path d="M42 62 Q50 68 58 62" stroke="#2b2118" stroke-width="3" fill="none" stroke-linecap="round"/></svg></a>
+<a class="wih-card wih-c-forest" href="antrian-entri/02-proses-halal-dan-keterlacakan/jalur-pemuda-jadi-produsen"><span class="wih-card-title">Pemuda Jadi Produsen</span><span class="wih-card-label">Jalur 02 · Untuk anak muda</span><span class="wih-card-desc">Tiga jalan masuk industri halal: memproduksi, memilih dan bertanya, kebijakan.</span><svg viewBox="0 0 100 80"><path d="M50 80 V40" stroke="#2b2118" stroke-width="4" stroke-linecap="round"/><path d="M50 45 C35 45 28 32 28 20 C42 22 50 32 50 45 Z" fill="rgba(255,255,255,0.4)"/><path d="M50 38 C65 38 72 26 72 14 C58 16 50 26 50 38 Z" fill="rgba(255,255,255,0.55)"/></svg></a>
+<a class="wih-card wih-c-blue" href="antrian-entri/02-proses-halal-dan-keterlacakan/jalur-pendamping-peneliti"><span class="wih-card-title">Pendamping &amp; Peneliti</span><span class="wih-card-label">Jalur 03 · Fondasi &amp; bukti</span><span class="wih-card-desc">Empat simpul keterlacakan dan peta masalah industri halal Indonesia.</span><svg viewBox="0 0 100 80"><circle cx="28" cy="55" r="9" fill="rgba(255,255,255,0.4)"/><circle cx="72" cy="55" r="9" fill="rgba(255,255,255,0.4)"/><circle cx="50" cy="28" r="9" fill="rgba(255,255,255,0.55)"/><path d="M35 50 L44 35 M65 50 L56 35 M37 55 H63" stroke="#2b2118" stroke-width="3"/></svg></a>
+<a class="wih-card wih-c-mustard" href="antrian-entri/01-halal-dan-regulasi/jalur-konsumen-bertanya"><span class="wih-card-title">Konsumen Bertanya</span><span class="wih-card-label">Jalur 04 · Empat Pertanyaan</span><span class="wih-card-desc">Empat pertanyaan sebelum membeli dan membuat.</span><svg viewBox="0 0 100 80"><circle cx="50" cy="42" r="30" fill="rgba(255,255,255,0.35)"/><text x="50" y="56" font-size="38" text-anchor="middle" fill="#2b2118" font-family="Georgia, serif" font-weight="bold">?</text></svg></a>
+<a class="wih-card wih-c-sage" href="antrian-entri/01-halal-dan-regulasi/"><span class="wih-card-title">Halal &amp; Regulasi</span><span class="wih-card-label">Domain 01 · 16 entri</span><span class="wih-card-desc">Fondasi halalan thayyiban, penahapan sertifikasi, dan peta masalah UMK.</span><svg viewBox="0 0 100 80"><rect x="22" y="34" width="56" height="42" rx="4" fill="rgba(255,255,255,0.35)"/><path d="M30 34 V26 a20 12 0 0 1 40 0 V34" stroke="#2b2118" stroke-width="4" fill="none"/></svg></a>
+<a class="wih-card wih-c-teal" href="antrian-entri/02-proses-halal-dan-keterlacakan/"><span class="wih-card-title">Proses &amp; Keterlacakan</span><span class="wih-card-label">Domain 02 · 4 entri</span><span class="wih-card-desc">Empat simpul: asal bahan, ingredient, maklon, rantai dingin.</span><svg viewBox="0 0 100 80"><path d="M8 62 C28 30 44 70 62 40 C74 20 86 34 94 26" stroke="#2b2118" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="8" cy="62" r="5" fill="rgba(255,255,255,0.6)"/><circle cx="94" cy="26" r="5" fill="rgba(255,255,255,0.6)"/></svg></a>
+<a class="wih-card wih-c-coral" href="antrian-entri/03-industri-halal-dan-rantai-nilai/"><span class="wih-card-title">Rantai Nilai F&amp;B</span><span class="wih-card-label">Domain 03 · 6 entri</span><span class="wih-card-desc">Lima tahap dari hulu sampai konsumen, plus matriks Green-nya.</span><svg viewBox="0 0 100 80"><circle cx="50" cy="52" r="17" fill="rgba(255,255,255,0.45)"/><path d="M50 20 V12 M24 32 L18 26 M76 32 L82 26 M18 52 H10 M90 52 H82" stroke="#2b2118" stroke-width="4" stroke-linecap="round"/></svg></a>
+<a class="wih-card wih-c-mauve" href="antrian-entri/01-halal-dan-regulasi/green-youth"><span class="wih-card-title">Green &amp; Youth</span><span class="wih-card-label">Pilar · 6 entri terbaru</span><span class="wih-card-desc">Standar Green, Fatwa MUI 41/2014, dan definisi pemuda yang kini final.</span><svg viewBox="0 0 100 80"><path d="M50 78 C24 60 20 34 34 14 C52 26 58 48 50 78 Z" fill="rgba(255,255,255,0.4)"/><path d="M50 78 C76 60 80 34 66 14 C48 26 42 48 50 78 Z" fill="rgba(255,255,255,0.55)"/></svg></a>
+<a class="wih-card wih-c-plum" href="antrian-entri/04-wakaf-produktif-dan-masjid/"><span class="wih-card-title">Wakaf Produktif</span><span class="wih-card-label">Domain 04 · 2 studi kasus</span><span class="wih-card-desc">Benchmark WAREES Singapura dan model wakaf ekonomi masjid.</span><svg viewBox="0 0 100 80"><path d="M18 78 V44 a32 26 0 0 1 64 0 V78 Z" fill="rgba(255,255,255,0.35)"/><rect x="44" y="58" width="12" height="20" fill="#2b2118" opacity="0.55"/></svg></a>
+<a class="wih-card wih-c-slate" href="antrian-entri/05-relasi-dan-bukti/"><span class="wih-card-title">Bukti &amp; Sumber</span><span class="wih-card-label">Domain 05 · 31 bukti</span><span class="wih-card-desc">Setiap klaim ditopang bukti yang bisa ditelusuri.</span><svg viewBox="0 0 100 80"><rect x="24" y="18" width="52" height="60" rx="4" fill="rgba(255,255,255,0.4)"/><path d="M34 32 H66 M34 44 H66 M34 56 H54" stroke="#2b2118" stroke-width="3.5" stroke-linecap="round"/></svg></a>
+</div>
 
 Seluruh entri WIH saat ini berstatus **draft/unverified** dan sedang
 ditinjau bertahap. Hanya kurator WIH, **Ibrahim Aji**, yang berwenang
@@ -73,11 +38,8 @@ Untuk sertifikasi resmi, rujuk BPJPH dan LPH terakreditasi.
 
 Sumber kebenaran WIH adalah repositori GitHub
 [ruangraya123/wikiwih](https://github.com/ruangraya123/wikiwih); situs ini
-adalah tampilan bacanya. Konten di situs ini disalin dari GitHub main (commit d534b05); Google Drive hanya jalur masuk draf. Kontribusi pengetahuan masuk melalui antrean
-peninjauan kurator sebelum diterbitkan sebagai entri.
-
-## Keluarga situs
-
+adalah tampilan bacanya. Konten di situs ini disalin dari GitHub main (commit 1859461); Google Drive hanya jalur masuk draf. Kontribusi pengetahuan masuk
+melalui antrean peninjauan kurator sebelum diterbitkan sebagai entri.
 WIH adalah bagian dari ekosistem IPPH Global bersama gerakan produsen GKJP
-(Gerakan Konsumen Jadi Produsen). Pintu masuk ekosistem ini ada di
+(Gerakan Konsumen Jadi Produsen); pintu masuk ekosistem ini ada di
 [ruangraya.com](https://ruangraya.com).
