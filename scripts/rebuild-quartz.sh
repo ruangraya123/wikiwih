@@ -11,7 +11,8 @@
 #   2. backup konten Quartz lama, lalu sinkron konten DARI GitHub main
 #      ke /home/muse/quartz/content/antrian-entri/ (URL lama /antrian-entri/...
 #      dipertahankan — TIDAK memakai path bare /01-.../)
-#   3. build Quartz bersih + preview di port 8080 (curl check)
+#   3. build Quartz bersih + inject strip logo footer (scripts/wih-footer-inject.py)
+#      + preview di port 8080 (curl check)
 # Yang TIDAK dilakukan skrip ini:
 #   - TIDAK mengubah status apa pun (draft/unverified/verified_by dibiarkan
 #     apa adanya — hanya kurator Ibrahim Aji yang mengubahnya)
@@ -115,6 +116,8 @@ echo "=== 6. Build Quartz (clean) ==="
 cd "$QUARTZ_DIR"
 rm -rf public
 npx quartz build
+echo "--- inject strip logo footer + email ---"
+python3 "$WIKI_SOURCE/scripts/wih-footer-inject.py" public || echo "PERINGATAN: inject footer gagal — footer tanpa strip logo, cek manual"
 echo "--- hasil build ---"
 du -sh public
 cat public/CNAME
