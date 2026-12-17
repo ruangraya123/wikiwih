@@ -5,8 +5,9 @@ description: Basis pengetahuan berbasis bukti tentang industri halal — Knowled
 
 # Wiki Industri Halal
 
-<div class="wih-hero">
-<div class="wih-hero-text">
+<figure class="wih-hero-photo"><img src="raya-hero-landscape.webp" alt="Raya membaca buku di taman kampus" /><figcaption>Raya — wajah Ruang Raya</figcaption></figure>
+
+<div class="wih-center">
 
 Wiki Industri Halal (WIH) adalah basis pengetahuan tentang industri
 halal dan gaya hidup hijau untuk anak muda. Selain untuk dibaca oleh
@@ -22,11 +23,9 @@ WIH dibangun di atas tiga pilar: **Green** (keberlanjutan), **Halal**
 pengantar lengkapnya di
 [[antrian-entri/01-halal-dan-regulasi/konsep/green-halal-youth|Halalan Thayyiban dalam Pilar Green, Halal, and Youth]].
 
-</div>
-<figure class="wih-hero-photo"><img src="raya-taman-kampus.webp" alt="Raya membaca buku di taman kampus" /><figcaption>Raya — wajah Ruang Raya</figcaption></figure>
-</div>
-
 <div class="wih-meta">Basis pengetahuan IPPH Global • Green • Halal • Youth • <a href="https://github.com/ruangraya123/wikiwih">Repositori GitHub</a></div>
+
+</div>
 
 <div class="wih-cards">
 <a class="wih-card wih-c-terracotta" href="antrian-entri/01-halal-dan-regulasi/jalur-umk-sertifikasi-halal"><span class="wih-card-title">UMK Sertifikasi Halal</span><span class="wih-card-label">Jalur 01 · Untuk pelaku usaha</span><span class="wih-card-desc">Penahapan kewajiban, biaya, dan audit maklon — mulai dari PP 40/2026.</span><svg viewBox="0 0 100 80"><path d="M10 80 V45 A40 40 0 0 1 90 45 V80 Z" fill="rgba(255,255,255,0.35)"/><circle cx="50" cy="52" r="4" fill="#2b2118"/><path d="M42 62 Q50 68 58 62" stroke="#2b2118" stroke-width="3" fill="none" stroke-linecap="round"/></svg></a>
@@ -41,6 +40,8 @@ pengantar lengkapnya di
 <a class="wih-card wih-c-slate" href="antrian-entri/05-relasi-dan-bukti/"><span class="wih-card-title">Bukti &amp; Sumber</span><span class="wih-card-label">Domain 05 · 31 bukti</span><span class="wih-card-desc">Setiap klaim ditopang bukti yang bisa ditelusuri.</span><svg viewBox="0 0 100 80"><rect x="24" y="18" width="52" height="60" rx="4" fill="rgba(255,255,255,0.4)"/><path d="M34 32 H66 M34 44 H66 M34 56 H54" stroke="#2b2118" stroke-width="3.5" stroke-linecap="round"/></svg></a>
 </div>
 
+<div class="wih-center">
+
 WIH adalah basis pengetahuan — **bukan lembaga sertifikasi halal, bukan
 LPH, dan bukan otoritas fatwa**.
 
@@ -50,3 +51,5 @@ adalah tampilan bacanya. Konten di situs ini disalin dari GitHub main (commit d5
 
 IPPH Global diberdayakan oleh Gerakan Konsumen Jadi Produsen (GKJP);
 pintu masuk ekosistem ini ada di [ruangraya.com](https://ruangraya.com).
+
+</div>
