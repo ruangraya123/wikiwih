@@ -5,6 +5,9 @@ description: Basis pengetahuan berbasis bukti tentang industri halal — Knowled
 
 # Wiki Industri Halal
 
+<div class="wih-hero">
+<div class="wih-hero-text">
+
 Wiki Industri Halal (WIH) adalah basis pengetahuan tentang industri
 halal dan gaya hidup hijau untuk anak muda. Selain untuk dibaca oleh
 manusia, wiki ini juga menjadi lapisan pengetahuan bagi jejaring
@@ -18,6 +21,10 @@ WIH dibangun di atas tiga pilar: **Green** (keberlanjutan), **Halal**
 (kepercayaan dan keterlacakan), dan **Youth** (generasi penerus). Baca
 pengantar lengkapnya di
 [[antrian-entri/01-halal-dan-regulasi/konsep/green-halal-youth|Halalan Thayyiban dalam Pilar Green, Halal, and Youth]].
+
+</div>
+<figure class="wih-hero-photo"><img src="raya-taman-kampus.webp" alt="Raya membaca buku di taman kampus" /><figcaption>Raya — wajah Ruang Raya</figcaption></figure>
+</div>
 
 <div class="wih-meta">Basis pengetahuan IPPH Global • Green • Halal • Youth • <a href="https://github.com/ruangraya123/wikiwih">Repositori GitHub</a></div>
 
