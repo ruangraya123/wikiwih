@@ -42,10 +42,7 @@ pengantar lengkapnya di
 </div>
 
 WIH adalah basis pengetahuan — **bukan lembaga sertifikasi halal, bukan
-LPH, dan bukan otoritas fatwa**. Seluruh entri saat ini berstatus
-draft/unverified dan ditinjau bertahap; hanya kurator WIH, **Ibrahim
-Aji**, yang berwenang menetapkan status verified/published. Untuk
-sertifikasi resmi, rujuk BPJPH dan LPH terakreditasi.
+LPH, dan bukan otoritas fatwa**.
 
 Sumber kebenaran WIH adalah repositori GitHub
 [ruangraya123/wikiwih](https://github.com/ruangraya123/wikiwih); situs ini
