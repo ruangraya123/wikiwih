@@ -3,6 +3,7 @@ id: "EV-ID-000045"
 entity_type: evidence
 domain: relasi_dan_bukti
 title: "Rilis DJPPR Kemenkeu: Sukuk Wakaf Ritel Seri SWR007 Imbalan 6,7% (via BWI) dan Materi CWLS Ritel Kemenkeu"
+description: "Rilis DJPPR Kemenkeu (diterbitkan BWI, 7 September 2026) mengumumkan penawaran Sukuk Wakaf Ritel seri SWR007: imbalan 6,70% floating with floor, tenor 2…"
 source_type: official_document
 publisher: "DJPPR, Kementerian Keuangan Republik Indonesia"
 source_url: "https://www.bwi.go.id/12416/2026/09/07/pemerintah-rilis-sukuk-wakaf-retail-seri-007-swr007-imbalan-67-guna-program-sosial-dan-wakaf-produktif/"

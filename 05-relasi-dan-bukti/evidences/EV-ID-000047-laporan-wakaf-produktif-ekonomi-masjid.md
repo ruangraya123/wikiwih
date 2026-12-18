@@ -3,6 +3,7 @@ id: "EV-ID-000047"
 entity_type: evidence
 domain: relasi_dan_bukti
 title: "Laporan Riset Terstruktur: Wakaf Produktif dan Ekonomi Masjid (materi serahan James)"
+description: "Laporan serahan (5 bagian) menentukan domain 04 WIH, mensintesis model CWLS dan aset riil masjid (Jogokariyan, Bencoolen, The Red House, Salman ITB), tata…"
 source_type: credible_media
 publisher: "Tim Peneliti Wakaf Produktif (materi serahan)"
 source_url: ""
