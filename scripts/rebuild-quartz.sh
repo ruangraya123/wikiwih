@@ -130,13 +130,19 @@ ls -d public/antrian-entri 2>/dev/null || true
 # supaya regresi senyap tidak lolos lagi. Dipanggil di SEMUA
 # jalur keluar yang menganggap public/ siap deploy.
 finalisasi_public() {
-  echo "--- inject strip logo footer + email ---"
+  echo "--- inject strip logo footer + email + SEO/AEO ---"
   python3 "$WIKI_SOURCE/scripts/wih-footer-inject.py" public || echo "PERINGATAN: inject footer gagal — footer tanpa strip logo, cek manual"
+  cp "$WIKI_SOURCE/seo/robots.txt" public/robots.txt
+  python3 "$WIKI_SOURCE/scripts/wih-make-llms.py" public || echo "PERINGATAN: pembuatan llms.txt gagal"
   chmod -R a+rX public
   grep -q 'wih-footer-logos' public/index.html || { echo "GAGAL: strip footer tidak ada di public/index.html"; exit 1; }
   grep -q 'info@ruangraya.com' public/index.html || { echo "GAGAL: email footer tidak ada di public/index.html"; exit 1; }
   test -f public/raya-hero-landscape.webp || { echo "GAGAL: hero tidak ada di public/"; exit 1; }
-  echo "finalisasi public/ ok: strip footer + email + hero ada, izin baca umum"
+  grep -q 'application/ld+json' public/index.html || { echo "GAGAL: JSON-LD tidak ada di public/index.html"; exit 1; }
+  grep -q 'static/img/og-image.png' public/index.html || { echo "GAGAL: og:image kustom tidak ada di public/index.html"; exit 1; }
+  test -f public/robots.txt || { echo "GAGAL: robots.txt tidak ada di public/"; exit 1; }
+  test -f public/llms.txt || { echo "GAGAL: llms.txt tidak ada di public/"; exit 1; }
+  echo "finalisasi public/ ok: strip footer + email + hero + SEO/AEO ada, izin baca umum"
 }
 
 echo "=== 7. Preview port 8080 (jangan ganggu LiteLLM port 4000) ==="
