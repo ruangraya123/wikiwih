@@ -3,6 +3,7 @@ id: "EV-ID-000039"
 entity_type: evidence
 domain: relasi_dan_bukti
 title: "Where Heritage Meets Social Living: lyf Chinatown Singapore Debuts in the Heart of Chinatown"
+description: "Siaran pers resmi Ascott, 13 Mei 2026, mengumumkan pembukaan lyf Chinatown Singapore pada 3 Juli 2026 di kawasan Jamae Chulia Heritage."
 source_type: company_website
 publisher: "The Ascott Limited"
 source_url: "https://www.discoverasr.com/en/the-ascott-limited/newsroom/2026/where-heritage-meets-social-living-lyf-chinatown-singapore-debuts-in-the-heart-of-chinatown"

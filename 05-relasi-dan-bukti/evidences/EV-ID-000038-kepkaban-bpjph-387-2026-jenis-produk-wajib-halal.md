@@ -5,6 +5,7 @@ entity_type: evidence
 domain: relasi_dan_bukti
 
 title: "Keputusan Kepala BPJPH Nomor 387 Tahun 2026 tentang Jenis Produk yang Wajib Bersertifikat Halal"
+description: "Keputusan Kepala BPJPH No. 387/2026 menetapkan jenis produk yang wajib bersertifikat halal."
 source_type: official_document
 publisher: "Badan Penyelenggara Jaminan Produk Halal (BPJPH)"
 source_url: "https://jdih.halal.go.id/jdih/dokumen/bdf803df-1909-48c6-820f-5b5950084ab4"
