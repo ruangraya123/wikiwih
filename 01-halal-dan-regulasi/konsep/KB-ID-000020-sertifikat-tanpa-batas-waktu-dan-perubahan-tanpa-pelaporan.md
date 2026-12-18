@@ -1,6 +1,7 @@
 ---
 id: "KB-ID-000020"
 title: "Sertifikat Tanpa Batas Waktu dan Perubahan Tanpa Pelaporan"
+description: "Memetakan masalah sertifikat halal tanpa batas waktu dan perubahan bahan atau proses yang tidak dilaporkan."
 entity_type: concept
 domain: halal_dan_regulasi
 related_domains: []

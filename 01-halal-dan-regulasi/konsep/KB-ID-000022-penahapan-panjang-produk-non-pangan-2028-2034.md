@@ -1,6 +1,7 @@
 ---
 id: "KB-ID-000022"
 title: "Penahapan Panjang Produk Non-Pangan 2028–2034"
+description: "Memetakan masalah penahapan panjang kewajiban bersertifikat halal produk non-pangan."
 entity_type: concept
 domain: halal_dan_regulasi
 related_domains: []

@@ -5,6 +5,7 @@
 # perusahaan. Nomor KB adalah alokasi Jalur E; kurator menetapkan final.
 id: "KB-ID-000025"
 title: "Rantai Nilai F&B — Tahap Hulu: Pertanian, Peternakan, dan Perikanan"
+description: "Tahap hulu adalah tahap pertama rantai nilai makanan-minuman (F&B) dalam kerangka Jalur E Wiki Industri Halal (WIH): pertanian termasuk perkebunan…"
 entity_type: concept
 domain: industri_halal_dan_rantai_nilai
 related_domains:

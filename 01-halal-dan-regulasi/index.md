@@ -1,5 +1,6 @@
 ---
 title: "Halal dan Regulasi"
+description: "Fondasi halal dan regulasi Indonesia: prinsip halalan thayyiban, penahapan sertifikasi, dan peta masalah UMK halal."
 id: ""
 publication_status: draft
 verification_status: unverified

@@ -4,6 +4,7 @@
 # bukan entitas ERE. Nomor KB di bawah adalah USULAN agen; kurator menetapkan final.
 id: "KB-ID-000003"
 title: "Proses Halal, Regulasi, dan Keterlacakan Digital Rantai Pasok"
+description: "Artikel ini menjelaskan kerangka proses halal, regulasi, dan keterlacakan digital rantai pasok di Wiki Industri Halal (WIH) untuk Domain 2, Proses Halal dan…"
 entity_type: process_guide
 domain: proses_halal_dan_keterlacakan
 related_domains: []

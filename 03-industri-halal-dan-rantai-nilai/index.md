@@ -1,5 +1,6 @@
 ---
 title: "Industri Halal dan Rantai Nilai"
+description: "Rantai nilai makanan dan minuman (F&B) per tahap, dari hulu sampai konsumen, dan matriks Green yang memetakannya."
 id: ""
 publication_status: draft
 verification_status: unverified

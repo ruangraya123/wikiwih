@@ -1,6 +1,7 @@
 ---
 id: "KB-ID-000038"
 title: "Jalur Pemuda ke Industri Halal"
+description: "Panduan ini memetakan tiga jalur bagi pemuda untuk terlibat dalam industri halal: jalur memproduksi (menjadi pelaku usaha mikro dan kecil yang produknya…"
 entity_type: process_guide
 domain: proses_halal_dan_keterlacakan
 related_domains:

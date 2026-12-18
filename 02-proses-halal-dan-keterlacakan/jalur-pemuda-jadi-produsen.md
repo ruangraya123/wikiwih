@@ -1,5 +1,6 @@
 ---
 title: "Jalur Pemuda: Jadi Produsen Halal"
+description: "Untuk anak muda yang ingin masuk industri halal — sebagai produsen, sebagai konsumen yang bertanya, atau lewat kebijakan kepemudaan."
 id: ""
 publication_status: draft
 verification_status: unverified

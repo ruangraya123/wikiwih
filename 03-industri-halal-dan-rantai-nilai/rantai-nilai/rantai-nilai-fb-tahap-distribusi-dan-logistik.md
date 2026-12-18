@@ -5,6 +5,7 @@
 # perusahaan. Nomor KB adalah alokasi Jalur E; kurator menetapkan final.
 id: "KB-ID-000027"
 title: "Rantai Nilai F&B — Tahap Distribusi dan Logistik"
+description: "Tahap distribusi dan logistik adalah tahap ketiga rantai nilai makanan-minuman (F&B) dalam kerangka Jalur E Wiki Industri Halal (WIH): penyimpanan dan…"
 entity_type: concept
 domain: industri_halal_dan_rantai_nilai
 related_domains:

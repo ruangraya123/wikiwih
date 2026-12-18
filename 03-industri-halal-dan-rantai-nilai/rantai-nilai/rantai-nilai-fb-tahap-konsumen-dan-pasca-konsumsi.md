@@ -5,6 +5,7 @@
 # perusahaan. Nomor KB adalah alokasi Jalur E; kurator menetapkan final.
 id: "KB-ID-000029"
 title: "Rantai Nilai F&B — Tahap Konsumen dan Pasca-Konsumsi"
+description: "Tahap konsumen dan pasca-konsumsi adalah tahap kelima dan terakhir rantai nilai makanan-minuman (F&B) dalam kerangka Jalur E Wiki Industri Halal (WIH)…"
 entity_type: concept
 domain: industri_halal_dan_rantai_nilai
 related_domains:

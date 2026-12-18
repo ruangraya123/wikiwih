@@ -1,5 +1,6 @@
 ---
 title: "Jalur UMK: Sertifikasi Halal"
+description: "Untuk pelaku usaha mikro dan kecil yang ingin produknya bersertifikat halal: mulai dari penahapan kewajibannya, perkirakan biaya dan waktunya, lalu pahami…"
 id: ""
 publication_status: draft
 verification_status: unverified

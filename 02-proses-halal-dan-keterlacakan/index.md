@@ -1,5 +1,6 @@
 ---
 title: "Proses Halal dan Keterlacakan"
+description: "Bagaimana kehalalan dijaga sepanjang rantai pasok: empat simpul keterlacakan, proses digital, audit maklon, dan jalur pemuda ke industri halal."
 id: ""
 publication_status: draft
 verification_status: unverified

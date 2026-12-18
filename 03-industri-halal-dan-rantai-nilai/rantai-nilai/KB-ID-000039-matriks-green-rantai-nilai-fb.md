@@ -1,6 +1,7 @@
 ---
 id: "KB-ID-000039"
 title: "Matriks Green × Rantai Nilai F&B"
+description: "Matriks ini mempertemukan empat pertanyaan Standar Green Ruang Raya (KB-ID-000030) dengan lima tahap rantai nilai makanan dan minuman (F&B), menghasilkan 20…"
 entity_type: concept
 domain: industri_halal_dan_rantai_nilai
 related_domains:

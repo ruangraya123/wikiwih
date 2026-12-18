@@ -1,5 +1,6 @@
 ---
 title: "Green & Youth"
+description: "Pilar Green dan Youth Ruang Raya: standar kampanye Empat Pertanyaan, Green dalam regulasi Indonesia, rujukan agama menjaga lingkungan, dan jalan pemuda ke…"
 id: ""
 publication_status: draft
 verification_status: unverified

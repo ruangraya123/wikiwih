@@ -2,6 +2,7 @@
 # === BAGIAN A: IDENTITAS & SKEMA ===
 id: "RG-ID-000003"
 title: "Peraturan Pemerintah Nomor 40 Tahun 2026 (Perubahan atas PP 42/2024)"
+description: "Peraturan Pemerintah Nomor 40 Tahun 2026 adalah perubahan atas PP 42/2024 tentang penyelenggaraan jaminan produk halal."
 entity_type: regulation
 domain: halal_dan_regulasi
 

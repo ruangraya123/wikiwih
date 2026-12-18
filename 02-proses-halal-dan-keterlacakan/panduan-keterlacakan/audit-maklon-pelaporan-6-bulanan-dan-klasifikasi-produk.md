@@ -4,6 +4,7 @@
 # bukan entitas ERE. Nomor KB di bawah adalah USULAN agen; kurator menetapkan final.
 id: "KB-ID-000006"
 title: "Audit Maklon, Pelaporan 6 Bulanan, dan Klasifikasi Produk Wajib Halal"
+description: "Artikel panduan ini merangkum pembahasan Day 3 Domain 2 Wiki Industri Halal (WIH) dari dokumen sumber…"
 entity_type: process_guide
 domain: proses_halal_dan_keterlacakan
 related_domains: []

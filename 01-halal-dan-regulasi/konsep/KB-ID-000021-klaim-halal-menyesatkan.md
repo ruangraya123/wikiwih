@@ -1,6 +1,7 @@
 ---
 id: "KB-ID-000021"
 title: "Klaim Halal Menyesatkan"
+description: "Memetakan masalah klaim halal menyesatkan dalam industri halal Indonesia. Kesimpulan sementaranya: klaim halal tanpa sertifikat terbukti terjadi pada studi…"
 entity_type: concept
 domain: halal_dan_regulasi
 related_domains: []

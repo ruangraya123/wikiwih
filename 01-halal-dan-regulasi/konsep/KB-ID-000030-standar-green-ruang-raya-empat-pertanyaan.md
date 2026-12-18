@@ -1,6 +1,7 @@
 ---
 id: "KB-ID-000030"
 title: "Standar Green Ruang Raya: Empat Pertanyaan"
+description: "Standar Green Ruang Raya adalah empat pertanyaan yang diajukan kampanye Ruang Raya kepada setiap produk dan cerita yang dibagikannya:"
 entity_type: concept
 domain: halal_dan_regulasi
 related_domains:

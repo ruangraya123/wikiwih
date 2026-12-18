@@ -8,6 +8,7 @@
 # green-halal-youth.md (KB-ID-000001): gabung, ganti, atau dua entri terpisah.
 id: "KB-ID-000004"
 title: "Prinsip, Konsep, dan Filosofi Halalan Thayyiban (Green, Halal, Youth)"
+description: "Laporan sumber membaca halalan thayyiban sebagai kerangka nilai yang melampaui kepatuhan formal pada produk akhir: halal menunjuk kepatuhan syariat…"
 entity_type: concept
 domain: halal_dan_regulasi
 related_domains:

@@ -1,6 +1,7 @@
 ---
 id: "KB-ID-000024"
 title: "Posisi Indonesia di Pasar Halal Global"
+description: "Memetakan masalah posisi Indonesia di pasar halal global. Kesimpulan sementaranya: Indonesia terbukti kuat sebagai konsumen dan belum sebanding sebagai…"
 entity_type: concept
 domain: halal_dan_regulasi
 related_domains: []

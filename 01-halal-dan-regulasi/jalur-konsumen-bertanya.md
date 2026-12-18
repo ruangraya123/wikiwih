@@ -1,5 +1,6 @@
 ---
 title: "Jalur Konsumen: Bertanya Sebelum Membeli"
+description: "Untuk konsumen yang ingin memahami halal lebih dalam dan bertanya secara kritis: apa bahannya, bagaimana prosesnya, ke mana limbahnya, dan bagaimana…"
 id: ""
 publication_status: draft
 verification_status: unverified

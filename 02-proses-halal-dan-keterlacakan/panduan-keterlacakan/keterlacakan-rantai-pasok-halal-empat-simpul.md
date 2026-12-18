@@ -4,6 +4,7 @@
 # bukan entitas ERE. Nomor KB di bawah adalah USULAN agen; kurator menetapkan final.
 id: "KB-ID-000002"
 title: "Keterlacakan Rantai Pasok Halal: Empat Simpul"
+description: "Artikel ini menjelaskan kerangka keterlacakan rantai pasok halal di Wiki Industri Halal (WIH) untuk Domain 2, Proses Halal dan Keterlacakan."
 entity_type: process_guide
 domain: proses_halal_dan_keterlacakan
 related_domains: []
