@@ -5,6 +5,7 @@
 # perusahaan. Nomor KB adalah alokasi Jalur E; kurator menetapkan final.
 id: "KB-ID-000028"
 title: "Rantai Nilai F&B — Tahap Ritel dan Penyajian"
+description: "Tahap ritel dan penyajian adalah tahap keempat rantai nilai makanan-minuman (F&B) dalam kerangka Jalur E Wiki Industri Halal (WIH): penjualan eceran dan…"
 entity_type: concept
 domain: industri_halal_dan_rantai_nilai
 related_domains:
