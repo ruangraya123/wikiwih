@@ -4,6 +4,7 @@ entity_type: evidence
 domain: relasi_dan_bukti
 
 title: "Peraturan Anggota Dewan Komisioner OJK Nomor 2 Tahun 2026 tentang Penyelenggaraan BNPL bagi Perusahaan Pembiayaan dan Perusahaan Pembiayaan Syariah (FAQ Resmi OJK)"
+description: "Peraturan Anggota Dewan Komisioner Otoritas Jasa Keuangan Nomor 2 Tahun 2026 (PADK BNPL PP) adalah ketentuan pelaksanaan POJK 32/2025 khusus bagi Perusahaan…"
 source_type: official_document
 publisher: "Otoritas Jasa Keuangan Republik Indonesia"
 source_url: "https://www.ojk.go.id/id/regulasi/Documents/Pages/PADK-2-Tahun-2026-Penyelenggaraan-BNPL-Bagi-Perusahaan-Pembiayaan-dan-Perusahaan-Pembiayaan-Syariah/FAQ%20PADK%202%20Tahun%202026%20Penyelenggaraan%20Beli%20Sekarang%20Bayar%20Nanti%20(Buy%20Now%20Pay%20Later)%20Bagi%20Perusahaan%20Pembiayaan%20dan%20Perusahaan%20Pembiayaan%20Syariah.pdf"

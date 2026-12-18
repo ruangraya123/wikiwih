@@ -3,6 +3,7 @@ id: "EV-ID-000044"
 entity_type: evidence
 domain: relasi_dan_bukti
 title: "Cash Waqf Linked Sukuk — Halaman Resmi Badan Wakaf Indonesia"
+description: "Halaman resmi BWI menjelaskan definisi CWLS, lima pihak yang terlibat, dasar MoU Kemenkeu–BI–Kemenag–BWI, dan ciri Sukuk Negara seri SW (tenor 3 tahun…"
 source_type: company_website
 publisher: "Badan Wakaf Indonesia (BWI)"
 source_url: "https://www.bwi.go.id/cash-waqf-linked-sukuk/"

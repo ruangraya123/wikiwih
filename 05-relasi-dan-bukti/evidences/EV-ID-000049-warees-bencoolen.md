@@ -3,6 +3,7 @@ id: "EV-ID-000049"
 entity_type: evidence
 domain: relasi_dan_bukti
 title: "Bencoolen Development — Halaman Proyek Resmi WAREES Investments"
+description: "Halaman proyek resmi WAREES merinci usulan awal 2002, struktur Musharakah–Ijarah, perjanjian dengan Ascott, dan revitalisasi WRS II sejak 2018 oleh WBD…"
 source_type: company_website
 publisher: "WAREES Investments Pte Ltd"
 source_url: "https://warees.sg/projects-item/bencoolen/"

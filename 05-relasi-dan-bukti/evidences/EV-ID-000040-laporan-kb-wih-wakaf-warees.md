@@ -3,6 +3,7 @@ id: "EV-ID-000040"
 entity_type: evidence
 domain: relasi_dan_bukti
 title: "Laporan Knowledge Base WIH: Benchmark Wakaf Produktif WAREES Singapura dan Transposisi Ekosistem (materi yang diserahkan)"
+description: "Laporan sintesis yang diserahkan James pada 2026-12-07: model MUIS–WAREES, instrumen pembiayaan, kemitraan Ascott, studi kasus Indonesia, usulan transposisi…"
 source_type: official_document
 publisher: "IPPH Global / Wiki Industri Halal (WIH) — materi yang diserahkan James"
 source_url: ""

@@ -4,6 +4,7 @@ entity_type: evidence
 domain: relasi_dan_bukti
 
 title: "Siaran Pers Bersama OJK–LPS–BPS SP 152/OJK/DKPU/VIII/2026: Hasil Survei Nasional Literasi dan Inklusi Keuangan (SNLIK) Tahun 2026"
+description: "Siaran Pers Bersama OJK–LPS–BPS Nomor SP 152/OJK/DKPU/VIII/2026, Jakarta, 11 Agustus 2026, mengumumkan hasil Survei Nasional Literasi dan Inklusi Keuangan…"
 source_type: official_document
 publisher: "Otoritas Jasa Keuangan, Lembaga Penjamin Simpanan, dan Badan Pusat Statistik"
 source_url: "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Hasil-SNLIK-Tahun-2026.aspx"

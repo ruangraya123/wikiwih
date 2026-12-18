@@ -4,6 +4,7 @@ entity_type: evidence
 domain: relasi_dan_bukti
 
 title: "Undang-Undang Nomor 3 Tahun 2014 tentang Perindustrian — ketentuan Industri Hijau (Pasal 1 angka 3, Pasal 77–83)"
+description: "Undang-undang Perindustrian memuat dasar hukum Standar Industri Hijau (SIH). Pasal 1 angka 3 mendefinisikan Industri Hijau; Pasal 77 menyebut empat upaya…"
 source_type: official_document
 publisher: "Pemerintah Republik Indonesia"
 source_url: "https://peraturan.go.id/files3/uu-no-3-tahun-2014_asli.pdf"

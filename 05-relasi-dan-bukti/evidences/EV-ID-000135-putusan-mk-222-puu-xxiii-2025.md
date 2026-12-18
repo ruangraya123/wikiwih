@@ -4,6 +4,7 @@ entity_type: evidence
 domain: relasi_dan_bukti
 
 title: "Putusan Mahkamah Konstitusi Nomor 222/PUU-XXIII/2025 — pengujian Pasal 1 angka 1 UU 40/2009 tentang Kepemudaan"
+description: "Putusan Mahkamah Konstitusi Nomor 222/PUU-XXIII/2025 memutus permohonan pengujian materiil Pasal 1 angka 1 Undang-Undang Nomor 40 Tahun 2009 tentang…"
 source_type: official_document
 publisher: "Mahkamah Konstitusi Republik Indonesia"
 source_url: "http://www.mkri.id/index.php?page=download.Putusan&id=5341"

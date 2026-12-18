@@ -1,5 +1,6 @@
 ---
 title: "Bukti dan Sumber"
+description: "Setiap klaim penting di WIH ditopang berkas bukti (EV) yang dapat ditelusuri sumbernya — dari teks resmi peraturan sampai laporan lembaga."
 id: ""
 publication_status: draft
 verification_status: unverified

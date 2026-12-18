@@ -4,6 +4,7 @@ entity_type: evidence
 domain: relasi_dan_bukti
 
 title: "Fatwa MUI Nomor 41 Tahun 2014 tentang Pengelolaan Sampah untuk Mencegah Kerusakan Lingkungan"
+description: "Fatwa Majelis Ulama Indonesia Nomor 41 Tahun 2014 tentang Pengelolaan Sampah untuk Mencegah Kerusakan Lingkungan ditetapkan di Jakarta pada 14 Muharram 1436…"
 source_type: religious_ruling
 publisher: "Majelis Ulama Indonesia (Komisi Fatwa)"
 source_url: "https://staging.mui.or.id/storage/fatwa/52ab44c6546fad8d9e3d3612bdb52edf-lampiran.pdf"

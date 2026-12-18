@@ -4,6 +4,7 @@ entity_type: evidence
 domain: relasi_dan_bukti
 
 title: "BPJPH-Kemendes PDT Sinergi Penguatan Ekosistem Halal Berbasis Desa"
+description: "BPJPH dan Kemendes PDT menandatangani MoU Pengembangan Ekosistem Halal Berbasis Desa dan Daerah Tertinggal pada 27 Februari 2025."
 source_type: official_document
 publisher: "BPJPH"
 source_url: "https://bpjph.halal.go.id/detail/bpjph-kemendes-pdt-sinergi-penguatan-ekosistem-halal-berbasis-desa/"

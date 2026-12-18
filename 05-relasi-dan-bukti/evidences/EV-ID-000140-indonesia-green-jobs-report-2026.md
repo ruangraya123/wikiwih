@@ -4,6 +4,7 @@ entity_type: evidence
 domain: relasi_dan_bukti
 
 title: "Indonesia Green Jobs Report 2026 (Inovasi Muda)"
+description: "Indonesia Green Jobs Report 2026 diterbitkan Inovasi Muda dan diluncurkan pada Green Jobs Ecosystem Forum 2026, 27 Agustus 2026."
 source_type: official_document
 publisher: "Inovasi Muda"
 source_url: "https://www.inovasimuda.org/publication/IGJR2026"

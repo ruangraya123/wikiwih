@@ -4,6 +4,7 @@ entity_type: evidence
 domain: relasi_dan_bukti
 
 title: "Peraturan Pemerintah Nomor 7 Tahun 2021 tentang Kemudahan, Pelindungan, dan Pemberdayaan Koperasi dan UMKM"
+description: "Pasal 35 mengelompokkan UMKM berdasarkan modal usaha atau hasil penjualan tahunan."
 source_type: official_document
 publisher: "Pemerintah Republik Indonesia melalui JDIH Provinsi Bengkulu"
 source_url: "https://jdih.bengkuluprov.go.id/produk-hukum/preview/peraturan-pemerintah-nomor-7-tahun-2021-tentang-kemudahan-pelindungan-dan-pemberdayaan-koperasi-dan-usaha-mikro-kecil-da-d3e623"

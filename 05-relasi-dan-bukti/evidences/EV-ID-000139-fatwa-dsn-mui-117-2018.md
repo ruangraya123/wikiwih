@@ -4,6 +4,7 @@ entity_type: evidence
 domain: relasi_dan_bukti
 
 title: "Fatwa DSN-MUI Nomor 117/DSN-MUI/II/2018 tentang Layanan Pembiayaan Berbasis Teknologi Informasi Berdasarkan Prinsip Syariah"
+description: "Fatwa Dewan Syariah Nasional Majelis Ulama Indonesia Nomor 117/DSN-MUI/II/2018 mengatur layanan pembiayaan berbasis teknologi informasi berdasarkan prinsip…"
 source_type: religious_ruling
 publisher: "Dewan Syariah Nasional Majelis Ulama Indonesia (DSN-MUI)"
 source_url: "https://mui.or.id/baca/berita/ini-fatwa-terbaru-dsn-mui-tentang-uang-elektronik-dan-layanan-pembiayaan-berbasis-it"

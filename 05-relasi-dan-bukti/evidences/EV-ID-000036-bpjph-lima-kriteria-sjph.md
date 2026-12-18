@@ -4,6 +4,7 @@ entity_type: evidence
 domain: relasi_dan_bukti
 
 title: "Lima Kriteria Sistem Jaminan Produk Halal"
+description: "SJPH mencakup lima kriteria: komitmen dan tanggung jawab, bahan, proses produk halal, produk, serta pemantauan dan evaluasi."
 source_type: official_document
 publisher: "BPJPH"
 source_url: "https://bpjph.halal.go.id/read/bpjph-terima-kunjungan-unida-gontor-bekali-mahasiswa-farmasi-dengan-wawasan-jaminan-produk-halal"

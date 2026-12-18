@@ -4,6 +4,7 @@ entity_type: evidence
 domain: relasi_dan_bukti
 
 title: "Undang-Undang Nomor 33 Tahun 2014 tentang Jaminan Produk Halal"
+description: "Produk yang masuk, beredar, dan diperdagangkan di wilayah Indonesia wajib bersertifikat halal (Pasal 4)."
 source_type: official_document
 publisher: "Pemerintah Republik Indonesia"
 source_url: "https://www.peraturan.go.id/files/uu33-2014bt.pdf"

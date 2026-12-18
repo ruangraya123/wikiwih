@@ -4,6 +4,7 @@ entity_type: evidence
 domain: relasi_dan_bukti
 
 title: "Undang-Undang Nomor 40 Tahun 2009 tentang Kepemudaan — definisi pemuda dan pengembangan kewirausahaan pemuda (Pasal 1, Pasal 16–17, Pasal 27–28)"
+description: "Undang-Undang Nomor 40 Tahun 2009 tentang Kepemudaan adalah undang-undang yang mengatur pelayanan kepemudaan di Indonesia."
 source_type: official_document
 publisher: "Pemerintah Republik Indonesia"
 source_url: "https://peraturan.go.id/files/uu40-2009.pdf"

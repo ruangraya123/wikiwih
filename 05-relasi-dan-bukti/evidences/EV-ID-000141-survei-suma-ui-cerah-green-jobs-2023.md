@@ -4,6 +4,7 @@ entity_type: evidence
 domain: relasi_dan_bukti
 
 title: "Persepsi Mahasiswa terhadap Peluang dan Tantangan Pekerjaan Hijau (Green Jobs) — Survei SUMA UI × Yayasan Indonesia CERAH 2023"
+description: "Survei Persepsi Mahasiswa terhadap Peluang dan Tantangan Pekerjaan Hijau (Green Jobs) diselenggarakan Suara Mahasiswa UI (SUMA UI) bekerja sama dengan…"
 source_type: official_document
 publisher: "Suara Mahasiswa UI (SUMA UI) dan Yayasan Indonesia CERAH"
 source_url: "https://www.cerah.or.id/api-storage/publication/oOZ2GWO63xYlanmpIlaNFNtnpE6VCSnWEOEEbFEE.pdf"

@@ -3,6 +3,7 @@ id: "EV-ID-000051"
 entity_type: evidence
 domain: relasi_dan_bukti
 title: "The Red House — Halaman Proyek Resmi WAREES Investments dan Skema 3I"
+description: "Halaman proyek resmi WAREES memuat asal wakaf The Red House (1957), komposisi pengembangan, dan dua bagian skema 3I beserta angka, tenor, dan imbal hasilnya."
 source_type: company_website
 publisher: "WAREES Investments Pte Ltd"
 source_url: "https://warees.sg/projects-item/the-red-house/"

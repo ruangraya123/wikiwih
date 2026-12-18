@@ -1,5 +1,6 @@
 ---
 title: "Wakaf Produktif dan Masjid"
+description: "Studi kasus wakaf produktif sebagai fondasi ekonomi umat: benchmark WAREES Singapura dan model wakaf ekonomi masjid."
 id: ""
 publication_status: draft
 verification_status: unverified

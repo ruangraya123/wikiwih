@@ -4,6 +4,7 @@ entity_type: evidence
 domain: relasi_dan_bukti
 
 title: "Kolaborasi Kemenperin-HKI Perkuat Ekosistem Industri Halal"
+description: "Kemenperin menyebut empat Kawasan Industri Halal: Modern Halal Valley Cikande, Halal Industrial Park Sidoarjo, Bintan Inti Halal Hub, dan Jababeka Halal…"
 source_type: official_document
 publisher: "Kementerian Perindustrian Republik Indonesia"
 source_url: "https://kpaii.kemenperin.go.id/id/news/kolaborasi-kemenperin-hki-perkuat-ekosistem-industri-halal"

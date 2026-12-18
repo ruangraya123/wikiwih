@@ -3,6 +3,7 @@ id: "EV-ID-000046"
 entity_type: evidence
 domain: relasi_dan_bukti
 title: "Model Baru Wakaf Produktif di Masjid Jogokariyan — GLOW, Badan Wakaf Indonesia"
+description: "Artikel GLOW di situs BWI menguraikan model \"masjid mandiri\" Jogokariyan: penginapan 13 kamar dari wakaf jamaah, BUMM Toko Roti \"Marbot\", dan dampak sosial…"
 source_type: university_research
 publisher: "GLOW — Global Conference on Waqf Development, Badan Wakaf Indonesia (penulis: Tobroni)"
 source_url: "https://glow.bwi.go.id/wakaf-news/model-baru-wakaf-produktif-di-masjid-jogokariyan/"
