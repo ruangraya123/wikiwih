@@ -4,6 +4,7 @@
 # bukan entitas ERE. Nomor KB di bawah adalah USULAN agen; kurator menetapkan final.
 id: "KB-ID-000005"
 title: "Ekosistem Industri Halal dan UMKM Desa"
+description: "Ekosistem industri halal dan UMKM desa adalah kerangka keterhubungan antara produsen bahan baku dan pelaku usaha di desa, kelembagaan ekonomi lokal…"
 entity_type: concept
 domain: halal_dan_regulasi
 related_domains:

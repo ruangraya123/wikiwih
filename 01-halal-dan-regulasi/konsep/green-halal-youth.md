@@ -6,6 +6,7 @@
 # prinsip-konsep-filosofi-halalan-thayyiban-1.md (KB-ID-000004).
 id: "KB-ID-000001"
 title: "Halalan Thayyiban dalam Pilar Green, Halal, and Youth"
+description: "Konsep halalan thayyiban dalam Laporan Riset Knowledge Base WIH Domain 1 tidak dimaknai sebatas teknis-ritualistik, melainkan diterjemahkan ke dalam tiga…"
 entity_type: concept
 domain: halal_dan_regulasi
 related_domains: []

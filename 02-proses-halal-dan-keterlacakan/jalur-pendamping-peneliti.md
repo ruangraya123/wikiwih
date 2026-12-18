@@ -1,5 +1,6 @@
 ---
 title: "Jalur Pendamping & Peneliti"
+description: "Untuk pendamping PPH, peneliti, dan pelaku industri: fondasi konsep keterlacakan, peta masalah, dan posisi Indonesia di pasar halal global."
 id: ""
 publication_status: draft
 verification_status: unverified

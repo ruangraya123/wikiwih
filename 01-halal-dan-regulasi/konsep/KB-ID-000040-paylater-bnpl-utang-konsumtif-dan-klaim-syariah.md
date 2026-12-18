@@ -1,6 +1,7 @@
 ---
 id: "KB-ID-000040"
 title: "Paylater (BNPL): Mengenali Utang Konsumtif dan Memeriksa Klaim Syariah"
+description: "Panduan ini membantu pembaca mengenali paylater (buy now pay later/BNPL) sebagai fasilitas pembiayaan yang melahirkan kewajiban membayar, memeriksa apakah…"
 entity_type: process_guide
 domain: halal_dan_regulasi
 related_domains:
