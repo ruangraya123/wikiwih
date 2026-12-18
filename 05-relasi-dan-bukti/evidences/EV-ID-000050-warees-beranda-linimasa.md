@@ -3,6 +3,7 @@ id: "EV-ID-000050"
 entity_type: evidence
 domain: relasi_dan_bukti
 title: "Beranda dan Linimasa Resmi WAREES Investments"
+description: "Beranda resmi WAREES memuat profil singkat (anak perusahaan penuh MUIS, tahun berdiri 2001) dan linimasa milestone 2001–2022, termasuk Wakaf Bencoolen…"
 source_type: company_website
 publisher: "WAREES Investments Pte Ltd"
 source_url: "https://warees.sg/"

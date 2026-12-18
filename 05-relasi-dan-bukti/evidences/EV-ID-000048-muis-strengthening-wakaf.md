@@ -3,6 +3,7 @@ id: "EV-ID-000048"
 entity_type: evidence
 domain: relasi_dan_bukti
 title: "Strengthening Wakaf — Wakaf Revitalisation Scheme dan Asset Migration MUIS"
+description: "Halaman resmi MUIS menjelaskan WRS, peran WAREES sebagai administrator skema, proyek Jamae Development, dan strategi asset migration/istibdal termasuk…"
 source_type: company_website
 publisher: "Majlis Ugama Islam Singapura (MUIS)"
 source_url: "https://www.muis.gov.sg/community/wakaf-administration/strengthening-wakaf/"
