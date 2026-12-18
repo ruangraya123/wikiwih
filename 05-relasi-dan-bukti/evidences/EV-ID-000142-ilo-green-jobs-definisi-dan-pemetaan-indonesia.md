@@ -4,6 +4,7 @@ entity_type: evidence
 domain: relasi_dan_bukti
 
 title: "ILO Green Jobs Programme for Asia and the Pacific, Background Brief No. 4 (September 2013): Definisi Green Jobs dan Pemetaan Green Jobs Indonesia"
+description: "Background Brief No. 4 Program Green Jobs ILO untuk Asia dan Pasifik (September 2013) memuat definisi green jobs menurut ILO dan ringkasan Green Jobs Mapping…"
 source_type: official_document
 publisher: "International Labour Organization (ILO), Regional Office for Asia and the Pacific"
 source_url: "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@asia/@ro-bangkok/documents/publication/wcms_499522.pdf"
