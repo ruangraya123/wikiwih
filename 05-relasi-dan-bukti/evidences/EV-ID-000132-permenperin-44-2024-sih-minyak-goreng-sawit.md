@@ -4,6 +4,7 @@ entity_type: evidence
 domain: relasi_dan_bukti
 
 title: "Peraturan Menteri Perindustrian Nomor 44 Tahun 2024 tentang Standar Industri Hijau untuk Industri Minyak Goreng Sawit (SIH 10437.01:2024)"
+description: "Permenperin 44/2024 menetapkan Standar Industri Hijau (SIH) untuk Industri Minyak Goreng Sawit, KBLI 10437, kode standar SIH 10437.01:2024, berdasarkan Pasal…"
 source_type: official_document
 publisher: "Kementerian Perindustrian Republik Indonesia"
 source_url: "https://peraturan.bpk.go.id/Download/368306/2024pmperin044.pdf"

@@ -4,6 +4,7 @@ entity_type: evidence
 domain: relasi_dan_bukti
 
 title: "Peraturan Menteri Perindustrian Nomor 30 Tahun 2025 tentang Standar Industri Hijau untuk Industri Gula Kristal Putih (SIH 10721.01:2025)"
+description: "Permenperin 30/2025 menetapkan Standar Industri Hijau (SIH) untuk Industri Gula Kristal Putih, KBLI 10721, dengan kode standar SIH 10721.01:2025, berdasarkan…"
 source_type: official_document
 publisher: "Kementerian Perindustrian Republik Indonesia"
 source_url: "https://peraturan.go.id/id/permenperin-no-30-tahun-2025"
