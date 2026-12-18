@@ -2,6 +2,7 @@
 # === BAGIAN A: IDENTITAS STUDI KASUS / SIMPUL MASJID ===
 id: "OR-ID-000001"
 title: "Benchmark Wakaf Produktif: WAREES Investments Singapura (Model MUIS–WAREES)"
+description: "WAREES Investments Pte Ltd adalah perusahaan pengelola aset endowment (wakaf) yang dimiliki sepenuhnya oleh Islamic Religious Council of Singapore (MUIS)."
 entity_type: organization
 domain: wakaf_produktif_dan_masjid
 

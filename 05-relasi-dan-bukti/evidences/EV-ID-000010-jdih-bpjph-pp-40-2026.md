@@ -5,6 +5,7 @@ entity_type: evidence
 domain: relasi_dan_bukti
 
 title: "Peraturan Pemerintah Nomor 40 Tahun 2026 — teks resmi JDIH BPJPH"
+description: "Halaman dokumen resmi JDIH BPJPH untuk Peraturan Pemerintah Nomor 40 Tahun 2026, perubahan atas PP 42/2024."
 source_type: official_document
 publisher: "JDIH BPJPH (Badan Penyelenggara Jaminan Produk Halal)"
 source_url: "https://jdih.halal.go.id/jdih/dokumen/ccbd84f4-14f5-47a6-8b91-7d6ae1333c75"

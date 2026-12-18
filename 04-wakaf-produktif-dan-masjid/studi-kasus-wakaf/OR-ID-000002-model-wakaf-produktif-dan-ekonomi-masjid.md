@@ -2,6 +2,7 @@
 # === BAGIAN A: IDENTITAS STUDI KASUS / SIMPUL MASJID ===
 id: "OR-ID-000002"
 title: "Model Wakaf Produktif dan Ekonomi Masjid: Sintesis CWLS, Optimalisasi Aset Masjid, dan Benchmark Singapura"
+description: "Laporan serahan merumuskan pergeseran wakaf dari filantropi karitatif insidental menjadi dana abadi yang dikelola produktif (endowment mindset): pokok wakaf…"
 entity_type: organization
 domain: wakaf_produktif_dan_masjid
 
