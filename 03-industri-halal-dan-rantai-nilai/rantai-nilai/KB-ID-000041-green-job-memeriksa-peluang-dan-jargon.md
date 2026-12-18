@@ -1,6 +1,7 @@
 ---
 id: "KB-ID-000041"
 title: "Green Job: Memeriksa Peluang Nyata dan Jargon"
+description: "Panduan ini membantu pembaca membedakan peluang pekerjaan hijau (green job) yang nyata dari jargon: memeriksa definisinya, membaca angka potensinya dengan…"
 entity_type: process_guide
 domain: industri_halal_dan_rantai_nilai
 related_domains:
