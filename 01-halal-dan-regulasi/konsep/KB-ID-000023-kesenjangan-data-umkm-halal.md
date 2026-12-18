@@ -1,6 +1,7 @@
 ---
 id: "KB-ID-000023"
 title: "Kesenjangan Data UMKM Halal"
+description: "Memetakan masalah kesenjangan data usaha mikro, kecil, dan menengah (UMKM) halal."
 entity_type: concept
 domain: halal_dan_regulasi
 related_domains: []

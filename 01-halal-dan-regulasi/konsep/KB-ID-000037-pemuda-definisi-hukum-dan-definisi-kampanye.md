@@ -1,6 +1,7 @@
 ---
 id: "KB-ID-000037"
 title: "Pemuda: Definisi Hukum dan Definisi Kampanye"
+description: "Kata \"pemuda\" dipakai dalam dua arti yang berbeda di ekosistem Ruang Raya. Hukum menetapkan siapa pemuda untuk pelayanan negara: warga negara Indonesia…"
 entity_type: concept
 domain: halal_dan_regulasi
 related_domains:

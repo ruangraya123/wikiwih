@@ -1,6 +1,7 @@
 ---
 id: "KB-ID-000036"
 title: "Rujukan Agama tentang Menjaga Lingkungan"
+description: "Artikel ini mengumpulkan rujukan agama tentang menjaga lingkungan yang naskah primernya sudah dibuka dan bisa dicek, supaya pembahasan pilar Green di WIH…"
 entity_type: concept
 domain: halal_dan_regulasi
 related_domains:

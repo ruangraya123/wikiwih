@@ -1,6 +1,7 @@
 ---
 id: "KB-ID-000035"
 title: "Green dalam Regulasi Indonesia: yang Diwajibkan dan yang Sukarela"
+description: "Kata \"green\" dalam konteks industri Indonesia menyentuh tiga rezim hukum yang berbeda, dan mencampurnya menghasilkan klaim yang keliru."
 entity_type: concept
 domain: halal_dan_regulasi
 related_domains:
