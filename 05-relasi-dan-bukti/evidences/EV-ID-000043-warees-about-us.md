@@ -3,6 +3,7 @@ id: "EV-ID-000043"
 entity_type: evidence
 domain: relasi_dan_bukti
 title: "About Warees Investments — Profil Resmi WAREES Investments Pte Ltd"
+description: "Halaman profil resmi WAREES: kepemilikan oleh MUIS, visi, layanan (termasuk lebih dari 150 properti dalam manajemen sewa), dan linimasa milestone 2001–2022…"
 source_type: company_website
 publisher: "WAREES Investments Pte Ltd"
 source_url: "https://warees.sg/about-us/"

@@ -3,6 +3,7 @@ id: "EV-ID-000042"
 entity_type: evidence
 domain: relasi_dan_bukti
 title: "Waqf Assets: Development, Governance and the Role of Islamic Capital Market — Bab Kasus Singapura (Sukuk Musyarakah Bencoolen)"
+description: "Buku panduan pengembangan aset wakaf melalui pasar modal Islam; bab 2.1.3 memuat studi kasus Singapura termasuk struktur sukuk musyarakah Wakaf Bencoolen."
 source_type: official_document
 publisher: "Securities Commission Malaysia"
 source_url: "https://www.sc.com.my/api/documentms/download.ashx?id=a0b2d65d-07ac-4932-a956-70004a93650c"

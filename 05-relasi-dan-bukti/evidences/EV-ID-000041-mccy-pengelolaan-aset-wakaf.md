@@ -3,6 +3,7 @@ id: "EV-ID-000041"
 entity_type: evidence
 domain: relasi_dan_bukti
 title: "Management of Wakaf Assets — Jawaban Resmi MCCY Singapura tentang Pengelolaan Aset Wakaf"
+description: "Jawaban resmi atas pertanyaan parlemen tentang mekanisme tata kelola dan pengawasan aset wakaf di Singapura, serta evolusi pengelolaannya."
 source_type: official_document
 publisher: "Ministry of Culture, Community and Youth (MCCY), Singapura"
 source_url: "https://www.mccy.gov.sg/about-us/news-and-resources/management-of-wakaf-assets/"
