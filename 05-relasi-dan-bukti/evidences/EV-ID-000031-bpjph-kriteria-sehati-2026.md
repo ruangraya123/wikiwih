@@ -4,6 +4,7 @@ entity_type: evidence
 domain: relasi_dan_bukti
 
 title: "Kriteria Pelaku UMK Program SEHATI 2026"
+description: "SEHATI 2026 ditujukan bagi pelaku usaha mikro dan kecil yang memenuhi kriteria pernyataan halal."
 source_type: official_document
 publisher: "BPJPH"
 source_url: "https://bpjph.halal.go.id/read/ini-kriteria-pelaku-umk-yang-dapat-mengajukan-sertifikat-halal-gratis-program-sehati-2026"

@@ -4,6 +4,7 @@ entity_type: evidence
 domain: relasi_dan_bukti
 
 title: "Kewajiban Menerapkan SJPH Setelah Bersertifikat Halal"
+description: "Pelaku usaha yang produknya bersertifikat halal wajib menerapkan SJPH secara konsisten."
 source_type: official_document
 publisher: "BPJPH"
 source_url: "https://bpjph.halal.go.id/read/kepala-bpjph-setelah-bersertifikat-halal-pelaku-usaha-wajib-terapkan-sistem-jaminan-produk-halal"

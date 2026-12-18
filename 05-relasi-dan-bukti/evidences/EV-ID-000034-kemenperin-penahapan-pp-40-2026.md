@@ -4,6 +4,7 @@ entity_type: evidence
 domain: relasi_dan_bukti
 
 title: "Masa Penahapan Sertifikasi Halal Diperpanjang hingga 2028"
+description: "PP Nomor 40 Tahun 2026 memperpanjang masa penahapan hingga 17 Oktober 2028 bagi sejumlah kategori, termasuk makanan, minuman, hasil sembelihan, dan jasa…"
 source_type: official_document
 publisher: "Kementerian Perindustrian Republik Indonesia (BSPJI Palembang)"
 source_url: "https://bspji-palembang.kemenperin.go.id/post/masa-penahapan-sertifikasi-halal-diperpanjang-hingga-2028-kemenperin-perkuat-kesiapan-industri-nasi"
