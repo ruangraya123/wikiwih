@@ -5,6 +5,7 @@ entity_type: evidence
 domain: relasi_dan_bukti
 
 title: "PP 40 Tahun 2026 Resmi Berlaku, Penahapan Wajib Halal Disesuaikan hingga 2028"
+description: "Artikel resmi BSPJI Pontianak (Kemenperin) yang mengumumkan berlakunya PP 40 Tahun 2026 dan penyesuaian masa penahapan kewajiban sertifikasi halal, termasuk…"
 source_type: official_document
 publisher: "BSPJI Pontianak, Kementerian Perindustrian Republik Indonesia"
 source_url: "https://bspjipontianak.kemenperin.go.id/penyesuaian-penahapan-wajib-halal-2028"

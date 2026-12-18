@@ -4,6 +4,7 @@ entity_type: evidence
 domain: relasi_dan_bukti
 
 title: "Peraturan Menteri Perindustrian Nomor 40 Tahun 2025 tentang Peta Jalan Pengembangan Industri Halal Tahun 2025-2029"
+description: "Permenperin Nomor 40 Tahun 2025 ditetapkan 18 November 2025 dan diundangkan 28 November 2025 dengan Nomor Pengundangan 990."
 source_type: official_document
 publisher: "Kementerian Perindustrian Republik Indonesia melalui peraturan.go.id"
 source_url: "https://peraturan.go.id/id/permenperin-no-40-tahun-2025"
