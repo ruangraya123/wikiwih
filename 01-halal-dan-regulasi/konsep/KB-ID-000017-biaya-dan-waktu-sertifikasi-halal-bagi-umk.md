@@ -1,6 +1,7 @@
 ---
 id: "KB-ID-000017"
 title: "Biaya dan Waktu Sertifikasi Halal bagi UMK"
+description: "Biaya dan waktu sertifikasi halal bagi usaha mikro dan kecil (UMK) tidak seragam, karena UMK menempuh dua jalur yang berbeda."
 entity_type: concept
 domain: halal_dan_regulasi
 related_domains: []

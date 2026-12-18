@@ -1,6 +1,7 @@
 ---
 id: "KB-ID-000018"
 title: "Bahan Impor dan Rantai Pasok Panjang"
+description: "Memetakan masalah bahan impor dan rantai pasok panjang dalam industri halal Indonesia."
 entity_type: concept
 domain: halal_dan_regulasi
 related_domains: []

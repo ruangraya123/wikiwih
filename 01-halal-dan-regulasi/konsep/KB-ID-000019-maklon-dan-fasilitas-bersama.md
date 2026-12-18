@@ -1,6 +1,7 @@
 ---
 id: "KB-ID-000019"
 title: "Maklon dan Fasilitas Bersama: Risiko Kontaminasi Silang"
+description: "Memetakan masalah maklon dan fasilitas bersama dalam industri halal Indonesia. Kesimpulan sementaranya: risiko kontaminasi silang dan kaburnya tanggung jawab…"
 entity_type: concept
 domain: halal_dan_regulasi
 related_domains: []
