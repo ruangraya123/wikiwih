@@ -138,6 +138,8 @@ finalisasi_public() {
   chmod -R a+rX public
   grep -q 'wih-footer-logos' public/index.html || { echo "GAGAL: strip footer tidak ada di public/index.html"; exit 1; }
   grep -q 'info@ruangraya.com' public/index.html || { echo "GAGAL: email footer tidak ada di public/index.html"; exit 1; }
+  grep -q 'tikettawaf-logo.png' public/index.html || { echo "GAGAL: logo TiketTawaf tidak ada di strip footer public/index.html"; exit 1; }
+  test -f public/static/img/logo/tikettawaf-logo.png || { echo "GAGAL: berkas logo TiketTawaf tidak ada di public/static/img/logo/"; exit 1; }
   test -f public/raya-hero-landscape.webp || { echo "GAGAL: hero tidak ada di public/"; exit 1; }
   grep -q 'application/ld+json' public/index.html || { echo "GAGAL: JSON-LD tidak ada di public/index.html"; exit 1; }
   grep -q 'static/img/og-image.png' public/index.html || { echo "GAGAL: og:image kustom tidak ada di public/index.html"; exit 1; }
