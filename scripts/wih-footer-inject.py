@@ -32,6 +32,7 @@ STRIP = (
     '<span class="wih-logo-card"><img src="/static/img/logo/ruangraya-horizontal-hires.svg" alt="Ruangraya"></span>'
     '<span class="wih-logo-card"><img src="/static/img/logo/industrihalal-logo.svg" alt="IndustriHalal"></span>'
     '<span class="wih-logo-card"><img src="/static/img/logo/jadiprodusen-horizontal.svg" alt="JadiProdusen"></span>'
+    '<a class="wih-logo-card" href="https://tikettawaf.com"><img src="/static/img/logo/tikettawaf-logo.png" alt="TiketTawaf — Umroh &amp; Haji Marketplace"></a>'
     "</div>"
     '<p class="wih-footer-email"><a href="mailto:info@ruangraya.com">info@ruangraya.com</a></p>'
 )
