@@ -18,6 +18,8 @@ evidence_ids:
   - "EV-ID-000140"
   - "EV-ID-000141"
   - "EV-ID-000142"
+  - "EV-ID-000149"
+  - "EV-ID-000150"
 evidence_quality: institutional
 verification_status: unverified
 verified_by: ""
@@ -27,7 +29,7 @@ access_level: public
 publication_status: draft
 created_by: "muse.ai (pengambilalihan G-3–G-6 atas perintah Raya, 2026-12-21)"
 created_at: "2026-12-21T05:45:00Z"
-updated_at: "2026-12-21T05:45:00Z"
+updated_at: "2026-12-21T08:25:00Z"
 ---
 
 # Panduan Pekerja: Bagaimana Pekerjanya Diperlakukan
@@ -146,7 +148,10 @@ Keduanya berfungsi sebagai pedoman dan dasar pengajuan
 sertifikasi Industri Hijau, bukan pemberlakuan wajib
 (`KB-ID-000035`). Aspek itu bisa dipakai sebagai daftar
 pertanyaan tambahan pada Langkah 1, bukan sebagai vonis
-kepatuhan.
+kepatuhan. SIH biskuit-roti kering (`EV-ID-000149`) dan makanan
+ringan (`EV-ID-000150`) kini terpetakan dengan persyaratan
+manajemen yang sama-sama mencakup ketenagakerjaan di antara
+aspeknya.
 
 ### Langkah 3 — Pakai definisi green job ILO sebagai konteks kerja layak
 
@@ -175,11 +180,13 @@ panduan ini tidak mengulang angkanya sebagai janji pekerjaan.
 **BELUM DIKETAHUI** — Data kecelakaan kerja dan K3 nasional dari
 publikasi primer BPJS Ketenagakerjaan atau Kementerian
 Ketenagakerjaan belum terpetakan sebagai bukti di WIH. Kebutuhan
-ini terdaftar sebagai E-G6-2 pada daftar kebutuhan EV blok G.
-Selama belum terpetakan, panduan ini tidak menuliskan angka
-kecelakaan kerja, tingkat kepatuhan, atau perbandingan antar
-sektor sebagai fakta, dan tidak mengisi celahnya dengan angka
-dari ingatan atau sumber sekunder.
+ini terdaftar sebagai E-G6-2 pada daftar kebutuhan EV blok G dan
+pada draf peta beku menjadi nomor bersyarat yang hanya sah bila
+registrar membuka publikasi primernya. Selama belum terpetakan,
+panduan ini tidak menuliskan angka kecelakaan kerja, tingkat
+kepatuhan, atau perbandingan antar sektor sebagai fakta, dan
+tidak mengisi celahnya dengan angka dari ingatan atau sumber
+sekunder.
 
 ## Titik Kritis dan Risiko Kehalalan
 
@@ -212,6 +219,15 @@ menilai pengaduan pekerja.
   diakses 2026-12-17.
 * `EV-ID-000142` — ILO, definisi green jobs dan pemetaan
   Indonesia (Background Brief 2013), diakses 2026-12-17.
+* `EV-ID-000149` — Peraturan Menteri Perindustrian Nomor 11
+  Tahun 2020 tentang Standar Industri Hijau untuk Industri
+  Biskuit dan Produk Roti Kering Lainnya (aspek manajemen
+  termasuk ketenagakerjaan), peraturan.bpk.go.id, diakses
+  2026-12-21.
+* `EV-ID-000150` — Peraturan Menteri Perindustrian Nomor 39
+  Tahun 2022 tentang Standar Industri Hijau untuk Industri
+  Produk Makanan Ringan (SIH 10710.1:2022), peraturan.bpk.go.id,
+  diakses 2026-12-21.
 
 Bukti pendukung yang dirujuk lewat entri lain: `EV-ID-000131`
 dan `EV-ID-000132` (aspek ketenagakerjaan pada SIH gula dan
@@ -221,9 +237,9 @@ dirujuk: `KB-ID-000001` (halalan thayyiban), `KB-ID-000030`
 `KB-ID-000035` (green dalam regulasi), `KB-ID-000038` (jalur
 pemuda), `KB-ID-000039` (matriks Green × Rantai Nilai F&B),
 `KB-ID-000041` (green job: memeriksa peluang dan jargon).
-Kebutuhan bukti yang menunggu peta registrar: E-G6-1 dan E-G6-2
-pada daftar kebutuhan EV blok G (ANTRIAN ENTRI, 21 Desember
-2026).
+Kebutuhan bukti yang masih menunggu dokumen primernya: E-G6-1
+(kandidat RG) dan E-G6-2 (nomor bersyarat draf peta beku) pada
+daftar kebutuhan EV blok G (ANTRIAN ENTRI, 21 Desember 2026).
 
 ## Batasan dan Hal yang Belum Diketahui
 
@@ -256,3 +272,9 @@ pada daftar kebutuhan EV blok G (ANTRIAN ENTRI, 21 Desember
   kurator Ibrahim Aji. Nomor KB-ID-000034 usulan, mengikuti
   pencadangan nomor G-6 sejak 2026-12-15; penetapan final di
   kurator.
+* `2026-12-21`: Revisi penyisipan nomor disusun muse.ai dari
+  draf peta beku: aspek ketenagakerjaan SIH terjawab `EV-ID-000149`
+  dan `EV-ID-000150`; E-G6-1 (kandidat RG) dan E-G6-2 (nomor
+  bersyarat) tetap BELUM DIKETAHUI sampai dokumen primernya
+  dibuka registrar. Nomor EV usulan, menunggu pengesahan
+  registrar dan penetapan kurator.

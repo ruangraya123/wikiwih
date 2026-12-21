@@ -40,7 +40,7 @@ access_level: public
 publication_status: draft
 created_by: "tim WIH (Jalur C, pasangan Muse)"
 created_at: "2026-12-21T04:47:00Z"
-updated_at: "2026-12-21T04:47:00Z"
+updated_at: "2026-12-21T08:25:00Z"
 ---
 
 # Halalan Thayyiban sebagai Tema Dakwah
@@ -152,7 +152,9 @@ dibuka dari sumber tafsir primer dalam bukti artikel ini.
 **BELUM DIKETAHUI** — Asbabun nuzul dan penjelasan tafsir atas
 keempat ayat — termasuk makna halal dan thayyib menurut mufasir —
 belum dibuka dari Tafsir Kemenag LPMQ atau kitab tafsir primer
-lain; kebutuhan buktinya tercatat untuk Jalur A. Artikel ini tidak
+lain; kebutuhan buktinya tercatat untuk Jalur A dan pada draf peta
+beku menjadi nomor bersyarat yang hanya sah bila registrar
+membuka tafsirnya per ayat dari situs resmi. Artikel ini tidak
 mengutip tafsir dari situs ringkasan.
 
 ### Hadis pokok
@@ -379,3 +381,10 @@ doa atau hasil ibadah apa pun.
   EV-ID-000157/158/159 dan entri terkait; tafsir dan definisi ulama
   lanjutan ditulis BELUM DIKETAHUI dan dicatat sebagai kebutuhan
   Jalur A. Menunggu tinjauan kurator Ibrahim Aji.
+* `2026-12-21`: Revisi penyisipan nomor disusun muse.ai dari
+  draf peta beku: tidak ada nomor pasti untuk entri ini — tafsir
+  Kemenag (N1) menjadi nomor bersyarat yang hanya sah bila
+  registrar membuka tafsir per ayat dari situs resmi, sehingga
+  tafsir, syarah an-Nawawi (N2), dan takhrij hadis populer (N3)
+  tetap BELUM DIKETAHUI. Menunggu pengesahan registrar dan
+  penetapan kurator.

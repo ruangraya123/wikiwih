@@ -36,6 +36,11 @@ evidence_ids:
   - "EV-ID-000157"
   - "EV-ID-000158"
   - "EV-ID-000159"
+  - "EV-ID-000147"
+  - "EV-ID-000160"
+  - "EV-ID-000161"
+  - "EV-ID-000162"
+  - "EV-ID-000163"
 evidence_quality: primary_official
 verification_status: unverified
 verified_by: ""
@@ -45,7 +50,7 @@ access_level: public
 publication_status: draft
 created_by: "tim WIH (Jalur B, pasangan Muse)"
 created_at: "2026-12-21T04:30:00Z"
-updated_at: "2026-12-21T04:30:00Z"
+updated_at: "2026-12-21T08:25:00Z"
 ---
 
 # Jamaah Jadi Produsen: Dari Konsumen yang Bertanya ke Pelaku UMK Halal
@@ -129,15 +134,20 @@ tambah, sedangkan besaran nilai tambah domestik dan pangsa UMKM
 dalam ekspor halal masih terindikasi. Kesimpulan itu dikutip di sini
 sebagai kesimpulan entri tersebut.
 
-**BELUM DIKETAHUI** — Angka-angka yang menopang potret itu di
-`KB-ID-000024` — penduduk Muslim Indonesia 245,97 juta jiwa, ekspor
-produk halal 2025 sebesar 63,42 miliar dolar AS dengan surplus 51,17
-miliar dolar AS, dan peringkat keempat Indonesia pada Global Islamic
-Economy Indicator SGIE 2025/2026 — masih bertanda "[bukti baru,
-menunggu nomor registrar Jalur A]" di entri sumbernya. Angka-angka
-itu tidak ditulis sebagai FAKTA di artikel ini sampai registrar
-memberi nomor EV-nya; kebutuhan buktinya tercatat pada daftar
-kebutuhan EV Jalur B untuk Jalur A.
+**FAKTA** — Indonesia menempati peringkat 4 Global Islamic Economy
+Indicator (GIEI) pada State of the Global Islamic Economy Report
+2025/26, dan konsumsi Muslim global tercatat US$2,60 triliun pada
+2024 dengan proyeksi US$3,56 triliun pada 2029 (`EV-ID-000163`).
+Peringkat GIEI adalah indikator ekosistem ekonomi Islam, bukan
+peringkat ekspor halal atau produksi halal.
+
+**BELUM DIKETAHUI** — Skor GIEI Indonesia dan metodologi rincinya
+belum terkonfirmasi dari laporan penuh (`EV-ID-000163`). Angka
+ekspor produk halal 2025 sebesar 63,42 miliar dolar AS dengan
+surplus 51,17 miliar dolar AS di `KB-ID-000024` belum mempunyai
+URL berita resmi kementerian yang terpetakan sebagai bukti, dan
+penduduk Muslim Indonesia 245,97 juta jiwa belum dibuka dokumen
+primernya; keduanya tidak ditulis sebagai FAKTA di artikel ini.
 
 **FAKTA** — `KB-ID-000023` menyimpulkan kesenjangan data UMK halal
 terbukti pada angka pembandingnya, sedangkan besaran pelaku usaha
@@ -146,16 +156,30 @@ usaha wajib yang belum bersertifikat menurut wilayah dan sektor,
 fasilitasi berisiko menjangkau pelaku usaha yang sudah bersertifikat
 atau yang produknya tidak wajib (`KB-ID-000023`, `EV-ID-000031`).
 
-**BELUM DIKETAHUI** — Angka pembanding UMK di `KB-ID-000023` —
-estimasi nasional lebih dari 66 juta unit usaha, Basis Data Tunggal
-UMKM 30.209.069 unit, dan dashboard Satu Data BPJPH mencatat
-3.546.661 pelaku usaha bersertifikat dengan usaha mikro mencakup
-97,7 persen sertifikat terbit — juga masih menunggu nomor registrar
-Jalur A. Persentase capaian yang dihitung dari angka pembanding yang
-berbeda (sekitar 5,4 persen terhadap estimasi 66 juta dan sekitar
-11,7 persen terhadap 30,2 juta) adalah hitungan `KB-ID-000023` dari
-angka resmi yang cakupannya berbeda, bukan capaian resmi, dan tidak
-dipakai artikel ini sebagai fakta capaian.
+**FAKTA** — Estimasi populasi UMKM Indonesia Agustus 2025 adalah
+56.680.235 unit (usaha mikro 54.817.720; usaha kecil 1.053.171;
+usaha menengah 809.344), menurut Kompilasi Statistik Kementerian
+UMKM hasil pengolahan Sakernas Agustus BPS (`EV-ID-000161`).
+Angka itu adalah estimasi survei, bukan cacah administratif.
+
+**FAKTA** — Per 31 Desember 2025, UMKM non-pertanian yang tercatat
+dalam Basis Data Tunggal UMKM (SIDT-UMKM) sebanyak 30.209.069 unit
+(`EV-ID-000162`). Angka administratif ini tidak dapat dipertukarkan
+dengan estimasi Sakernas di atas.
+
+**FAKTA** — Dashboard Satu Data BPJPH mencatat 3.550.444 pelaku
+usaha bersertifikat, 4.489.977 sertifikat halal, dan 15.795.907
+produk bersertifikat halal pada pengambilan data 21 Desember 2026
+pukul 11.33.29 WIB; komposisi skala usaha pada dashboard adalah
+distribusi sertifikat terbit (usaha mikro 97,7 persen sertifikat
+terbit), bukan distribusi pelaku usaha (`EV-ID-000160`).
+
+**BELUM DIKETAHUI** — Estimasi lebih dari 66 juta unit usaha yang
+dikutip `KB-ID-000023` belum ditemukan sumber primernya dan tidak
+dipakai artikel ini. Persentase capaian yang dihitung dari angka
+pembanding yang berbeda cakupannya adalah hitungan turunan, bukan
+capaian resmi, dan tidak dipakai artikel ini sebagai fakta
+capaian.
 
 ### Bertahap jadi produsen
 
@@ -202,12 +226,18 @@ usaha antara lain melalui SEHATI, dan jalur reguler (`KB-ID-000017`,
 seragam; rincian biaya reguler dan hambatan UMK dibahas di
 `KB-ID-000017`.
 
-**BELUM DIKETAHUI** — Kanal pengajuan, tenggat, dan kuota SEHATI
-tahun berjalan tidak dirinci dalam bukti yang dipakai artikel ini;
-kuota program bersifat tahunan dan harus diperiksa ulang pada
-pengumuman terbaru BPJPH (`EV-ID-000031`). Kelayakan akhir ditentukan
-BPJPH melalui verifikasi Pendamping PPH, bukan oleh WIH, masjid,
-atau artikel ini.
+**FAKTA REGULASI** — Kuota fasilitasi SEHATI tahun anggaran 2026
+ditetapkan 1.350.000 kuota bagi pelaku usaha mikro dan kecil,
+dengan kode fasilitasi SEHATI26 dan pengajuan lewat SiHalal
+(ptsp.halal.go.id) atau HalalMax (halalmax.halal.go.id)
+(`EV-ID-000147`).
+
+**BELUM DIKETAHUI** — Sisa kuota SEHATI 2026 pada saat artikel ini
+dibaca belum terkonfirmasi dari sistem BPJPH (`EV-ID-000147`);
+kuota program bersifat tahunan dan statusnya diperiksa ulang di
+SIHALAL/dashboard BPJPH. Kelayakan akhir ditentukan BPJPH melalui
+verifikasi Pendamping PPH, bukan oleh WIH, masjid, atau artikel
+ini.
 
 **ANALISIS/REKOMENDASI** — Langkah jamaah pada tahap ini meniru pola
 `KB-ID-000038`: catat skala usaha lebih dulu, siapkan daftar bahan
@@ -360,9 +390,11 @@ editorial artikel ini dari `KB-ID-000030`, `KB-ID-000038`, dan
 **BELUM DIKETAHUI** — Hal-hal berikut belum diketahui dan tidak
 diisi artikel ini:
 
-* Angka konsumen–produsen `KB-ID-000023`/`KB-ID-000024` (jumlah UMKM,
-  pelaku bersertifikat, ekspor halal, peringkat SGIE) menunggu nomor
-  EV registrar Jalur A.
+* Skor GIEI Indonesia dan metodologi rincinya (`EV-ID-000163`);
+  angka ekspor halal 63,42 miliar dolar AS dan penduduk Muslim
+  245,97 juta jiwa di `KB-ID-000024` belum mempunyai dokumen primer
+  terpetakan; estimasi lebih dari 66 juta UMKM belum ditemukan
+  sumber primernya.
 * Data ekonomi jamaah dan masjid: jumlah masjid dan mushalla,
   jumlah UMK milik jamaah, koperasi masjid yang aktif dan kinerjanya.
 * Kerangka hukum rinci koperasi masjid dan batas penghimpunan dana
@@ -370,7 +402,7 @@ diisi artikel ini:
 * Hadis etos kerja dan kemandirian beserta takhrijnya.
 * Pangsa UMKM dalam ekspor halal dan capaian program fasilitasi di
   masjid atau desa tertentu.
-* Kanal, tenggat, dan kuota SEHATI tahun berjalan.
+* Sisa kuota SEHATI 2026 pada saat artikel dibaca (`EV-ID-000147`).
 
 Artikel ini tidak menjanjikan hasil ekonomi, tidak menilai masjid
 atau usaha tertentu, dan tidak memuat daftar rekomendasi produsen.
@@ -403,6 +435,19 @@ atau usaha tertentu, dan tidak memuat daftar rekomendasi produsen.
   (draft, usulan registrar Jalur A).
 * `EV-ID-000159` — HR al-Bukhari 52 dan HR Muslim 1599 (draft,
   usulan registrar Jalur A).
+* `EV-ID-000147` — Keputusan Kepala BPJPH Nomor 1 Tahun 2026
+  tentang Petunjuk Teknis Fasilitasi Sertifikasi Halal Gratis
+  (SEHATI) 2026 (draft, usulan draf peta beku).
+* `EV-ID-000160` — Dashboard Satu Data BPJPH, Publikasi Data
+  Sertifikasi Halal (draft, usulan draf peta beku).
+* `EV-ID-000161` — Kementerian UMKM, Kompilasi Statistik Populasi
+  UMKM dan Kewirausahaan Indonesia 2024–2025 (draft, usulan draf
+  peta beku).
+* `EV-ID-000162` — Kementerian UMKM, Publikasi Basis Data Tunggal
+  UMKM melalui SIDT-UMKM per 31 Desember 2025 (draft, usulan draf
+  peta beku).
+* `EV-ID-000163` — DinarStandard, State of the Global Islamic
+  Economy Report 2025/26 (draft, usulan draf peta beku).
 * Entri terkait: `KB-ID-000017`, `KB-ID-000023`, `KB-ID-000024`,
   `KB-ID-000030`, `KB-ID-000038`, `RG-ID-000003`.
 
@@ -412,3 +457,14 @@ atau usaha tertentu, dan tidak memuat daftar rekomendasi produsen.
   yang sudah ada di repo serta EV dakwah usulan registrar hari yang
   sama; angka KB-023/024 yang menunggu nomor EV ditulis BELUM
   DIKETAHUI. Menunggu tinjauan kurator Ibrahim Aji.
+* `2026-12-21`: Revisi penyisipan nomor disusun muse.ai dari
+  draf peta beku: N1 dashboard BPJPH terjawab `EV-ID-000160`
+  (3.550.444 pelaku, potret 21 Desember 2026 11.33 WIB), N2
+  terjawab `EV-ID-000161` (56.680.235 estimasi Sakernas olahan
+  KemenUMKM) dan `EV-ID-000162` (30.209.069 SIDT-UMKM
+  non-pertanian) dengan estimasi >66 juta tetap BELUM DIKETAHUI,
+  N3 SGIE terjawab `EV-ID-000163` (peringkat 4, US$2,60 triliun
+  2024; skor BELUM DIKETAHUI), kanal/kuota SEHATI terjawab
+  `EV-ID-000147` (sisa kuota BELUM DIKETAHUI); angka ekspor halal
+  dan penduduk Muslim KB-024 tetap BELUM DIKETAHUI. Nomor EV
+  usulan, menunggu pengesahan registrar dan penetapan kurator.

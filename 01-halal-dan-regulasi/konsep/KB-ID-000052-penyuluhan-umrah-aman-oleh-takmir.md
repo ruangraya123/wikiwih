@@ -28,7 +28,7 @@ access_level: public
 publication_status: draft
 created_by: "tim WIH (Jalur C, pasangan Muse)"
 created_at: "2026-12-21T05:08:00Z"
-updated_at: "2026-12-21T05:08:00Z"
+updated_at: "2026-12-21T08:25:00Z"
 ---
 
 # Penyuluhan Umrah Aman oleh Takmir: Ceklis Tiga Menit sebelum Jamaah Membayar
@@ -242,12 +242,20 @@ jo. UU 14/2025 (`EV-ID-000143`, `RG-ID-000004`). Pihak yang
 menyelenggarakan perjalanan umrah tanpa izin berada di luar
 kerangka perizinan itu.
 
-**BELUM DIKETAHUI** — Pasal persis dan ancaman pidana bagi
-penyelenggara umrah tanpa izin belum dibuka dari teks resmi
-undang-undang dalam bukti panduan ini; EV-ID-000143 hanya memuat
-kewajiban berizin dan kedudukan Kemenhaj. Panduan ini tidak
-menyebut nomor pasal atau besaran ancaman dari ingatan; kebutuhan
-buktinya tercatat untuk Jalur A dan menyambung usulan KB-ID-000053.
+**FAKTA REGULASI** — Pasal 115 UU 8/2019 melarang bertindak
+sebagai PPIU tanpa hak. Pasal 122 sebagaimana diubah UU 14/2025
+berbunyi: "Setiap Orang yang tanpa hak bertindak sebagai PPIU
+mengumpulkan dan/atau memberangkatkan Jemaah Umrah sebagaimana
+dimaksud dalam Pasal 115 dipidana dengan pidana penjara paling
+lama 6 (enam) tahun dan/atau dipidana dengan pidana denda paling
+banyak kategori VI" (`RG-ID-000004` revisi 21 Desember 2026).
+Ketentuan pidana ini adalah alasan hukum mengapa peran masjid
+berhenti pada edukasi dan rujukan.
+
+**BELUM DIKETAHUI** — Nominal rupiah denda kategori VI: teks
+Pasal 122 hanya menulis "kategori VI" tanpa nominal; nominalnya
+wajib dicek dari Lampiran I UU 1/2026 sebelum panduan mana pun
+menulis angka rupiah (`RG-ID-000004`).
 
 ### Format penyuluhan yang bisa dijalankan takmir
 
@@ -278,7 +286,8 @@ artikel ini, bukan ketentuan Kemenhaj:
   (draft, di repo).
 * `EV-ID-000156` — Pernyataan Wamenhaj 30 November & 1 Desember
   2026 tentang moratorium izin PPIU (draft, usulan Jalur A).
-* `RG-ID-000004` — UU 8/2019 jo. UU 14/2025 (entri regulasi).
+* `RG-ID-000004` — UU 8/2019 jo. UU 14/2025 (entri regulasi;
+  revisi 2026-12-21 menambahkan Pasal 122 jo. Pasal 115).
 * Entri terkait: `KB-ID-000042` (Memilih Travel Umrah (PPIU)).
 
 ## Batasan dan Hal yang Belum Diketahui
@@ -296,8 +305,9 @@ diisi panduan ini:
   ini tidak mengarang contoh kasus. Modus dan kasus dari putusan
   pengadilan atau siaran pers resmi belum dibuka dalam bukti
   panduan ini.
-* Pasal persis dan ancaman pidana penyelenggara tanpa izin (lihat
-  Batas Peran Masjid).
+* Nominal rupiah denda kategori VI pada Pasal 122 (lihat Batas
+  Peran Masjid); pasal dan ancaman penjaranya sudah terpetakan
+  di `RG-ID-000004`.
 * Kanal pengaduan resmi jemaah yang rinci dan harga referensi
   umrah resmi Kemenhaj.
 * Naskah Surat Edaran 26/2026 dan nomor keputusan moratorium
@@ -313,3 +323,10 @@ diisi panduan ini:
 * `2026-12-21`: Draf awal disusun tim WIH (Jalur C) dari
   KB-ID-000042 dan EV-143/144/145/156; kebutuhan bukti N1–N4
   dicatat untuk Jalur A. Menunggu tinjauan kurator Ibrahim Aji.
+* `2026-12-21`: Revisi penyisipan nomor disusun muse.ai dari
+  draf peta beku: N1 pasal pidana terjawab revisi `RG-ID-000004`
+  (Pasal 122 jo. Pasal 115, penjara maks. 6 tahun, denda kategori
+  VI tanpa nominal rupiah); N2 modus, N3 kanal pengaduan dan
+  harga referensi, dan N4 data jemaah tetap BELUM DIKETAHUI
+  (N3/N4 nomor bersyarat draf peta beku). Menunggu pengesahan
+  registrar dan penetapan kurator.
