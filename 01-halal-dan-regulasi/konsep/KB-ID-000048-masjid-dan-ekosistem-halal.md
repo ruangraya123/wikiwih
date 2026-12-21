@@ -19,6 +19,8 @@ evidence_ids:
   - "EV-ID-000031"
   - "EV-ID-000035"
   - "EV-ID-000133"
+  - "EV-ID-000147"
+  - "EV-ID-000151"
 evidence_quality: primary_official
 verification_status: unverified
 verified_by: ""
@@ -28,7 +30,7 @@ access_level: public
 publication_status: draft
 created_by: "tim WIH (Jalur E, pasangan Muse)"
 created_at: "2026-12-21T05:15:00Z"
-updated_at: "2026-12-21T05:15:00Z"
+updated_at: "2026-12-21T08:25:00Z"
 ---
 
 # Masjid dan Ekosistem Halal: Peran Takmir atas Produk yang Beredar di Lingkungan Masjid
@@ -104,10 +106,19 @@ verifikasi Pendamping PPH, mengacu Keputusan Kepala BPJPH Nomor
 Pasal 35: usaha mikro hasil penjualan tahunan paling banyak Rp2
 miliar, usaha kecil paling banyak Rp15 miliar (`EV-ID-000035`).
 
-**BELUM DIKETAHUI** — Kuota SEHATI tahun berjalan dan jadwal
-pendaftarannya belum dibuka dalam bukti panduan ini. Panduan ini
-tidak menjanjikan kemudahan, kuota, atau hasil sertifikasi;
-kelayakan SEHATI ditentukan BPJPH menurut kriterianya.
+**FAKTA REGULASI** — Kuota fasilitasi SEHATI tahun anggaran 2026
+ditetapkan 1.350.000 kuota bagi pelaku usaha mikro dan kecil,
+dengan kode fasilitasi SEHATI26 dan pengajuan lewat SiHalal
+(ptsp.halal.go.id) atau HalalMax (halalmax.halal.go.id)
+(`EV-ID-000147`). Sisa kuota provinsi yang tidak terpenuhi pada
+30 Juni 2026 dibuka secara nasional tanpa batasan provinsi.
+
+**BELUM DIKETAHUI** — Sisa kuota SEHATI 2026 pada saat panduan ini
+dibaca belum terkonfirmasi dari sistem BPJPH (`EV-ID-000147`);
+statusnya diperiksa di SIHALAL/dashboard BPJPH sebelum takmir
+menjanjikan ketersediaan. Panduan ini tidak menjanjikan
+kemudahan, kuota, atau hasil sertifikasi; kelayakan SEHATI
+ditentukan BPJPH menurut kriterianya.
 
 ### 2. Katering acara masjid
 
@@ -213,13 +224,20 @@ karenanya tidak berhenti pada ada-tidaknya sertifikat, melainkan
 juga kesesuaian produk yang dijual dengan yang tercantum pada
 sertifikat.
 
-**BELUM DIKETAHUI** — Kanal cek sertifikat halal publik resmi —
-nama layanan, tautan, dan data yang ditampilkannya — belum dibuka
-dari dokumen primer dalam bukti panduan ini. Panduan ini tidak
-menyebut tautan atau nama layanan dari ingatan; kebutuhan buktinya
-tercatat untuk Jalur A. Sampai kanal itu terpetakan, pemeriksaan
-publik yang dapat dilakukan adalah meminta dan membaca sertifikat
-serta label bernomor dari pelaku usaha.
+**FAKTA** — Kanal cek sertifikat halal publik resmi tersedia:
+layanan "Pencarian Sertifikat Halal" BPJPH di
+bpjph.halal.go.id/cari/sertifikat, dengan kunci pencarian nama
+produk, pelaku usaha, atau nomor sertifikat halal; tabel hasilnya
+menampilkan kolom NOMOR, PRODUK, PRODUSEN, SERTIFIKAT, dan
+TANGGAL (`EV-ID-000151`). Takmir dan jamaah dapat mencocokkan
+nama produk, nama produsen, dan nomor sertifikat pada layanan
+itu, di samping meminta dan membaca sertifikat serta label
+bernomor dari pelaku usaha.
+
+**BELUM DIKETAHUI** — Makna kolom TANGGAL pada layanan itu dan
+ada/tidaknya informasi masa berlaku belum terkonfirmasi
+(`EV-ID-000151`); panduan ini tidak menyimpulkan masa berlaku
+sertifikat dari kanal tersebut.
 
 ## Titik Kritis dan Risiko Kehalalan
 
@@ -290,8 +308,10 @@ diisi panduan ini:
 
 * Ketentuan kesmavet kurban: pemeriksaan hewan, rumah potong
   hewan, juru sembelih halal, dan distribusi daging kurban.
-* Kanal cek sertifikat halal publik resmi dari BPJPH.
-* Kuota dan jadwal SEHATI tahun berjalan.
+* Makna kolom TANGGAL dan informasi masa berlaku pada kanal cek
+  sertifikat halal BPJPH (`EV-ID-000151`).
+* Sisa kuota SEHATI 2026 pada saat panduan dibaca
+  (`EV-ID-000147`); kuota awal dan mekanismenya sudah terpetakan.
 * Kedudukan dapur umum dan konsumsi acara keagamaan
   non-komersial dalam kewajiban sertifikasi halal.
 * Data kantin dan unit usaha masjid; panduan ini tidak menyebut
@@ -303,3 +323,10 @@ diisi panduan ini:
   EV-028/031/035/133, RG-000003, dan KB-017/020/021/022/036;
   kebutuhan bukti N1–N5 dicatat untuk Jalur A. Menunggu tinjauan
   kurator Ibrahim Aji.
+* `2026-12-21`: Revisi penyisipan nomor disusun muse.ai dari
+  draf peta beku: N3 kuota SEHATI terjawab `EV-ID-000147` (sisa
+  kuota tetap BELUM DIKETAHUI) dan N2 kanal cek sertifikat
+  terjawab `EV-ID-000151` (makna kolom TANGGAL tetap BELUM
+  DIKETAHUI); N1 kesmavet, N4 dapur umum, dan N5 data masjid
+  tetap BELUM DIKETAHUI. Nomor EV usulan, menunggu pengesahan
+  registrar dan penetapan kurator.

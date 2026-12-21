@@ -32,7 +32,7 @@ access_level: public
 publication_status: draft
 created_by: "tim WIH (Jalur C, pasangan Muse)"
 created_at: "2026-12-21T04:40:00Z"
-updated_at: "2026-12-21T04:40:00Z"
+updated_at: "2026-12-21T08:25:00Z"
 ---
 
 # Anti-Mubazir di Meja Jamaah
@@ -78,8 +78,8 @@ ketentuan syar'i ataupun kebiasan umum di masyarakat" dan "Israf
 adalah tindakan yang berlebih-lebihan, penggunaan barang/harta
 melebihi kebutuhannya." (Ejaan "kebiasan" tertulis apa adanya dalam
 naskah fatwa.) Kutipan definisi ini dibaca dari naskah primer yang
-sama dengan `EV-ID-000133`; pencantumannya ke dalam EV tersebut
-diusulkan kepada registrar Jalur A.
+sama dengan `EV-ID-000133` dan tercantum dalam revisi EV
+tersebut tanggal 21 Desember 2026.
 
 **ANALISIS/REKOMENDASI** — **Definisi kerja.** Dalam artikel ini,
 "mubazir di meja jamaah" berarti dua hal pada acara masjid:
@@ -294,8 +294,8 @@ dibuka: bunyi definisi tabdzir dan israf, empat butir Ketentuan
 Hukum, dan rekomendasi fatwa untuk tempat ibadah, tokoh agama,
 masyarakat, dan pelaku usaha, semuanya dari naskah primer Fatwa MUI
 Nomor 41 Tahun 2014 (`EV-ID-000133`). Kutipan definisi dan
-rekomendasi dibaca dari naskah yang sama; pencantumannya ke dalam
-EV-133 diusulkan kepada registrar Jalur A.
+rekomendasi dibaca dari naskah yang sama dan kini tercantum
+dalam revisi `EV-ID-000133` tanggal 21 Desember 2026.
 
 **BELUM DIKETAHUI** — Hal-hal berikut belum diketahui dan tidak
 diisi artikel ini:
@@ -326,7 +326,8 @@ penghematan atau hasil apa pun dari praktik di atas.
   Fatwa MUI, ditetapkan 14 Muharram 1436 H / 07 November 2014 M;
   naskah PDF staging.mui.or.id, dikuatkan domain utama mui.or.id
   (draft, di repo). Kutipan definisi dan rekomendasi dibaca dari
-  naskah yang sama pada 2026-12-21; revisi EV diusulkan ke Jalur A.
+  naskah yang sama pada 2026-12-21 dan tercantum dalam revisi
+  EV-133 tanggal yang sama.
 * Entri terkait: `KB-ID-000030` (Standar Green Empat Pertanyaan),
   `KB-ID-000036` (rujukan agama menjaga lingkungan).
 
@@ -336,3 +337,9 @@ penghematan atau hasil apa pun dari praktik di atas.
   primer Fatwa MUI 41/2014 (`EV-ID-000133`, dibuka ulang hari yang
   sama) dan `KB-ID-000030`; kebutuhan bukti N1–N4 dicatat untuk
   Jalur A. Menunggu tinjauan kurator Ibrahim Aji.
+* `2026-12-21`: Revisi penyisipan nomor disusun muse.ai dari
+  draf peta beku: N1 terjawab revisi `EV-ID-000133` (definisi
+  tabdzir/israf dan Rekomendasi kini tercantum di EV); ayat israf
+  (N3) tetap BELUM DIKETAHUI sebagai nomor bersyarat draf peta
+  beku, dan N2/N4 tetap BELUM DIKETAHUI. Menunggu pengesahan
+  registrar dan penetapan kurator.

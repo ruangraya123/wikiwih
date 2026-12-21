@@ -20,6 +20,8 @@ evidence_ids:
   - "EV-ID-000130"
   - "EV-ID-000131"
   - "EV-ID-000132"
+  - "EV-ID-000149"
+  - "EV-ID-000150"
 evidence_quality: primary_official
 verification_status: unverified
 verified_by: ""
@@ -29,7 +31,7 @@ access_level: public
 publication_status: draft
 created_by: "muse.ai (pengambilalihan G-3–G-6 atas perintah Raya, 2026-12-21)"
 created_at: "2026-12-21T05:45:00Z"
-updated_at: "2026-12-21T05:45:00Z"
+updated_at: "2026-12-21T08:25:00Z"
 ---
 
 # Panduan Proses: Bagaimana Prosesnya
@@ -129,11 +131,14 @@ tersebut.
 
 **BELUM DIKETAHUI** — Ketentuan primer maklon dan Sistem Jaminan
 Produk Halal (SJPH) yang bisa dikutip per pasal belum terpetakan
-sebagai bukti di WIH. Kebutuhan ini terdaftar sebagai B-G4-1 pada
-daftar kebutuhan EV blok G untuk registrar Jalur A. Selama belum
-terpetakan, panduan ini tidak menuliskan pasal kewajiban maklon
-sebagai fakta dan tidak menggeneralisasi satu sertifikat fasilitas
-ke produk lain.
+tuntas sebagai bukti di WIH. Kerangka SJPH sebagian sudah
+tercakup bukti existing (`EV-ID-000033`, `EV-ID-000036`), tetapi
+ketentuan maklon per pasal belum dibuka dokumen primernya;
+kebutuhan ini terdaftar sebagai B-G4-1 dan pada draf peta beku
+menjadi nomor bersyarat yang hanya sah bila registrar membuka
+dokumen primernya. Selama belum terpetakan, panduan ini tidak
+menuliskan pasal kewajiban maklon sebagai fakta dan tidak
+menggeneralisasi satu sertifikat fasilitas ke produk lain.
 
 ### Langkah 3 — Bandingkan dengan kriteria proses produksi SIH
 
@@ -150,7 +155,11 @@ mencakup sembilan aspek dari bahan baku sampai emisi gas rumah
 kaca, termasuk proses produksi, kemasan, dan pengelolaan limbah,
 dengan persyaratan manajemen enam aspek. Keduanya berfungsi
 sebagai pedoman dan dasar pengajuan sertifikasi Industri Hijau,
-bukan pemberlakuan wajib (`KB-ID-000035`).
+bukan pemberlakuan wajib (`KB-ID-000035`). Dua SIH subsektor lain
+kini terpetakan dengan struktur yang sama: biskuit dan roti
+kering (`EV-ID-000149`) serta makanan ringan (`EV-ID-000150`),
+yang persyaratan teknisnya sama-sama mencakup proses produksi di
+antara aspeknya; ambang teknis lampirannya tetap BELUM DIKETAHUI.
 
 **ANALISIS/REKOMENDASI** — Pakai kriteria proses SIH subsektor
 terkait sebagai daftar pertanyaan: tahap proses apa saja yang
@@ -216,6 +225,14 @@ dijawab dengan bukti publik atau belum bisa.
   Tahun 2024 tentang Standar Industri Hijau untuk Industri
   Minyak Goreng Sawit (SIH 10437.01:2024), peraturan.bpk.go.id,
   diakses 2026-12-15.
+* `EV-ID-000149` — Peraturan Menteri Perindustrian Nomor 11
+  Tahun 2020 tentang Standar Industri Hijau untuk Industri
+  Biskuit dan Produk Roti Kering Lainnya, peraturan.bpk.go.id,
+  diakses 2026-12-21.
+* `EV-ID-000150` — Peraturan Menteri Perindustrian Nomor 39
+  Tahun 2022 tentang Standar Industri Hijau untuk Industri
+  Produk Makanan Ringan (SIH 10710.1:2022), peraturan.bpk.go.id,
+  diakses 2026-12-21.
 
 Entri WIH yang dirujuk: `KB-ID-000002` (empat simpul
 keterlacakan), `KB-ID-000006` (audit maklon), `KB-ID-000019`
@@ -223,8 +240,13 @@ keterlacakan), `KB-ID-000006` (audit maklon), `KB-ID-000019`
 pelaporan), `KB-ID-000030` (Empat Pertanyaan), `KB-ID-000031`
 (Panduan Bahan), `KB-ID-000035` (green dalam regulasi),
 `KB-ID-000039` (matriks Green × Rantai Nilai F&B). Kebutuhan
-bukti yang menunggu peta registrar: B-G4-1 dan B-G4-2 pada daftar
-kebutuhan EV blok G (ANTRIAN ENTRI, 21 Desember 2026).
+bukti yang masih menunggu dokumen primernya: B-G4-1 (maklon/SJPH
+per pasal; kerangka SJPH sebagian tercakup `EV-ID-000033` dan
+`EV-ID-000036`) dan B-G4-2 (rantai dingin) pada daftar kebutuhan
+EV blok G (ANTRIAN ENTRI, 21 Desember 2026). Aspek proses SIH
+makanan ringan dan biskuit-roti kering terjawab `EV-ID-000149`
+dan `EV-ID-000150` (nomor usulan draf peta beku; penetapan akhir
+kurator).
 
 ## Batasan dan Hal yang Belum Diketahui
 
@@ -254,3 +276,11 @@ kebutuhan EV blok G (ANTRIAN ENTRI, 21 Desember 2026).
   kurator Ibrahim Aji. Nomor KB-ID-000032 usulan, mengikuti
   pencadangan nomor G-4 sejak 2026-12-15; penetapan final di
   kurator.
+* `2026-12-21`: Revisi penyisipan nomor disusun muse.ai dari
+  draf peta beku: aspek proses SIH makanan ringan dan
+  biskuit-roti kering terjawab `EV-ID-000149`/`EV-ID-000150`
+  (ambang lampiran tetap BELUM DIKETAHUI); B-G4-1 dicatat
+  sebagian tercakup `EV-ID-000033`/`EV-ID-000036` dengan maklon
+  per pasal tetap BELUM DIKETAHUI (nomor bersyarat draf peta
+  beku); B-G4-2 tetap BELUM DIKETAHUI. Nomor EV usulan,
+  menunggu pengesahan registrar dan penetapan kurator.

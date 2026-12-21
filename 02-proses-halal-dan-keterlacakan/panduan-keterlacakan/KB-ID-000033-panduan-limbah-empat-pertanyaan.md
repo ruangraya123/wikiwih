@@ -19,6 +19,8 @@ evidence_ids:
   - "EV-ID-000131"
   - "EV-ID-000132"
   - "EV-ID-000133"
+  - "EV-ID-000149"
+  - "EV-ID-000150"
 evidence_quality: primary_official
 verification_status: unverified
 verified_by: ""
@@ -28,7 +30,7 @@ access_level: public
 publication_status: draft
 created_by: "muse.ai (pengambilalihan G-3–G-6 atas perintah Raya, 2026-12-21)"
 created_at: "2026-12-21T05:45:00Z"
-updated_at: "2026-12-21T05:45:00Z"
+updated_at: "2026-12-21T08:25:00Z"
 ---
 
 # Panduan Limbah: Ke Mana Limbahnya
@@ -187,10 +189,12 @@ menyimpulkan hukum darinya, dan tidak memakainya untuk menentukan
 kehalalan apa pun (`EV-ID-000133`). Fatwa yang sama menjadi
 rujukan `KB-ID-000049` untuk praktik anti-mubazir di meja jamaah;
 panduan ini memakai fatwa itu untuk pertanyaan limbah produksi
-dan kemasan. Rekomendasi fatwa kepada Pelaku Usaha dan pihak lain
-terdapat pada naskah yang sama; kutipan rincinya mengikuti
-revisi `EV-ID-000133` yang diusulkan `KB-ID-000049` N1 dan belum
-dikutip di panduan ini sebelum revisi itu ditetapkan kurator.
+dan kemasan. Rekomendasi fatwa kepada Pelaku Usaha pada naskah
+yang sama berbunyi antara lain: "Menaati seluruh ketentuan
+pengelolaan limbah yang berlaku" dan "Memroses dan mengolah
+sampah terlebih dahulu sebelum dibuang sehingga tidak
+menyebabkan polusi dan mencemari lingkungan" (`EV-ID-000133`
+revisi 21 Desember 2026).
 
 **BELUM DIKETAHUI** — Fatwa kandidat lingkungan 86/2023 dan
 6/Munas-XI/2025 disebut hanya sebagai kandidat: naskah primernya
@@ -235,7 +239,16 @@ limbah bisa dijawab dengan bukti publik atau belum bisa.
   diakses 2026-12-15.
 * `EV-ID-000133` — Fatwa MUI Nomor 41 Tahun 2014 tentang
   Pengelolaan Sampah untuk Mencegah Kerusakan Lingkungan, naskah
-  primer Komisi Fatwa MUI, diakses 2026-12-17.
+  primer Komisi Fatwa MUI, diakses 2026-12-17 (revisi
+  2026-12-21 menambahkan kutipan definisi dan Rekomendasi).
+* `EV-ID-000149` — Peraturan Menteri Perindustrian Nomor 11
+  Tahun 2020 tentang Standar Industri Hijau untuk Industri
+  Biskuit dan Produk Roti Kering Lainnya, peraturan.bpk.go.id,
+  diakses 2026-12-21.
+* `EV-ID-000150` — Peraturan Menteri Perindustrian Nomor 39
+  Tahun 2022 tentang Standar Industri Hijau untuk Industri
+  Produk Makanan Ringan (SIH 10710.1:2022), peraturan.bpk.go.id,
+  diakses 2026-12-21.
 
 Entri WIH yang dirujuk: `KB-ID-000029` (konsumen dan
 pasca-konsumsi), `KB-ID-000030` (Empat Pertanyaan),
@@ -243,9 +256,12 @@ pasca-konsumsi), `KB-ID-000030` (Empat Pertanyaan),
 `KB-ID-000035` (green dalam regulasi), `KB-ID-000036` (rujukan
 agama menjaga lingkungan), `KB-ID-000039` (matriks Green ×
 Rantai Nilai F&B), `KB-ID-000049` (anti-mubazir di meja jamaah).
-Kebutuhan bukti yang menunggu peta registrar: C-G5-1 dan C-G5-2
-pada daftar kebutuhan EV blok G (ANTRIAN ENTRI, 21 Desember
-2026).
+Kebutuhan bukti yang masih menunggu dokumen primernya: C-G5-1
+dan C-G5-2 pada daftar kebutuhan EV blok G (ANTRIAN ENTRI,
+21 Desember 2026). Aspek limbah SIH makanan ringan dan
+biskuit-roti kering terjawab `EV-ID-000149` dan `EV-ID-000150`,
+dan kutipan Rekomendasi fatwa terjawab revisi `EV-ID-000133`
+(nomor usulan draf peta beku; penetapan akhir kurator).
 
 ## Batasan dan Hal yang Belum Diketahui
 
@@ -256,12 +272,9 @@ pada daftar kebutuhan EV blok G (ANTRIAN ENTRI, 21 Desember
 * **BELUM DIKETAHUI** — fatwa kandidat 86/2023 dan
   6/Munas-XI/2025 (C-G5-2); hanya disebut sebagai kandidat
   sampai naskah primernya dibuka.
-* **BELUM DIKETAHUI** — kutipan rekomendasi Fatwa MUI 41/2014
-  kepada Pelaku Usaha; mengikuti revisi `EV-ID-000133` usulan
-  `KB-ID-000049` N1 yang belum ditetapkan kurator.
 * **BELUM DIKETAHUI** — angka ambang teknis pengelolaan limbah
-  pada lampiran SIH subsektor; panduan ini menyebut aspeknya,
-  bukan angkanya.
+  pada lampiran SIH subsektor, termasuk `EV-ID-000149` dan
+  `EV-ID-000150`; panduan ini menyebut aspeknya, bukan angkanya.
 * **ANALISIS/REKOMENDASI** — Kriteria SIH dipakai sebagai daftar
   pertanyaan pemeriksaan. SIH saat ini, pada subsektor yang
   naskahnya dibuka, adalah pedoman dan dasar sertifikasi
@@ -279,4 +292,11 @@ pada daftar kebutuhan EV blok G (ANTRIAN ENTRI, 21 Desember
   pengambilalihan G-3–G-6 atas perintah Raya, menunggu tinjauan
   kurator Ibrahim Aji. Nomor KB-ID-000033 usulan, mengikuti
   pencadangan nomor G-5 sejak 2026-12-15; penetapan final di
+  kurator.
+* `2026-12-21`: Revisi penyisipan nomor disusun muse.ai dari
+  draf peta beku: aspek limbah SIH terjawab `EV-ID-000149` dan
+  `EV-ID-000150` (ambang tetap BELUM DIKETAHUI) dan kutipan
+  Rekomendasi Pelaku Usaha Fatwa MUI 41/2014 dimasukkan dari
+  revisi `EV-ID-000133`; C-G5-1 dan C-G5-2 tetap BELUM DIKETAHUI.
+  Nomor EV usulan, menunggu pengesahan registrar dan penetapan
   kurator.

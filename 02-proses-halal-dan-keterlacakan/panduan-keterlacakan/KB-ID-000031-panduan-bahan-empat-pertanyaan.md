@@ -20,6 +20,9 @@ evidence_ids:
   - "EV-ID-000130"
   - "EV-ID-000131"
   - "EV-ID-000132"
+  - "EV-ID-000149"
+  - "EV-ID-000150"
+  - "EV-ID-000151"
 evidence_quality: primary_official
 verification_status: unverified
 verified_by: ""
@@ -29,7 +32,7 @@ access_level: public
 publication_status: draft
 created_by: "muse.ai (pengambilalihan G-3–G-6 atas perintah Raya, 2026-12-21)"
 created_at: "2026-12-21T05:45:00Z"
-updated_at: "2026-12-21T05:45:00Z"
+updated_at: "2026-12-21T08:25:00Z"
 ---
 
 # Panduan Bahan: Apa dan dari Mana Bahannya
@@ -124,13 +127,19 @@ Catat nama dokumen, penerbitnya, dan tanggalnya. Dokumen yang
 hanya diklaim ada tetapi tidak bisa ditunjukkan dicatat sebagai
 klaim pelaku, bukan sebagai bukti.
 
-**BELUM DIKETAHUI** — Kanal cek sertifikat halal publik resmi
-(nama layanan, tautan resmi, dan data yang ditampilkannya) belum
-terpetakan sebagai bukti di WIH. Kebutuhan ini terdaftar sebagai
-kebutuhan B-G3-2 pada daftar kebutuhan EV blok G untuk registrar
-Jalur A dan berbagi kebutuhan dengan `KB-ID-000048` N2. Selama
-kanal itu belum terpetakan, panduan ini tidak menuliskan tautan
-atau prosedur cek sertifikat sebagai fakta.
+**FAKTA** — Kanal cek sertifikat halal publik resmi tersedia:
+layanan "Pencarian Sertifikat Halal" BPJPH di
+bpjph.halal.go.id/cari/sertifikat, dengan kunci pencarian nama
+produk, pelaku usaha, atau nomor sertifikat halal
+(`EV-ID-000151`). Tabel hasilnya menampilkan kolom NOMOR, PRODUK,
+PRODUSEN, SERTIFIKAT, dan TANGGAL, sehingga nama produk, nama
+produsen pemegang sertifikat, dan nomor sertifikat halal bahan
+dapat dicocokkan publik pada layanan itu sendiri.
+
+**BELUM DIKETAHUI** — Makna kolom TANGGAL pada layanan itu (terbit
+atau lain) dan ada/tidaknya informasi masa berlaku belum
+terkonfirmasi (`EV-ID-000151`); panduan ini tidak menyimpulkan
+masa berlaku sertifikat dari kanal tersebut.
 
 ### Langkah 3 — Bandingkan dengan kriteria sumber bahan baku SIH
 
@@ -162,15 +171,19 @@ menyatakan pelaku memenuhi atau melanggar SIH — penilaian
 sertifikasi Industri Hijau adalah wilayah lembaga sertifikasi
 Industri Hijau, bukan WIH.
 
-**BELUM DIKETAHUI** — Kriteria bahan baku SIH subsektor pangan
-lain (makanan ringan, biskuit dan roti kering) belum dikutip di
-panduan ini. Dokumennya teridentifikasi sebagai Permenperin
-11/2020 dan Permenperin 39/2022 pada paket buka-sumber registrar,
-tetapi angka ambang lampirannya belum dibaca; kebutuhan ini
-terdaftar sebagai B-G3-1, berbagi dokumen dengan baris SIH
-antrean A, dan menunggu nomor dari peta registrar 13.00 WIB
-21 Desember 2026. Selama belum terpetakan, panduan ini tidak
-mengutip kriteria subsektor tersebut.
+**STANDAR SUKARELA** — Dua SIH subsektor pangan lain kini
+terpetakan sebagai bukti: SIH industri biskuit dan produk roti
+kering lainnya lewat Permenperin 11/2020 (`EV-ID-000149`) dan SIH
+industri produk makanan ringan lewat Permenperin 39/2022
+(`EV-ID-000150`). Keduanya memuat persyaratan teknis yang
+mencakup bahan baku dan bahan penolong di antara aspeknya, dan
+menjadi acuan penerapan Industri Hijau serta dasar pengajuan
+sertifikasi Industri Hijau bagi perusahaan yang memenuhinya.
+
+**BELUM DIKETAHUI** — Ambang teknis persis pada lampiran kedua
+SIH itu (halaman pindaian) belum dibaca visual (`EV-ID-000149`,
+`EV-ID-000150`); panduan ini mengutip struktur persyaratannya,
+bukan angka ambangnya.
 
 ### Langkah 4 — Catat yang belum bisa ditelusuri
 
@@ -218,23 +231,36 @@ dijawab dengan bukti publik atau belum bisa.
   Tahun 2024 tentang Standar Industri Hijau untuk Industri
   Minyak Goreng Sawit (SIH 10437.01:2024), peraturan.bpk.go.id,
   diakses 2026-12-15.
+* `EV-ID-000149` — Peraturan Menteri Perindustrian Nomor 11
+  Tahun 2020 tentang Standar Industri Hijau untuk Industri
+  Biskuit dan Produk Roti Kering Lainnya, peraturan.bpk.go.id,
+  diakses 2026-12-21.
+* `EV-ID-000150` — Peraturan Menteri Perindustrian Nomor 39
+  Tahun 2022 tentang Standar Industri Hijau untuk Industri
+  Produk Makanan Ringan (SIH 10710.1:2022), peraturan.bpk.go.id,
+  diakses 2026-12-21.
+* `EV-ID-000151` — Pencarian Sertifikat Halal, layanan cek
+  sertifikat halal publik BPJPH, bpjph.halal.go.id/cari/sertifikat,
+  diakses 2026-12-21.
 
 Entri WIH yang dirujuk: `KB-ID-000002` (empat simpul
 keterlacakan), `KB-ID-000018` (bahan impor), `KB-ID-000020`
 (perubahan tanpa pelaporan), `KB-ID-000030` (Empat Pertanyaan),
 `KB-ID-000035` (green dalam regulasi), `KB-ID-000039` (matriks
-Green × Rantai Nilai F&B). Kebutuhan bukti yang menunggu peta
-registrar: B-G3-1 dan B-G3-2 pada daftar kebutuhan EV blok G
-(ANTRIAN ENTRI, 21 Desember 2026).
+Green × Rantai Nilai F&B). Kebutuhan B-G3-1 dan B-G3-2 terjawab
+peta nomor EV 21 Desember 2026 lewat `EV-ID-000149`,
+`EV-ID-000150`, dan `EV-ID-000151` (nomor usulan draf peta beku;
+penetapan akhir kurator).
 
 ## Batasan dan Hal yang Belum Diketahui
 
-* **BELUM DIKETAHUI** — kanal cek sertifikat halal publik resmi
-  (B-G3-2); panduan ini tidak menulis tautan atau prosedur cek
-  sertifikat sebelum buktinya terpetakan.
-* **BELUM DIKETAHUI** — kriteria dan ambang bahan baku SIH
-  makanan ringan serta biskuit-roti kering (B-G3-1); batang tubuh
-  peraturannya teridentifikasi, lampirannya belum dibaca.
+* **BELUM DIKETAHUI** — makna kolom TANGGAL dan informasi masa
+  berlaku pada kanal cek sertifikat halal BPJPH (`EV-ID-000151`);
+  panduan ini tidak menyimpulkan masa berlaku dari kanal itu.
+* **BELUM DIKETAHUI** — ambang teknis bahan baku pada lampiran SIH
+  makanan ringan serta biskuit-roti kering (`EV-ID-000149`,
+  `EV-ID-000150`); struktur persyaratannya terpetakan,
+  lampirannya belum dibaca visual.
 * **BELUM DIKETAHUI** — masa berlaku sertifikat Industri Hijau
   dalam tahun (wilayah Permenperin 39/2018, belum dibuka;
   dicatat juga pada `EV-ID-000131` dan `EV-ID-000132`).
@@ -257,3 +283,9 @@ registrar: B-G3-1 dan B-G3-2 pada daftar kebutuhan EV blok G
   kurator Ibrahim Aji. Nomor KB-ID-000031 usulan, mengikuti
   pencadangan nomor G-3 sejak 2026-12-15; penetapan final di
   kurator.
+* `2026-12-21`: Revisi penyisipan nomor disusun muse.ai dari
+  draf peta beku: B-G3-2 terjawab `EV-ID-000151` (kanal cek
+  sertifikat BPJPH; makna kolom TANGGAL tetap BELUM DIKETAHUI) dan
+  B-G3-1 terjawab `EV-ID-000149`/`EV-ID-000150` (struktur SIH;
+  ambang lampiran tetap BELUM DIKETAHUI). Nomor EV usulan draf
+  peta beku, menunggu pengesahan registrar dan penetapan kurator.

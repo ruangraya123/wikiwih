@@ -39,7 +39,7 @@ access_level: public
 publication_status: draft
 created_by: "tim WIH (Jalur E, pasangan Muse)"
 created_at: "2026-12-21T05:21:00Z"
-updated_at: "2026-12-21T05:21:00Z"
+updated_at: "2026-12-21T08:25:00Z"
 ---
 
 # Wakaf Produktif dan Ekonomi Masjid: Kerangka, Bukti, dan Batasnya
@@ -77,13 +77,30 @@ nazhir, hasil pengembangannya, dan kaitan hasil itu dengan usaha
 halal jamaah. Entri ini tidak membahas tata cara berwakaf bagi
 wakif perorangan dan tidak menilai nazhir atau skema tertentu.
 
-**BELUM DIKETAHUI** — Definisi wakaf, kedudukan wakaf benda
-bergerak termasuk uang, peran dan syarat nazhir, serta ketentuan
-pengembangan harta wakaf secara produktif menurut UU 41/2004
-tentang Wakaf belum dapat dinyatakan entri ini sebagai FAKTA
-REGULASI: teks resmi undang-undang itu belum dibuka dalam bukti
-WIH. Kebutuhan buktinya tercatat untuk Jalur A. Entri ini tidak
-mengutip pasal dari ingatan.
+**FAKTA REGULASI** — Kerangka wakaf Indonesia diatur UU 41/2004
+tentang Wakaf (`RG-ID-000010`): wakaf adalah perbuatan hukum
+wakif memisahkan dan/atau menyerahkan sebagian harta bendanya
+untuk dimanfaatkan selamanya atau jangka waktu tertentu guna
+ibadah dan/atau kesejahteraan umum menurut syariah (Pasal 1
+angka 1), dan berfungsi mewujudkan potensi dan manfaat ekonomis
+harta benda wakaf (Pasal 5). Benda bergerak yang dapat diwakafkan
+meliputi uang (Pasal 16 ayat (3)), dan wakaf uang dilakukan
+melalui lembaga keuangan syariah yang ditunjuk Menteri (Pasal
+28). Nazhir menerima harta wakaf untuk dikelola dan dikembangkan
+sesuai peruntukannya (Pasal 1 angka 4), wajib mengelola dan
+mengembangkannya sesuai tujuan, fungsi, dan peruntukan secara
+produktif menurut prinsip syariah (Pasal 42 dan 43), dan dapat
+menerima imbalan paling banyak 10% dari hasil bersih (Pasal 12).
+Harta benda wakaf yang sudah diwakafkan dilarang dijadikan
+jaminan, disita, dihibahkan, dijual, diwariskan, ditukar, atau
+dialihkan (Pasal 40), dengan pengecualian penukaran untuk
+kepentingan umum menurut Pasal 41.
+
+**BELUM DIKETAHUI** — Rumusan eksplisit "pokok tidak berkurang"
+tidak ditemukan sebagai frasa batang tubuh UU 41/2004 pada pasal
+yang dibuka; perlindungan pokok dalam UU berbentuk larangan
+Pasal 40 dan Pasal 3 (`RG-ID-000010`). Peraturan pelaksana PP
+42/2006 teridentifikasi tetapi isinya belum dibuka.
 
 **BELUM DIKETAHUI** — Laporan serahan wakaf produktif ekonomi
 masjid merumuskan sintesisnya sendiri — pola pikir dana abadi
@@ -239,9 +256,9 @@ sertifikasi, dan tidak menentukan status halal.
 **BELUM DIKETAHUI** — Hal-hal berikut belum diketahui dan tidak
 diisi entri ini:
 
-* Teks resmi UU 41/2004 tentang Wakaf dan peraturan pelaksananya:
-  definisi, wakaf benda bergerak dan uang, nazhir, pengembangan
-  produktif, larangan mengurangi pokok, dan hak nazhir.
+* Isi PP 42/2006 sebagai peraturan pelaksana UU 41/2004, dan
+  rumusan eksplisit "pokok tidak berkurang" pada Penjelasan
+  UU/PP (`RG-ID-000010`); kerangka UU-nya sudah terpetakan.
 * Fatwa DSN-MUI tentang wakaf uang; laporan serahan menyebut fatwa
   73/2008, tetapi naskah primernya belum dibuka (`EV-ID-000047`).
 * Data wakaf produktif masjid Indonesia — jumlah masjid, nilai
@@ -274,6 +291,9 @@ dimintakan buktinya melalui Jalur A.
 * `EV-ID-000028` — UU 33/2014 Jaminan Produk Halal Pasal 4.
 * `EV-ID-000031` — Kriteria SEHATI 2026, Keputusan Kepala BPJPH
   146/2025.
+* `RG-ID-000010` — Undang-Undang Nomor 41 Tahun 2004 tentang
+  Wakaf (nomor RG usulan draf peta beku; penetapan akhir
+  kurator).
 * Entri terkait: `OR-ID-000001`, `OR-ID-000002`, `KB-ID-000023`,
   `KB-ID-000030`, `KB-ID-000048`, `KB-ID-000051`.
 
@@ -284,3 +304,9 @@ dimintakan buktinya melalui Jalur A.
   kerangka UU 41/2004 ditulis BELUM DIKETAHUI, kebutuhan bukti
   N1–N5 dicatat untuk Jalur A. Menunggu tinjauan kurator Ibrahim
   Aji.
+* `2026-12-21`: Revisi penyisipan nomor disusun muse.ai dari
+  draf peta beku: N1 kerangka UU 41/2004 terjawab `RG-ID-000010`
+  (Pasal 1, 5, 12, 16, 28, 40–43; frasa "pokok tidak berkurang"
+  dan isi PP 42/2006 tetap BELUM DIKETAHUI); N2–N5 tetap BELUM
+  DIKETAHUI. Nomor RG usulan, menunggu pengesahan registrar dan
+  penetapan kurator.
