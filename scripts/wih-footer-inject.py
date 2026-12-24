@@ -28,13 +28,36 @@ WEBSITE_ID = f"{SITE}/#website"
 
 STRIP = (
     '<div class="wih-footer-logos">'
-    '<span class="wih-logo-card"><img src="/static/img/logo/gkjp-logo-web.png" alt="GKJP"></span>'
-    '<span class="wih-logo-card"><img src="/static/img/logo/ruangraya-horizontal-hires.svg" alt="Ruangraya"></span>'
-    '<span class="wih-logo-card"><img src="/static/img/logo/industrihalal-logo.svg" alt="IndustriHalal"></span>'
-    '<span class="wih-logo-card"><img src="/static/img/logo/jadiprodusen-horizontal.svg" alt="JadiProdusen"></span>'
-    '<a class="wih-logo-card" href="https://tikettawaf.com"><img src="/static/img/logo/tikettawaf-logo.png" alt="TiketTawaf — Umroh &amp; Haji Marketplace"></a>'
+    '<a class="wih-logo-card" href="https://jadiprodusen.com"><img src="/static/img/logo/gkjp-logo-web.png" alt="GKJP — Gerakan Konsumen Jadi Produsen"></a>'
+    '<a class="wih-logo-card" href="https://ruangraya.com"><img src="/static/img/logo/ruangraya-horizontal-hires.svg" alt="Ruangraya"></a>'
+    '<span class="wih-logo-card" aria-disabled="true" title="Industri Halal (Soon)"><img src="/static/img/logo/industrihalal-logo.svg" alt="IndustriHalal"><span class="rr-soon-tag">Industri Halal (Soon)</span></span>'
+    '<a class="wih-logo-card" href="https://jadiprodusen.com"><img src="/static/img/logo/jadiprodusen-horizontal.svg" alt="JadiProdusen"></a>'
+    '<span class="wih-logo-card" aria-disabled="true" title="Tiket Tawaf (Soon)"><img src="/static/img/logo/tikettawaf-logo.png" alt="TiketTawaf"><span class="rr-soon-tag">Tiket Tawaf (Soon)</span></span>'
     "</div>"
     '<p class="wih-footer-email"><a href="mailto:info@ruangraya.com">info@ruangraya.com</a></p>'
+)
+
+# Bilah navigasi jaringan Ruang Raya (sama di wiki, blog, landing).
+# Industri Halal dan Tiket Tawaf tampil sebagai label (Soon) tanpa URL,
+# keputusan Raya 2026-12-24, berlaku di navigasi dan footer semua website.
+NETBAR = (
+    '<style id="rr-netbar-css">'
+    ".rr-netbar{background:#1f4d3a;color:#f5eedd;font:600 13px/1.4 system-ui,sans-serif;"
+    "padding:8px 16px;display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center;align-items:center}"
+    ".rr-netbar a{color:#f5eedd;text-decoration:none;opacity:.92}"
+    ".rr-netbar a:hover{opacity:1;text-decoration:underline}"
+    ".rr-netbar .rr-cur{color:#fff;border-bottom:2px solid #d97b4f;padding-bottom:1px}"
+    ".rr-netbar .rr-soon{opacity:.55;cursor:default}"
+    ".rr-soon-tag{display:block;text-align:center;font-size:11px;opacity:.65;margin-top:2px}"
+    "</style>"
+    '<nav class="rr-netbar" aria-label="Jaringan Ruang Raya">'
+    '<a href="https://ruangraya.com">Ruang Raya</a>'
+    '<a class="rr-cur" aria-current="page" href="https://wiki.ruangraya.com">Wiki Industri Halal</a>'
+    '<a href="https://blog.ruangraya.com">Blog Raya</a>'
+    '<a href="https://jadiprodusen.com">Jadi Produsen</a>'
+    '<span class="rr-soon" aria-disabled="true">Industri Halal (Soon)</span>'
+    '<span class="rr-soon" aria-disabled="true">Tiket Tawaf (Soon)</span>'
+    "</nav>"
 )
 
 ORGANIZATION = {
@@ -183,8 +206,11 @@ def enrich_head(text):
         text = set_meta(text, "property", "og:title", new_title)
         text = set_meta(text, "name", "twitter:title", new_title)
 
-    # Gambar OG kustom (satu gambar untuk seluruh situs)
+    # Gambar OG kustom (satu gambar untuk seluruh situs); buang og:image:url
+    # otomatis Quartz (webp per halaman) agar tidak ada dua og:image bersaing
+    text = re.sub(r'<meta[^>]*property="og:image:url"[^>]*>', "", text)
     text = set_meta(text, "property", "og:image", OG_IMAGE)
+    text = set_meta(text, "property", "og:image:type", "image/png")
     text = set_meta(text, "name", "twitter:image", OG_IMAGE)
     text = set_meta(text, "property", "og:image:width", "1200")
     text = set_meta(text, "property", "og:image:height", "630")
@@ -216,6 +242,8 @@ skipped = 0
 for html_file in PUBLIC.rglob("*.html"):
     text = html_file.read_text(encoding="utf-8")
     original = text
+    if "rr-netbar" not in text and "<body" in text:
+        text = re.sub(r"(<body[^>]*>)", r"\g<1>" + NETBAR, text, count=1)
     if "</footer>" in text and "wih-footer-logos" not in text:
         text = text.replace("</footer>", STRIP + "</footer>", 1)
         footer_changed += 1
