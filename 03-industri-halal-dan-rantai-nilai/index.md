@@ -12,6 +12,7 @@ updated_at: 2026-12-17
 
 Rantai nilai makanan dan minuman (F&B) per tahap, dari hulu sampai konsumen, dan matriks Green yang memetakannya.
 
+- [[antrian-entri/03-industri-halal-dan-rantai-nilai/jalur-kewirausahaan-dari-konsumen-ke-produsen|Kewirausahaan: Dari Konsumen ke Produsen]] — hub kewirausahaan halal: halalpreneurship, mindset produsen, tangga transformasi, memulai usaha mikro, self-declare, dan wajib halal UMK.
 - [[antrian-entri/03-industri-halal-dan-rantai-nilai/rantai-nilai/rantai-nilai-fb-tahap-hulu|KB-ID-000025 — Rantai Nilai F&B: Tahap Hulu]] — pertanian, peternakan, dan perikanan.
 - [[antrian-entri/03-industri-halal-dan-rantai-nilai/rantai-nilai/rantai-nilai-fb-tahap-pengolahan|KB-ID-000026 — Rantai Nilai F&B: Tahap Pengolahan]] — produksi dan manufaktur.
 - [[antrian-entri/03-industri-halal-dan-rantai-nilai/rantai-nilai/rantai-nilai-fb-tahap-distribusi-dan-logistik|KB-ID-000027 — Rantai Nilai F&B: Tahap Distribusi dan Logistik]] — distribusi dan logistik.
