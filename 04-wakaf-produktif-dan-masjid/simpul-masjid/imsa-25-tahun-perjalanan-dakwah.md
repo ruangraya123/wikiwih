@@ -29,10 +29,12 @@ Video ini berkisah tentang perjalanan IMSA di Amerika Serikat: pendiriannya, pem
 Narasumber menyebut beberapa pendorong:
 
 - **Reformasi 1998**, yang membangkitkan keinginan orang Indonesia di Amerika untuk berkontribusi bagi tanah air.
-- **Inspirasi dari MISG**, yang menurut narasumber berakar sejak 1977. Mahasiswa Indonesia ingin memiliki organisasi serupa.
+- **Inspirasi dari MISG**, yang menurut narasumber berakar sejak 1977. Mahasiswa Indonesia ingin memiliki organisasi serupa. MISG didirikan oleh Dr Anwar Ibrahim, yang kini Perdana Menteri Malaysia (keterangan Raya, 25 Desember 2026).
 - **Kebutuhan dakwah yang terorganisasi sepanjang tahun**, bukan hanya acara tahunan.
 
 Para pendiri aktif di MISG dan sejumlah forum pengajian. Nama yang terdengar dalam transkrip antara lain Bogi, Reno, dan Arif Budiman (ejaan belum pasti). Presiden pertama IMSA adalah H. Andy Azizi Amin, pendiri GKJP (Gerakan Konsumen Jadi Produsen); transkrip terdengar sebagai "Andi Azizi Amin", dan Raya mengonfirmasi pada 25 Desember 2026 bahwa beliau orang yang sama.
+
+Bagian putri IMSA (IMSA Sisters) pertama kali dikoordinasikan oleh Hj Arifiani Rastim, SE., MBA, yang juga Ketua GKJP (keterangan Raya, 25 Desember 2026).
 
 Rencana pendirian sempat membuat pihak MISG sedih karena dikhawatirkan sebagai perpisahan. Pendiri menjelaskan bahwa tujuannya memperluas cakupan dakwah dan kontribusi. Kerja sama kemudian berlanjut.
 
@@ -47,7 +49,7 @@ Program perbaikan bacaan Al-Qur’an ini awalnya diajar oleh teman yang mampu, k
 ### Muktamar IMSA-MISG
 Pertemuan tahunan selama beberapa hari pada libur Desember, dengan peserta menginap di satu hotel. Ada program madrasah anak, seni dan kerajinan, malam pentas, serta program pemuda.
 
-Menurut narasumber, Muktamar sebelumnya diselenggarakan bersama isnet (sekitar 1994–1998). Setelah IMSA berdiri, IMSA menyatakan siap ikut menanggung dana dan tenaga, sehingga sejak 1999 dikenal sebagai Muktamar MISG-IMSA.
+Setelah IMSA berdiri, IMSA menyatakan siap ikut menanggung dana dan tenaga, sehingga sejak 1999 pertemuan tahunan ini dikenal sebagai Muktamar MISG-IMSA.
 
 Muktamar ke-25 berlangsung 23–27 Desember 2023 di Austin, Texas, dengan lebih dari 1.200 peserta ([Jawa Pos](https://www.jawapos.com/internasional/013683463/1200-peserta-muktamar-imsa-misg-2023-pererat-muslim-indonesia-dan-malaysia-di-amerika-serikat)). Temanya *The Blessings of Companionship in Our Journey* ([IMSA](https://imsa.us/muktamar/)).
 
@@ -63,9 +65,7 @@ Harapan ke depan meliputi penerusan nilai dakwah, lahirnya pemimpin yang mandiri
 ## Perlu diverifikasi
 
 - Judul video, kanal, tanggal terbit, serta nama dan jabatan tiap narasumber.
-- Sosok pendiri MISG (transkrip terdengar seperti nama Ibrahim yang tidak utuh).
 - Ejaan nama pendiri dan pimpinan MISG yang disebut.
-- Siapa pemimpin pertama bagian putri (IMSA *Sisters*).
 
 ## Sumber
 
