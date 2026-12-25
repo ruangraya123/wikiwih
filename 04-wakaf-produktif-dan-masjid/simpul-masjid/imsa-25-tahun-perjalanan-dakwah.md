@@ -32,7 +32,7 @@ Narasumber menyebut beberapa pendorong:
 - **Inspirasi dari MISG**, yang menurut narasumber berakar sejak 1977. Mahasiswa Indonesia ingin memiliki organisasi serupa.
 - **Kebutuhan dakwah yang terorganisasi sepanjang tahun**, bukan hanya acara tahunan.
 
-Para pendiri aktif di MISG dan sejumlah forum pengajian. Nama yang terdengar dalam transkrip antara lain Bogi, Reno, dan Arif Budiman (ejaan belum pasti). Presiden pertama IMSA adalah Andi Azizi Amin.
+Para pendiri aktif di MISG dan sejumlah forum pengajian. Nama yang terdengar dalam transkrip antara lain Bogi, Reno, dan Arif Budiman (ejaan belum pasti). Presiden pertama IMSA adalah H. Andy Azizi Amin, pendiri GKJP (Gerakan Konsumen Jadi Produsen); transkrip terdengar sebagai "Andi Azizi Amin", dan Raya mengonfirmasi pada 25 Desember 2026 bahwa beliau orang yang sama.
 
 Rencana pendirian sempat membuat pihak MISG sedih karena dikhawatirkan sebagai perpisahan. Pendiri menjelaskan bahwa tujuannya memperluas cakupan dakwah dan kontribusi. Kerja sama kemudian berlanjut.
 
@@ -66,7 +66,6 @@ Harapan ke depan meliputi penerusan nilai dakwah, lahirnya pemimpin yang mandiri
 - Sosok pendiri MISG (transkrip terdengar seperti nama Ibrahim yang tidak utuh).
 - Ejaan nama pendiri dan pimpinan MISG yang disebut.
 - Siapa pemimpin pertama bagian putri (IMSA *Sisters*).
-- Ejaan nama presiden pertama yang terdengar sebagai Andi Azizi Amin, dan apakah beliau orang yang sama dengan H. Andy Azizi Amin, pendiri GKJP — jangan disimpulkan sebelum ada konfirmasi sumber.
 
 ## Sumber
 
