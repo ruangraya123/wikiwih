@@ -19,17 +19,16 @@ affected_business_scales:
 related_regulation_ids:
   - "RG-ID-000003"
 compliance_deadlines: []
-version_status: draft
+version_status: active
 evidence_ids:
   - "EV-ID-000002"
   - "EV-ID-000031"
   - "EV-ID-000035"
 evidence_quality: primary_official
-verification_status: unverified
-verified_by: ""
-verification_date: ""
+curation_status: curated
+curated_by: "Tim Gerakan Konsumen Jadi Produsen (GKJP)"
 access_level: public
-publication_status: draft
+publication_status: published
 created_by: "muse.ai"
 created_at: "2026-12-14T00:00:00Z"
 updated_at: "2026-12-14T00:00:00Z"

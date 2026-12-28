@@ -22,12 +22,11 @@ evidence_ids:
   - "EV-ID-000147"
   - "EV-ID-000151"
 evidence_quality: primary_official
-verification_status: unverified
-verified_by: ""
-verification_date: ""
+curation_status: curated
+curated_by: "Tim Gerakan Konsumen Jadi Produsen (GKJP)"
 
 access_level: public
-publication_status: draft
+publication_status: published
 created_by: "tim WIH (Jalur E, pasangan Muse)"
 created_at: "2026-12-21T05:15:00Z"
 updated_at: "2026-12-21T08:25:00Z"

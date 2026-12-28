@@ -28,7 +28,7 @@ affected_business_scales:
   - large
 related_regulation_ids: []          # Menunggu entri RG dan rekonsiliasi nomor dari Jalur A
 compliance_deadlines: []            # Artikel konsep tidak menetapkan tenggat kepatuhan
-version_status: draft               # draft | active | superseded
+version_status: active
 
 # === BAGIAN C: BUKTI & VERIFIKASI ===
 # evidence_quality merujuk bukti yang sudah terdaftar di bawah, bukan
@@ -38,13 +38,12 @@ evidence_ids:
   - "EV-ID-000030"
   - "EV-ID-000036"
 evidence_quality: primary_official
-verification_status: unverified
-verified_by: ""
-verification_date: ""
+curation_status: curated
+curated_by: "Tim Gerakan Konsumen Jadi Produsen (GKJP)"
 
 # === BAGIAN D: TATA KELOLA & AKSES ===
 access_level: public
-publication_status: draft
+publication_status: published
 created_by: "muse.ai"
 created_at: "2026-12-14T02:25:00Z"
 updated_at: "2026-12-14T02:25:00Z"

@@ -19,9 +19,10 @@ GAGAL (exit 1) — deploy dibatalkan:
   - file evidence dengan ID bernomor (bukan placeholder) tanpa
     `source_url` yang terisi, kecuali materi `access_level: submitted`
     (serahan internal memang tidak punya URL publik; cukup peringatan)
-  - entri `verified` atau `published` dengan `verified_by` kosong
-    (hanya kurator yang boleh menandai verified/published, dan
-    saat itu verified_by wajib terisi)
+  - entri `verified` dengan `verified_by` kosong (verified hanya
+    untuk status halal perusahaan/UMKM pada tahap listing)
+  - entri KB `published` dengan `curated_by` kosong (entri KB
+    merged/live terkurasi tim GKJP, tanpa status verified)
 
 PERINGATAN (tidak menggagalkan) — butuh keputusan kurator:
   - `id` kosong, "TBD", atau mengandung "XXXXXX" (ID belum ditetapkan)
@@ -214,21 +215,23 @@ def main():
         if ver is None:
             # File evidence dinilai lewat evidence_quality; status
             # verifikasi melekat pada klaim entitas, bukan pada bukti.
-            if not is_evidence(path, fm):
+            is_kb = str(entry_id or "").startswith("KB-") or str(etype) in KB_ENTITY_TYPES
+            if not is_evidence(path, fm) and not is_kb:
                 warn(rel, "`verification_status` tidak ada")
         elif str(ver) not in VER_STATUSES:
             fail(rel, f"`verification_status` {str(ver)!r} di luar kosakata")
 
-        # verified / published tanpa verified_by -> gagal
+        # verified tanpa verified_by -> gagal; KB published tanpa
+        # curated_by -> gagal (KB tidak memakai status verified)
         verified_by = fm.get("verified_by")
         verified_by = "" if verified_by is None else str(verified_by).strip()
-        if (str(pub) in ("published",) or str(ver) == "verified") and not verified_by:
-            fail(
-                rel,
-                "status verified/published tetapi `verified_by` kosong "
-                "(hanya kurator yang boleh menandai verified/published, "
-                "dan saat itu verified_by wajib terisi)",
-            )
+        if str(ver) == "verified" and not verified_by:
+            fail(rel, "status verified tetapi `verified_by` kosong")
+        is_kb = str(entry_id or "").startswith("KB-") or str(etype) in KB_ENTITY_TYPES
+        curated_by = fm.get("curated_by")
+        curated_by = "" if curated_by is None else str(curated_by).strip()
+        if is_kb and str(pub) == "published" and not curated_by:
+            fail(rel, "entri KB published tetapi `curated_by` kosong")
 
         # --- evidence ---
         # source_url wajib untuk evidence bernomor. Evidence placeholder

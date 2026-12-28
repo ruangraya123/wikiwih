@@ -27,13 +27,12 @@ related_regulation_ids: []          # ID RG yang relevan; tenggat otoritatif ada
 compliance_deadlines: []            # Ringkasan saja bila perlu; jangan jadikan artikel konsep sumber tenggat
 version_status: draft               # draft | active | superseded
 
-# === BAGIAN C: BUKTI & VERIFIKASI (Wajib Human-in-the-Loop untuk status verified) ===
+# === BAGIAN C: BUKTI & KURASI (keputusan publikasi: Raya; kurasi tim GKJP) ===
 evidence_ids:
   - "EV-ID-000001"
 evidence_quality: primary_official  # primary_official | primary_entity | institutional | secondary_source | informal
-verification_status: unverified     # Ubah ke 'verified' HANYA oleh Kurator Manusia
-verified_by: ""
-verification_date: ""
+curation_status: draft               # draft | curated (KB terkurasi tim GKJP; verified hanya untuk listing perusahaan/UMKM)
+curated_by: ""                      # diisi "Tim Gerakan Konsumen Jadi Produsen (GKJP)" saat merged/live
 
 # === BAGIAN D: TATA KELOLA & AKSES ===
 access_level: public                # public | submitted | restricted | confidential

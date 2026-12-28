@@ -37,7 +37,7 @@ compliance_deadlines:
   - scope: "Makanan dan minuman pelaku usaha menengah dan besar"
     deadline_date: "2024-10-18"
     notes: "Kewajiban telah berlaku sejak tanggal ini menurut publikasi Kemenperin yang dirujuk."
-version_status: draft
+version_status: active
 
 # === BAGIAN C: BUKTI & VERIFIKASI ===
 evidence_ids:
@@ -51,13 +51,12 @@ evidence_ids:
   - "EV-ID-000035"
   - "EV-ID-000036"
 evidence_quality: primary_official
-verification_status: unverified
-verified_by: ""
-verification_date: ""
+curation_status: curated
+curated_by: "Tim Gerakan Konsumen Jadi Produsen (GKJP)"
 
 # === BAGIAN D: TATA KELOLA & AKSES ===
 access_level: public
-publication_status: draft
+publication_status: published
 created_by: "muse.ai"
 created_at: "2026-12-09T07:53:00Z"
 updated_at: "2026-12-14T00:00:00Z"
