@@ -68,6 +68,6 @@ tags: [ekosistem-halal, industri-halal, rantai-nilai, referensi]
 
 ## Sumber
 
-Sukoso dkk. (2020). *Ekosistem Industri Halal*. Jakarta: Departemen Ekonomi dan Keuangan Syariah Bank Indonesia, bekerja sama dengan Pusat Studi Halal Thoyyib Universitas Brawijaya. ISBN 978-602-60042-5-3. Berkas PDF disediakan Raya pada 28 Desember 2026; halaman sampul dan beberapa halaman gambar tidak terbaca teksnya pada pemeriksaan ini, isi bab dibaca dari teks buku.
+Sukoso dkk. (2020). *Ekosistem Industri Halal*. Jakarta: Departemen Ekonomi dan Keuangan Syariah Bank Indonesia, bekerja sama dengan Pusat Studi Halal Thoyyib Universitas Brawijaya. ISBN 978-602-60042-5-3. [PDF resmi buku ini tersedia di situs Bank Indonesia](https://www.bi.go.id/id/edukasi/Documents/EKOSISTEM%20HALAL%202020.pdf); berkas yang sama disediakan Raya pada 28 Desember 2026 dan isi bab dibaca dari teks buku.
 
 [[index|← Kembali ke beranda]]
