@@ -19,7 +19,7 @@ supports_claims:
 
 evidence_quality: institutional
 reuse_permission: restricted
-notes: "Hak cipta Bank Indonesia 2020; buku melarang perbanyakan sebagian atau seluruh isi tanpa izin tertulis penerbit. WIH hanya memakai parafrase, ringkasan, dan atribusi, tanpa menyalin isi buku. Data dan regulasi buku berasal terutama dari 2017-2019 dan wajib diperbarui dari sumber primer sebelum dipakai sebagai keadaan sekarang. Berkas PDF disediakan Raya pada 2026-12-28; PDF yang sama tersedia publik di situs resmi Bank Indonesia dan tautannya dicatat pada source_url, diperiksa 2026-12-28."
+notes: "Hak cipta Bank Indonesia 2020; buku melarang perbanyakan sebagian atau seluruh isi tanpa izin tertulis penerbit. WIH tidak memperbanyak buku ini; buku dipakai sebagai sumber rujukan bagi proses RAG (retrieval-augmented generation) ke Wiki Industri Halal, dengan jawaban berupa parafrase, ringkasan, dan atribusi, tanpa menyalin isi buku. Data dan regulasi buku berasal terutama dari 2017-2019 dan wajib diperbarui dari sumber primer sebelum dipakai sebagai keadaan sekarang. Berkas PDF disediakan Raya pada 2026-12-28; PDF yang sama tersedia publik di situs resmi Bank Indonesia dan tautannya dicatat pada source_url, diperiksa 2026-12-28."
 
 access_level: public
 publication_status: draft
@@ -51,7 +51,7 @@ Buku referensi 220 halaman tentang ekosistem industri halal Indonesia dalam 13 b
 
 ## Catatan Kualitas (Hierarki Bukti)
 
-Tingkat C `institutional`: buku lembaga dan perguruan tinggi, layak menjadi kerangka dan petunjuk awal, bukan pengganti sumber primer untuk angka, regulasi, dan status sertifikasi. Data buku terutama dari 2017–2019; regulasi penahapan di dalamnya mendahului PP 40/2026. Hak cipta Bank Indonesia dan larangan perbanyakan tanpa izin tertulis membuat `reuse_permission: restricted` — WIH memakai parafrase dan atribusi saja. ID bukti belum diberikan; penomoran EV adalah keputusan kurator dan registrar, dan berkas ini tidak dengan sendirinya mengubah status entri mana pun menjadi `verified`.
+Tingkat C `institutional`: buku lembaga dan perguruan tinggi, layak menjadi kerangka dan petunjuk awal, bukan pengganti sumber primer untuk angka, regulasi, dan status sertifikasi. Data buku terutama dari 2017–2019; regulasi penahapan di dalamnya mendahului PP 40/2026. Hak cipta Bank Indonesia dan larangan perbanyakan tanpa izin tertulis membuat `reuse_permission: restricted` — WIH tidak memperbanyaknya; buku ini menjadi sumber rujukan proses RAG ke Wiki Industri Halal dengan parafrase dan atribusi saja. ID bukti belum diberikan; penomoran EV adalah keputusan kurator dan registrar, dan berkas ini tidak dengan sendirinya mengubah status entri mana pun menjadi `verified`.
 
 ## Riwayat Perubahan
 

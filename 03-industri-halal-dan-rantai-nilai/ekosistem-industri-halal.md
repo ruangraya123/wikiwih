@@ -11,7 +11,7 @@ tags: [ekosistem-halal, industri-halal, rantai-nilai, referensi]
 
 # Ekosistem Industri Halal: Peta Buku Bank Indonesia–Universitas Brawijaya (2020) ke Wiki Industri Halal
 
-> Status halaman: draft, belum terverifikasi (unverified), menunggu peninjauan kurator. Halaman ini adalah sintesis dan peta baca, bukan salinan buku. Buku sumbernya berhak cipta Bank Indonesia (2020) dan melarang perbanyakan tanpa izin tertulis penerbit, sehingga isi di bawah ini ditulis ulang dengan kata-kata sendiri, tanpa kutipan panjang, dan setiap klaim buku diberi atribusi. Berkas buktinya: [[antrian-entri/05-relasi-dan-bukti/evidences/buku-ekosistem-industri-halal-bi-ub-2020|Buku Ekosistem Industri Halal (BI–UB, 2020)]] — belum bernomor EV; penomoran adalah keputusan kurator dan registrar.
+> Status halaman: draft, belum terverifikasi (unverified), menunggu peninjauan kurator. Halaman ini adalah sintesis dan peta baca, bukan salinan buku. Buku sumbernya berhak cipta Bank Indonesia (2020) dan melarang perbanyakan tanpa izin tertulis penerbit, sehingga buku ini tidak diperbanyak di sini; buku dipakai sebagai sumber rujukan bagi proses RAG ke Wiki Industri Halal, dan isi di bawah ini ditulis ulang dengan kata-kata sendiri, tanpa kutipan panjang, dengan atribusi pada setiap klaim buku. Berkas buktinya: [[antrian-entri/05-relasi-dan-bukti/evidences/buku-ekosistem-industri-halal-bi-ub-2020|Buku Ekosistem Industri Halal (BI–UB, 2020)]] — belum bernomor EV; penomoran adalah keputusan kurator dan registrar.
 
 ## Buku sumbernya
 
