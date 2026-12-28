@@ -5,7 +5,7 @@ id: ""
 publication_status: draft
 verification_status: unverified
 verified_by: ""
-updated_at: 2026-12-17
+updated_at: 2026-12-28
 ---
 
 # Industri Halal dan Rantai Nilai
@@ -20,5 +20,6 @@ Rantai nilai makanan dan minuman (F&B) per tahap, dari hulu sampai konsumen, dan
 - [[antrian-entri/03-industri-halal-dan-rantai-nilai/rantai-nilai/rantai-nilai-fb-tahap-konsumen-dan-pasca-konsumsi|KB-ID-000029 — Rantai Nilai F&B: Tahap Konsumen dan Pasca-Konsumsi]] — konsumen dan pasca-konsumsi.
 - [[antrian-entri/03-industri-halal-dan-rantai-nilai/rantai-nilai/KB-ID-000039-matriks-green-rantai-nilai-fb|KB-ID-000039 — Matriks Green × Rantai Nilai F&B]] — matriks empat pertanyaan × lima tahap.
 
+- [[antrian-entri/03-industri-halal-dan-rantai-nilai/ekosistem-industri-halal|Ekosistem Industri Halal: Peta Buku Bank Indonesia–Universitas Brawijaya (2020)]] — 13 bab buku ekosistem halal dipetakan ke domain dan entri WIH, dengan penanda data dan regulasi yang sudah berubah.
 
 [[index|← Kembali ke beranda]]

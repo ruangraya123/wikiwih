@@ -5,7 +5,7 @@ id: ""
 publication_status: draft
 verification_status: unverified
 verified_by: ""
-updated_at: 2026-12-17
+updated_at: 2026-12-28
 ---
 
 # Bukti dan Sumber
@@ -23,5 +23,6 @@ Setiap klaim penting di WIH ditopang berkas bukti (EV) yang dapat ditelusuri sum
 - [[antrian-entri/05-relasi-dan-bukti/evidences/EV-ID-000134-uu-40-2009-kepemudaan|EV-ID-000134 — UU 40/2009 tentang Kepemudaan]] — definisi pemuda dan kewirausahaan pemuda.
 - [[antrian-entri/05-relasi-dan-bukti/evidences/EV-ID-000135-putusan-mk-222-puu-xxiii-2025|EV-ID-000135 — Putusan MK 222/PUU-XXIII/2025]] — pengujian definisi pemuda di Mahkamah Konstitusi.
 
+- [[antrian-entri/05-relasi-dan-bukti/evidences/buku-ekosistem-industri-halal-bi-ub-2020|Buku Ekosistem Industri Halal (Bank Indonesia–Universitas Brawijaya, 2020)]] — bukti Tingkat C belum bernomor; kerangka ekosistem dan titik kritis, data 2017–2019 wajib diperbarui.
 
 [[index|← Kembali ke beranda]]
