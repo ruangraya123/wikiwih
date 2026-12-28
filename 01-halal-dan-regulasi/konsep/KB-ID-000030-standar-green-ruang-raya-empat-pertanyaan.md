@@ -21,15 +21,14 @@ affected_business_scales:
   - large
 related_regulation_ids: []
 compliance_deadlines: []
-version_status: draft
+version_status: active
 
 evidence_ids: []
-verification_status: unverified
-verified_by: ""
-verification_date: ""
+curation_status: curated
+curated_by: "Tim Gerakan Konsumen Jadi Produsen (GKJP)"
 
 access_level: public
-publication_status: draft
+publication_status: published
 created_by: "Claude (asisten) atas permintaan tim Ruang Raya; templat oleh muse.ai"
 created_at: "2026-12-15T00:00:00Z"
 updated_at: "2026-12-17T00:00:00Z"

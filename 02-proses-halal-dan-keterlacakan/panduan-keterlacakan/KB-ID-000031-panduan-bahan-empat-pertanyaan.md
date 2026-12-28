@@ -24,12 +24,11 @@ evidence_ids:
   - "EV-ID-000150"
   - "EV-ID-000151"
 evidence_quality: primary_official
-verification_status: unverified
-verified_by: ""
-verification_date: ""
+curation_status: curated
+curated_by: "Tim Gerakan Konsumen Jadi Produsen (GKJP)"
 
 access_level: public
-publication_status: draft
+publication_status: published
 created_by: "muse.ai (pengambilalihan G-3–G-6 atas perintah Raya, 2026-12-21)"
 created_at: "2026-12-21T05:45:00Z"
 updated_at: "2026-12-21T08:25:00Z"

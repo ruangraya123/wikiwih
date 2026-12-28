@@ -19,12 +19,11 @@ evidence_ids:
   - "EV-ID-000138"
   - "EV-ID-000139"
 evidence_quality: primary_official
-verification_status: unverified
-verified_by: ""
-verification_date: ""
+curation_status: curated
+curated_by: "Tim Gerakan Konsumen Jadi Produsen (GKJP)"
 
 access_level: public
-publication_status: draft
+publication_status: published
 created_by: "muse.ai"
 created_at: "2026-12-17T07:15:00Z"
 updated_at: "2026-12-17T07:15:00Z"

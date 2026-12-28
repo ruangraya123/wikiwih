@@ -20,15 +20,17 @@ sedang jalan tidak dibatalkan oleh push berikutnya).
 
 ## Yang TIDAK dilakukan workflow
 
-- Tidak ada auto-merge. Perubahan masuk lewat branch + PR, hanya kurator
-  **Ibrahim Aji** yang merge ke `main`.
-- Tidak mengubah status apa pun: tidak ada entri yang ditandai
-  `verified` / `published`, `verified_by` tidak diisi oleh CI.
+- Tidak ada auto-merge. Perubahan masuk lewat branch + PR; keputusan
+  publikasi dan merge di Raya, kurasi oleh tim dari Gerakan Konsumen
+  Jadi Produsen (GKJP).
+- Tidak mengubah status apa pun oleh CI. Entri KB merged/live berstatus
+  terkurasi GKJP tanpa verified; verified dicadangkan untuk status
+  halal perusahaan/UMKM pada tahap listing.
 - Tidak ada private key di dalam file mana pun di repo ini.
 
 ## Secrets — hanya pemilik repo yang mengisi
 
-Diisi oleh **Ibrahim Aji / akun `ruangraya123`** di GitHub repo
+Diisi oleh **pemilik repo / akun `ruangraya123`** di GitHub repo
 **Settings > Secrets and variables > Actions**. Nama sama seperti irawiki:
 
 | Secret | Nilai yang diharapkan |
@@ -48,7 +50,7 @@ milik `www-data` dan `muse` tidak punya sudo — jadi deploy harus
 
 ## Cara menguji
 
-1. Merge PR CI ini (hanya kurator).
+1. Merge PR CI ini (keputusan Raya).
 2. Isi ke-5 Secrets di atas (hanya pemilik repo).
 3. Buka repo **Actions > Deploy WIH > Run workflow** (`workflow_dispatch`).
 4. Tunggu sampai log hijau, lalu buka tautan run-nya.
@@ -66,8 +68,8 @@ Lihat `scripts/validate-wih.py` (docstring di atas file). Ringkasnya:
 `title` atau `id` hilang; `publication_status` / `verification_status`
 di luar kosakata; ID bernomor duplikat; file evidence **bernomor**
 tanpa `source_url` (kecuali materi `submitted`, yang cukup
-diperingatkan); entri `verified` / `published` dengan `verified_by`
-kosong.
+diperingatkan); entri `verified` dengan `verified_by` kosong; entri
+KB `published` dengan `curated_by` kosong.
 
 **Peringatan (lulus, tapi butuh keputusan kurator):** `id` kosong /
 `TBD` / `XXXXXX`; `entity_type` di luar 10 kata entitas ERE dan 2 tipe
