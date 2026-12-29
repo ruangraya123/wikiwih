@@ -67,8 +67,8 @@ STANDAR KAMPANYE RUANG RAYA + ANALISIS: Matriks green rantai nilai F&B di [[KB-I
 ANALISIS: Bagi produsen/UMK halal, peta lima tahap ini menunjukkan peran hijau tidak hanya ada di perusahaan besar atau bidang lingkungan murni; peran itu bisa berada di tahap yang sudah dijalankan usaha sendiri. Bagi konsumen, peta ini alat bertanya di tahap mana klaim hijau sebuah produk seharusnya dibuktikan.
 
 ### Angka pemerintah yang belum disamakan
-- FAKTA: Siaran resmi KLH/BPLH 19 November 2026 menyebut dari 191 jenis pekerjaan hijau yang teridentifikasi baru 70 yang memiliki SKKNI, dan target 15,3 juta green jobs pada 2045. Siaran yang sama mengutip Green Workforce Roadmap Bappenas: pekerja hijau saat ini sekitar 4 juta, target lebih dari 5,3 juta pada 2029, dan potensi transformasi hingga 72 juta pekerjaan. Angka-angka roadmap itu terbaca lewat kutipan siaran KLH/BPLH; dokumen roadmap Bappenas sendiri belum dibuka untuk entri ini.
-- BELUM DIKETAHUI: Apakah 191 versi KLH/Bappenas sama persis dengan 191 okupasi versi laporan Inovasi Muda. Keduanya tidak disamakan di entri ini sebelum naskah/dokumen primernya dibuka. Siaran KLH/BPLH dicatat sebagai berkas bukti belum bernomor EV, menunggu ketetapan Raya.
+- FAKTA: Siaran resmi KLH/BPLH 19 November 2026 menyebut dari 191 jenis pekerjaan hijau yang teridentifikasi baru 70 yang memiliki SKKNI, dan target 15,3 juta green jobs pada 2045.
+- BELUM DIKETAHUI: Apakah 191 versi KLH/BPLH sama persis dengan 191 okupasi versi laporan Inovasi Muda. Keduanya tidak disamakan di entri ini sebelum naskah/dokumen primernya dibuka. Siaran KLH/BPLH dicatat sebagai berkas bukti belum bernomor EV, menunggu ketetapan Raya.
 
 ## Keahlian yang Berulang
 - ANALISIS/REKOMENDASI: Cara membaca lowongan atau tawaran peran hijau mengikuti KB-ID-000041 Langkah 4 — periksa tugas nyatanya mengurangi dampak apa, dan kelayakannya bagaimana, bukan hanya label hijau pada judul lowongan. Rekomendasi ini turunan dari definisi EV-ID-000142, bukan daftar keahlian resmi.
@@ -81,8 +81,8 @@ ANALISIS: Bagi produsen/UMK halal, peta lima tahap ini menunjukkan peran hijau t
 
 ## Batasan dan Hal yang Belum Diketahui
 - BELUM DIKETAHUI: rincian 191 okupasi per bidang dan daftar okupasinya. Naskah penuh Indonesia Green Jobs Report 2026 belum dibuka — halaman publikasi resmi Inovasi Muda tidak memuat daftar bidang/okupasi dan tidak ada tautan unduhan laporan yang terbaca. Entri ini tidak mengarang daftar bidang dari angka 191.
-- BELUM DIKETAHUI: definisi green jobs dan metodologi identifikasi 191 okupasi yang dipakai laporan Inovasi Muda, horizon dan asumsi proyeksi 8–13 juta, jumlah/profil responden dan bunyi pertanyaan survei 54% pada ringkasan penerbit, serta pendana laporan.
-- BELUM DIKETAHUI: apakah 191 versi Inovasi Muda sama dengan 191 versi KLH/Bappenas; daftar 70 okupasi ber-SKKNI dan sisanya yang belum; daftar resmi okupasi hijau beserta standar kompetensinya.
+- BELUM DIKETAHUI: definisi green jobs dan metodologi identifikasi 191 okupasi yang dipakai laporan Inovasi Muda, horizon dan asumsi proyeksi 8–13 juta, jumlah/profil responden dan bunyi pertanyaan survei pada ringkasan penerbit, serta pendana laporan.
+- BELUM DIKETAHUI: apakah 191 versi Inovasi Muda sama dengan 191 versi KLH/BPLH; daftar 70 okupasi ber-SKKNI dan sisanya yang belum; daftar resmi okupasi hijau beserta standar kompetensinya.
 - BELUM DIKETAHUI: penghasilan per okupasi sesudah pemetaan 2013 dan jalur pelatihan resmi per bidang.
 - BELUM DIKETAHUI: nomor EV baru untuk siaran KLH/BPLH 19 November 2026 — menunggu ketetapan Raya; entri ini tidak memberi nomor baru.
 - Catatan redaksi: sebagian pemberitaan menulis "813 juta pekerjaan hijau" — itu salah baca rentang 8–13 juta dari ringkasan penerbit dan tidak dipakai di WIH.
@@ -92,7 +92,8 @@ ANALISIS: Bagi produsen/UMK halal, peta lima tahap ini menunjukkan peran hijau t
 * `[EV-ID-000141]` — Survei SUMA UI/Cerah green jobs 2023 (bukti yang sudah ada di repo, dirujuk apa adanya).
 * `[EV-ID-000142]` — ILO, definisi dan pemetaan green jobs Indonesia 2013 (bukti yang sudah ada di repo, dirujuk apa adanya).
 * Belum bernomor EV — Siaran resmi KLH/BPLH 19 November 2026, diakses 29 Desember 2026, https://kemenlh.go.id/news/detail/klhbplh-ingin-perluas-peluang-dan-pelindungan-pekerja-dari-sektor-pengelolaan-lingkungan.
-* Rujukan internal: KB-ID-000030 standar green Empat Pertanyaan, KB-ID-000038 jalur pemuda ke industri halal, [[KB-ID-000039-matriks-green-rantai-nilai-fb]], [[KB-ID-000041-green-job-memeriksa-peluang-dan-jargon]].
+* Rujukan internal: KB-ID-000030 standar green Empat Pertanyaan, KB-ID-000038 jalur pemuda ke industri halal, [[KB-ID-000039-matriks-green-rantai-nilai-fb]], [[KB-ID-000041-green-job-memeriksa-peluang-dan-jargon]]. Batas entri ini terhadap KB-045 (langkah pertama pemuda) dan KB-046 (profil pemuda produsen) dijaga lewat tautan silang; keduanya belum ada di repo dan isinya tidak didahului di sini.
 
 ## Riwayat Perubahan
 * `2026-12-29`: Draf awal disusun oleh `muse.ai` dari kerangka KB-043 sisi ruangraya atas keputusan Raya 29 Desember 2026, menunggu tinjauan kurator manusia.
+* `2026-12-29`: Disesuaikan dengan lima keputusan Raya 29 Desember 2026 — angka yang ditahan dikeluarkan dari entri, batas KB-045/KB-046 ditegaskan lewat tautan silang.
