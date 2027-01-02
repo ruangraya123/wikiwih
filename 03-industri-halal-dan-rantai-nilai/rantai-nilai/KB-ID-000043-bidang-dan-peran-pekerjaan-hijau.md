@@ -19,24 +19,24 @@ affected_business_scales:
   - large
 related_regulation_ids: []
 compliance_deadlines: []
-version_status: draft
+version_status: active
 evidence_ids:
   - "EV-ID-000140"
   - "EV-ID-000141"
   - "EV-ID-000142"
 evidence_quality: institutional
-curation_status: draft
-curated_by: ""
+curation_status: curated
+curated_by: "Tim Gerakan Konsumen Jadi Produsen (GKJP)"
 access_level: public
-publication_status: draft
+publication_status: published
 created_by: "muse.ai"
 created_at: "2026-12-29T00:00:00Z"
-updated_at: "2026-12-29T00:00:00Z"
+updated_at: "2027-01-02T00:00:00Z"
 ---
 
 # Bidang dan Peran Pekerjaan Hijau
 
-> Status: **Draf** (belum live), menunggu kurasi tim Gerakan Konsumen Jadi Produsen (GKJP) dan keputusan publikasi Raya. WIH bukan BPJPH, bukan LPH/lembaga sertifikasi, dan bukan otoritas fatwa.
+> Status: **Terbit**. Artikel konsep Knowledge Base terkurasi tim Gerakan Konsumen Jadi Produsen (GKJP). WIH bukan BPJPH, bukan LPH/lembaga sertifikasi, dan bukan otoritas fatwa.
 
 ## Ringkasan Netral
 ANALISIS: Entri ini memetakan bidang tempat peran pekerjaan hijau (green jobs) berada, bukan daftar lowongan. Peta ini membantu pembaca WIH — produsen/UMK halal pemula, konsumen Muslim, pemuda, dan pengelola masjid — membaca di tahap mana peran hijau muncul dalam rantai nilai, sebelum memeriksa peluang atau jargonnya di [[KB-ID-000041-green-job-memeriksa-peluang-dan-jargon]].
